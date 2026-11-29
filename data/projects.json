@@ -642,7 +642,7 @@
       ],
       "is_hidden": false,
       "created_at": "2026-11-01 17:28:03",
-      "open_issues": 2,
+      "open_issues": 3,
       "forks": 34,
       "language": "JavaScript",
       "license": "MIT",
@@ -822,7 +822,7 @@
       "title": "EncoFree4-Control",
       "summary": "无需 Root 的 OPPO Enco Free4 Android 控制面板，支持降噪/通透、电量、媒体音量与玻璃桌面小部件（Android 14+）。",
       "github_url": "https://github.com/uninner/EncoFree4-Control",
-      "star": 31,
+      "star": 32,
       "last_commit": "2026-11-01",
       "category_tags": [
         "影音播放器"
@@ -950,7 +950,7 @@
       "title": "stack-diagram",
       "summary": "Agent skill: describe your stack in a sentence, get an architecture diagram with…",
       "github_url": "https://github.com/caru-ini/stack-diagram",
-      "star": 2986,
+      "star": 2987,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -982,7 +982,7 @@
       "title": "claude-animated-shorts",
       "summary": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) wit…",
       "github_url": "https://github.com/mromidev/claude-animated-shorts",
-      "star": 5387,
+      "star": 5401,
       "last_commit": "2026-11-01",
       "category_tags": [
         "AI&Agent"
@@ -990,7 +990,7 @@
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:45",
       "open_issues": 25,
-      "forks": 1096,
+      "forks": 1100,
       "language": "TypeScript",
       "license": "MIT",
       "homepage": "",
@@ -2326,7 +2326,7 @@
       "title": "vn-law-check",
       "summary": "Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116…",
       "github_url": "https://github.com/mhfed/vn-law-check",
-      "star": 516,
+      "star": 517,
       "last_commit": "2026-11-25",
       "category_tags": [
         "AI&Agent"
@@ -2831,7 +2831,7 @@
       "title": "open-bot-avatar",
       "summary": "A JSON spec and renderer for interactive agent avatars",
       "github_url": "https://github.com/DominikScholz/open-bot-avatar",
-      "star": 941,
+      "star": 942,
       "last_commit": "2026-11-26",
       "category_tags": [
         "AI&Agent"
@@ -3027,13 +3027,13 @@
       "summary": "An autonomous AI VTuber for Discord. She chats, joins voice, sings song requests…",
       "github_url": "https://github.com/owenliu0924/Miyoria",
       "star": 92,
-      "last_commit": "2026-11-28",
+      "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-03 05:31:32",
-      "open_issues": 7,
+      "open_issues": 6,
       "forks": 3,
       "language": "TypeScript",
       "license": "",
@@ -3572,7 +3572,7 @@
       "title": "xiaotang-daozai",
       "summary": "岛仔 Daozai：Rust 构建的 Windows 桌面信息岛。音乐歌词、邮件验证码、日程提醒、待办与 AI 额度，让重要信息轻轻出现在屏幕顶部。",
       "github_url": "https://github.com/Renly1994/xiaotang-daozai",
-      "star": 2107,
+      "star": 2108,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -3580,7 +3580,7 @@
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:39",
       "open_issues": 69,
-      "forks": 330,
+      "forks": 331,
       "language": "Rust",
       "license": "MIT",
       "homepage": "",
@@ -3778,7 +3778,7 @@
       "title": "gputaskman",
       "summary": "An htop for what's inside your NVIDIA GPU on Windows: process memory, engine act…",
       "github_url": "https://github.com/shanselman/gputaskman",
-      "star": 3907,
+      "star": 3908,
       "last_commit": "2026-11-27",
       "category_tags": [
         "AI&Agent"
@@ -5066,14 +5066,14 @@
       "title": "Winc",
       "summary": "<p align=\"center\">",
       "github_url": "https://github.com/DEEIX-AI/Winc",
-      "star": 1491,
+      "star": 1493,
       "last_commit": "2026-11-28",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:32:50",
-      "open_issues": 49,
+      "open_issues": 51,
       "forks": 173,
       "language": "Rust",
       "license": "GPL-3.0",
@@ -6275,7 +6275,7 @@
       "title": "poki",
       "summary": "Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, n…",
       "github_url": "https://github.com/JosssphZhou/poki",
-      "star": 2224,
+      "star": 2228,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -6471,7 +6471,7 @@
       "title": "google-pro-helper",
       "summary": "Google Pro Helper",
       "github_url": "https://github.com/mmdoctor/google-pro-helper",
-      "star": 2102,
+      "star": 2103,
       "last_commit": "2026-11-05",
       "category_tags": [
         "AI&Agent"
@@ -7546,7 +7546,7 @@
       "title": "sheeridVerify",
       "summary": "sheeridVerify · 教学与研究验证流程工作台",
       "github_url": "https://github.com/JenkinWoo/sheeridVerify",
-      "star": 4636,
+      "star": 4637,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
@@ -7554,7 +7554,7 @@
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:02",
       "open_issues": 0,
-      "forks": 1949,
+      "forks": 1950,
       "language": "JavaScript",
       "license": "ISC",
       "homepage": "",
@@ -7775,7 +7775,7 @@
       "summary": "Open source repos worth a look, gathered from across the web and refreshed every…",
       "github_url": "https://github.com/boffti/starwire",
       "star": 250,
-      "last_commit": "2026-11-28",
+      "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
       ],
@@ -8937,7 +8937,7 @@
       "title": "dsh-craft-anything",
       "summary": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft…",
       "github_url": "https://github.com/Fanqi89/dsh-craft-anything",
-      "star": 473,
+      "star": 474,
       "last_commit": "2026-11-23",
       "category_tags": [
         "AI&Agent"
@@ -9129,7 +9129,7 @@
       "title": "satmux",
       "summary": "Accelerate high-latency GEO inflight Wi-Fi via warm BBR TCP multiplexing + 1-RTT…",
       "github_url": "https://github.com/Th0rgal/satmux",
-      "star": 1115,
+      "star": 1117,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -9137,7 +9137,7 @@
       "is_hidden": false,
       "created_at": "2026-11-08 05:30:33",
       "open_issues": 2,
-      "forks": 54,
+      "forks": 55,
       "language": "Python",
       "license": "MIT",
       "homepage": "",
@@ -10345,7 +10345,7 @@
       "title": "agent-autoloop",
       "summary": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "github_url": "https://github.com/KKKKhazix/agent-autoloop",
-      "star": 6781,
+      "star": 6786,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -10356,8 +10356,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 0,
-      "forks": 1262,
+      "open_issues": 1,
+      "forks": 1263,
       "topics": [
         "ai-agents",
         "automation",
@@ -10382,7 +10382,7 @@
       "title": "HGhub",
       "summary": "YellowFruit third-party client",
       "github_url": "https://github.com/Minireel/HGhub",
-      "star": 12326,
+      "star": 12329,
       "last_commit": "2026-11-28",
       "category_tags": [
         "系统工具"
@@ -10395,8 +10395,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Rust",
-      "open_issues": 10,
-      "forks": 9315,
+      "open_issues": 8,
+      "forks": 9316,
       "topics": [
         "android",
         "drama",
@@ -10442,7 +10442,7 @@
       "title": "cinecode",
       "summary": "Films made with code. Short films, long YouTube videos, ads, explainers and musi…",
       "github_url": "https://github.com/sarpstar/cinecode",
-      "star": 3207,
+      "star": 3209,
       "last_commit": "2026-11-12",
       "category_tags": [
         "AI&Agent"
@@ -10467,7 +10467,7 @@
       "title": "sand3d",
       "summary": "3D modeling in Python, built for LLMs.",
       "github_url": "https://github.com/Sandflow-ai/sand3d",
-      "star": 2390,
+      "star": 2391,
       "last_commit": "2026-11-27",
       "category_tags": [
         "AI&Agent"
@@ -10500,7 +10500,7 @@
       "title": "NX2navi",
       "summary": "",
       "github_url": "https://github.com/tangerineturtle1/NX2navi",
-      "star": 4359,
+      "star": 4360,
       "last_commit": "2026-11-16",
       "category_tags": [
         "效率工具"
@@ -10537,7 +10537,7 @@
       "license": "Apache-2.0",
       "language": "TypeScript",
       "open_issues": 4,
-      "forks": 171,
+      "forks": 172,
       "topics": [
         "avatar",
         "character",
@@ -10559,7 +10559,7 @@
       "title": "gjgjxweb",
       "summary": "《搞机工具箱》Web移植版",
       "github_url": "https://github.com/CzJam/gjgjxweb",
-      "star": 2199,
+      "star": 2203,
       "last_commit": "2026-11-11",
       "category_tags": [
         "效率工具"
@@ -10584,7 +10584,7 @@
       "title": "kiri",
       "summary": "A small, fast container runtime for macOS, Windows and Linux",
       "github_url": "https://github.com/libracoder/kiri",
-      "star": 14195,
+      "star": 14210,
       "last_commit": "2026-11-29",
       "category_tags": [
         "效率工具"
@@ -10598,7 +10598,7 @@
       "license": "Apache-2.0",
       "language": "Rust",
       "open_issues": 62,
-      "forks": 684,
+      "forks": 686,
       "topics": [
         "containers",
         "docker",
@@ -10619,7 +10619,7 @@
       "title": "Henge",
       "summary": "Emulate macOS on iOS and iPadOS",
       "github_url": "https://github.com/Leviidev/Henge",
-      "star": 2696,
+      "star": 2697,
       "last_commit": "2026-11-15",
       "category_tags": [
         "效率工具"
@@ -10631,7 +10631,7 @@
       "license": "GPL-2.0",
       "language": "C",
       "open_issues": 149,
-      "forks": 247,
+      "forks": 248,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-02",
@@ -10680,7 +10680,7 @@
       "title": "mygo-music",
       "summary": "A native music player you extend with plugins",
       "github_url": "https://github.com/egoist/mygo-music",
-      "star": 1583,
+      "star": 1584,
       "last_commit": "2026-11-25",
       "category_tags": [
         "影音播放器"
@@ -10705,7 +10705,7 @@
       "title": "ocarina-recomp",
       "summary": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from…",
       "github_url": "https://github.com/sostenesfreitas/ocarina-recomp",
-      "star": 1254,
+      "star": 1255,
       "last_commit": "2026-11-11",
       "category_tags": [
         "游戏"
@@ -10730,7 +10730,7 @@
       "title": "pinky",
       "summary": "Let AI agents use your phone, with you in the loop.",
       "github_url": "https://github.com/DIYgod/pinky",
-      "star": 2869,
+      "star": 2870,
       "last_commit": "2026-11-28",
       "category_tags": [
         "AI&Agent"
@@ -10741,7 +10741,7 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Go",
-      "open_issues": 25,
+      "open_issues": 24,
       "forks": 307,
       "topics": [
         "ai-agent",
@@ -10832,7 +10832,7 @@
       "title": "chimera-vocal-synth",
       "summary": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
       "github_url": "https://github.com/jamesondh/chimera-vocal-synth",
-      "star": 3455,
+      "star": 3459,
       "last_commit": "2026-11-28",
       "category_tags": [
         "效率工具"
@@ -10969,7 +10969,7 @@
       "title": "S2Arm",
       "summary": "Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten…",
       "github_url": "https://github.com/jhaizhou-ops/S2Arm",
-      "star": 4010,
+      "star": 4016,
       "last_commit": "2026-11-29",
       "category_tags": [
         "游戏"
@@ -10980,8 +10980,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "C#",
-      "open_issues": 813,
-      "forks": 673,
+      "open_issues": 812,
+      "forks": 676,
       "topics": [
         "apple-silicon",
         "arm64",
@@ -16087,7 +16087,7 @@
       "title": "GestaltX",
       "summary": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese…",
       "github_url": "https://github.com/huamidev/GestaltX",
-      "star": 9096,
+      "star": 9101,
       "last_commit": "2026-11-17",
       "category_tags": [
         "NAS存储"
@@ -16112,7 +16112,7 @@
       "title": "agent_skills",
       "summary": "Agent skills",
       "github_url": "https://github.com/janestreet/agent_skills",
-      "star": 12196,
+      "star": 12202,
       "last_commit": "2026-11-17",
       "category_tags": [
         "AI&Agent"
@@ -16137,7 +16137,7 @@
       "title": "kubai-icons",
       "summary": "An agent skill that draws animated icons in one consistent style, for Claude Cod…",
       "github_url": "https://github.com/kubai087/kubai-icons",
-      "star": 1444,
+      "star": 1446,
       "last_commit": "2026-11-28",
       "category_tags": [
         "AI&Agent"
@@ -22848,7 +22848,7 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "Go",
-      "open_issues": 218,
+      "open_issues": 217,
       "forks": 209,
       "topics": [
         "docker",
@@ -23399,7 +23399,7 @@
       "title": "WQFiles",
       "summary": "File browser, app data manager and cache cleaner for iOS 27 (worse_query, no jai…",
       "github_url": "https://github.com/kolbicz/WQFiles",
-      "star": 1384,
+      "star": 1385,
       "last_commit": "2026-11-28",
       "category_tags": [
         "逆向开发"
@@ -60771,9 +60771,72 @@
       "homepage": "",
       "repo_created": "2026-11-26",
       "created_at": "2026-11-29 01:23:09"
+    },
+    {
+      "id": "fzakaria/tabernetes",
+      "gh_id": 1473824892,
+      "crawl_date": "2026-11-29",
+      "title": "tabernetes",
+      "summary": "A Kubernetes cluster whose nodes are browser tabs",
+      "github_url": "https://github.com/fzakaria/tabernetes",
+      "star": 218,
+      "last_commit": "2026-11-28",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Go",
+      "open_issues": 0,
+      "forks": 9,
+      "topics": [],
+      "homepage": "tabernet.es",
+      "repo_created": "2026-11-27",
+      "created_at": "2026-11-29 02:30:09"
+    },
+    {
+      "id": "beratdenizli73-dev/jenny-mod-minecraft",
+      "gh_id": 1473713705,
+      "crawl_date": "2026-11-29",
+      "title": "jenny-mod-minecraft",
+      "summary": "Forge Your Jenny Mod Minecraft v2.1.0 Adventure Awaits",
+      "github_url": "https://github.com/beratdenizli73-dev/jenny-mod-minecraft",
+      "star": 214,
+      "last_commit": "2026-11-28",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "HTML",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "all-the-mods-11",
+        "curseforge-jenny-mod",
+        "jenny",
+        "jenny-mod",
+        "jenny-mod-2026",
+        "jenny-mod-all-versions",
+        "jenny-mod-video",
+        "jennymod",
+        "jennymod-2026",
+        "mcserver",
+        "minecraft-launcher-open-source-gplv3",
+        "mod-development"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-26",
+      "created_at": "2026-11-29 02:30:09"
     }
   ],
   "meta": {
-    "updated_at": "2026-11-29 01:23:57"
+    "updated_at": "2026-11-29 02:31:00"
   }
 }
