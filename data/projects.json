@@ -982,7 +982,7 @@
       "title": "claude-animated-shorts",
       "summary": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) wit…",
       "github_url": "https://github.com/mromidev/claude-animated-shorts",
-      "star": 5593,
+      "star": 5604,
       "last_commit": "2026-11-01",
       "category_tags": [
         "AI&Agent"
@@ -990,7 +990,7 @@
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:45",
       "open_issues": 26,
-      "forks": 1128,
+      "forks": 1129,
       "language": "TypeScript",
       "license": "MIT",
       "homepage": "",
@@ -1163,7 +1163,7 @@
       ],
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:45",
-      "open_issues": 10,
+      "open_issues": 9,
       "forks": 22,
       "language": "HTML",
       "license": "NOASSERTION",
@@ -1446,7 +1446,7 @@
       "title": "herdr-t3",
       "summary": "T3 Code-like layout for Herdr App: Spaces/Agents or a Focus sidebar with T3-styl…",
       "github_url": "https://github.com/JinJieBeWater/herdr-t3",
-      "star": 192,
+      "star": 193,
       "last_commit": "2026-11-28",
       "category_tags": [
         "AI&Agent"
@@ -1815,7 +1815,7 @@
       "title": "personal-ip-workbench-open-source",
       "summary": "本地优先的个人内容创作工作台：把资料、观点、核心稿、多平台版本、配图、排期与复盘串起来，一份稿子多平台生成爆款内容，热点监测，对标账号监控，数据分析，发布数据回…",
       "github_url": "https://github.com/ehomekevin/personal-ip-workbench-open-source",
-      "star": 60,
+      "star": 61,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -2557,7 +2557,7 @@
       "title": "dsh-media-desk",
       "summary": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
       "github_url": "https://github.com/woniuniuniu/dsh-media-desk",
-      "star": 1776,
+      "star": 1778,
       "last_commit": "2026-11-18",
       "category_tags": [
         "AI&Agent"
@@ -2753,7 +2753,7 @@
       "title": "fun-sfx",
       "summary": "FUN SFX: an agent skill, searchable sound catalog, and editing guides. MIT code/…",
       "github_url": "https://github.com/bryllim/fun-sfx",
-      "star": 47,
+      "star": 48,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -2831,7 +2831,7 @@
       "title": "open-bot-avatar",
       "summary": "A JSON spec and renderer for interactive agent avatars",
       "github_url": "https://github.com/DominikScholz/open-bot-avatar",
-      "star": 949,
+      "star": 950,
       "last_commit": "2026-11-26",
       "category_tags": [
         "AI&Agent"
@@ -3250,7 +3250,7 @@
       "title": "claude-code-auto-safeguard-prompt",
       "summary": "You are a security monitor for autonomous AI coding agents.",
       "github_url": "https://github.com/collinzrj/claude-code-auto-safeguard-prompt",
-      "star": 77,
+      "star": 78,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -3273,7 +3273,7 @@
       "title": "marketing-skill-hub",
       "summary": "海外营销 Agent Skills (EN + 中文) for Claude, Codex & Cursor: Meta / Google / TikTok a…",
       "github_url": "https://github.com/aronhy/marketing-skill-hub",
-      "star": 271,
+      "star": 272,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -3572,14 +3572,14 @@
       "title": "xiaotang-daozai",
       "summary": "岛仔 Daozai：Rust 构建的 Windows 桌面信息岛。音乐歌词、邮件验证码、日程提醒、待办与 AI 额度，让重要信息轻轻出现在屏幕顶部。",
       "github_url": "https://github.com/Renly1994/xiaotang-daozai",
-      "star": 2157,
+      "star": 2161,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:39",
-      "open_issues": 68,
+      "open_issues": 69,
       "forks": 341,
       "language": "Rust",
       "license": "MIT",
@@ -3620,7 +3620,7 @@
       "title": "terminal-mac",
       "summary": "terminal-mac",
       "github_url": "https://github.com/govijr/terminal-mac",
-      "star": 2994,
+      "star": 2998,
       "last_commit": "2026-11-27",
       "category_tags": [
         "AI&Agent"
@@ -3778,14 +3778,14 @@
       "title": "gputaskman",
       "summary": "An htop for what's inside your NVIDIA GPU on Windows: process memory, engine act…",
       "github_url": "https://github.com/shanselman/gputaskman",
-      "star": 3925,
+      "star": 3926,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:40",
-      "open_issues": 10,
+      "open_issues": 9,
       "forks": 197,
       "language": "Python",
       "license": "MIT",
@@ -3824,7 +3824,7 @@
       "title": "FreeNodePanel",
       "summary": "免费公益节点面板：双击即用的 Windows 一键节点工具，聚合公开免费节点源，自动测活去重，生成 v2rayN / Clash 订阅",
       "github_url": "https://github.com/KJGX66F/FreeNodePanel",
-      "star": 500,
+      "star": 501,
       "last_commit": "2026-11-26",
       "category_tags": [
         "AI&Agent"
@@ -5012,8 +5012,8 @@
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:32:49",
-      "open_issues": 0,
-      "forks": 19,
+      "open_issues": 1,
+      "forks": 20,
       "language": "C#",
       "license": "MIT",
       "homepage": "",
@@ -5066,14 +5066,14 @@
       "title": "Winc",
       "summary": "<p align=\"center\">",
       "github_url": "https://github.com/DEEIX-AI/Winc",
-      "star": 1539,
+      "star": 1546,
       "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:32:50",
-      "open_issues": 27,
+      "open_issues": 36,
       "forks": 180,
       "language": "Rust",
       "license": "GPL-3.0",
@@ -5333,7 +5333,7 @@
       "title": "plumber-racer-2",
       "summary": "Plumber Racer 2: Mario Kart World on iPhone and Mac with nxnative. Bring your ow…",
       "github_url": "https://github.com/cheemu21/plumber-racer-2",
-      "star": 199,
+      "star": 200,
       "last_commit": "2026-11-14",
       "category_tags": [
         "AI&Agent"
@@ -6168,7 +6168,7 @@
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:33:10",
-      "open_issues": 35,
+      "open_issues": 36,
       "forks": 2,
       "language": "Odin",
       "license": "Apache-2.0",
@@ -6275,7 +6275,7 @@
       "title": "poki",
       "summary": "Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, n…",
       "github_url": "https://github.com/JosssphZhou/poki",
-      "star": 2313,
+      "star": 2316,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -6283,7 +6283,7 @@
       "is_hidden": false,
       "created_at": "2026-11-06 05:30:58",
       "open_issues": 170,
-      "forks": 318,
+      "forks": 319,
       "language": "Swift",
       "license": "AGPL-3.0",
       "homepage": "https://poki.bot",
@@ -6316,7 +6316,7 @@
       "title": "hermes-voice",
       "summary": "Talk to a Hermes Agent profile through Home Assistant Assist",
       "github_url": "https://github.com/majorminorlabs/hermes-voice",
-      "star": 785,
+      "star": 787,
       "last_commit": "2026-11-11",
       "category_tags": [
         "AI&Agent"
@@ -6471,7 +6471,7 @@
       "title": "google-pro-helper",
       "summary": "Google Pro Helper",
       "github_url": "https://github.com/mmdoctor/google-pro-helper",
-      "star": 2124,
+      "star": 2125,
       "last_commit": "2026-11-05",
       "category_tags": [
         "AI&Agent"
@@ -7304,7 +7304,7 @@
       "title": "fish-pocket",
       "summary": "Run DeepSeek Harness on iPhone and iPad, with a fully native SwiftUI interface.…",
       "github_url": "https://github.com/imsai-sh/fish-pocket",
-      "star": 477,
+      "star": 478,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -7462,7 +7462,7 @@
       "title": "vane-portrait-gif-stickers",
       "summary": "Upload a photo and make personalized animated Q-style sticker packs.",
       "github_url": "https://github.com/VaneAi888/vane-portrait-gif-stickers",
-      "star": 1572,
+      "star": 1573,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -7470,7 +7470,7 @@
       "is_hidden": false,
       "created_at": "2026-11-06 05:31:17",
       "open_issues": 0,
-      "forks": 192,
+      "forks": 193,
       "language": "Python",
       "license": "MIT",
       "homepage": "",
@@ -7547,7 +7547,7 @@
       "title": "sheeridVerify",
       "summary": "sheeridVerify · 教学与研究验证流程工作台",
       "github_url": "https://github.com/JenkinWoo/sheeridVerify",
-      "star": 4674,
+      "star": 4677,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
@@ -7845,7 +7845,7 @@
       "title": "timon",
       "summary": "<p align=\"center\">",
       "github_url": "https://github.com/ai-timon/timon",
-      "star": 826,
+      "star": 827,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -8910,7 +8910,7 @@
       "title": "AegisOps",
       "summary": "御枢 · AegisOps — AI 安全运营工作台，集成智能对话、告警研判、工作流与漏洞运营。",
       "github_url": "https://github.com/knot07/AegisOps",
-      "star": 174,
+      "star": 176,
       "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
@@ -8918,7 +8918,7 @@
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:20",
       "open_issues": 2,
-      "forks": 35,
+      "forks": 37,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "",
@@ -8999,7 +8999,7 @@
       "title": "RuiC-2D",
       "summary": "从单张图片制作可动形象：本地运行的 2D 虚拟形象编辑器，分层绑定 / 网格形变 / 口型与眨眼 / 时间轴动效 / MediaPipe 实时驱动 / OBS…",
       "github_url": "https://github.com/HRuiCcc/RuiC-2D",
-      "star": 375,
+      "star": 376,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -9079,7 +9079,7 @@
       "title": "tmail",
       "summary": "Private email for AI agents on your Tailscale network, with Dockerized MCP and e…",
       "github_url": "https://github.com/evilsocket/tmail",
-      "star": 22,
+      "star": 23,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
@@ -9153,7 +9153,7 @@
       "title": "solo-to-team-skills",
       "summary": "Skills for human-led AI teams: delegate tasks, verify evidence, explain steps cl…",
       "github_url": "https://github.com/dabingfy-dot/solo-to-team-skills",
-      "star": 1148,
+      "star": 1150,
       "last_commit": "2026-11-17",
       "category_tags": [
         "AI&Agent"
@@ -10061,7 +10061,7 @@
       "title": "AI-Guard",
       "summary": "Claude，ChatGPT，Gemini等外国AI一键防封防护软件",
       "github_url": "https://github.com/tanjiu6942-design/AI-Guard",
-      "star": 65,
+      "star": 66,
       "last_commit": "2026-11-12",
       "category_tags": [
         "AI&Agent"
@@ -10236,7 +10236,7 @@
       "is_hidden": false,
       "created_at": "2026-11-08 05:30:58",
       "open_issues": 0,
-      "forks": 2,
+      "forks": 3,
       "language": "JavaScript",
       "license": "MIT",
       "homepage": "ruv.io",
@@ -10346,7 +10346,7 @@
       "title": "agent-autoloop",
       "summary": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "github_url": "https://github.com/KKKKhazix/agent-autoloop",
-      "star": 6845,
+      "star": 6851,
       "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
@@ -10397,7 +10397,7 @@
       "license": "NOASSERTION",
       "language": "Rust",
       "open_issues": 8,
-      "forks": 9335,
+      "forks": 9334,
       "topics": [
         "android",
         "drama",
@@ -10443,7 +10443,7 @@
       "title": "cinecode",
       "summary": "Films made with code. Short films, long YouTube videos, ads, explainers and musi…",
       "github_url": "https://github.com/sarpstar/cinecode",
-      "star": 3254,
+      "star": 3256,
       "last_commit": "2026-11-12",
       "category_tags": [
         "AI&Agent"
@@ -10468,7 +10468,7 @@
       "title": "sand3d",
       "summary": "3D modeling in Python, built for LLMs.",
       "github_url": "https://github.com/Sandflow-ai/sand3d",
-      "star": 2396,
+      "star": 2397,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -10501,7 +10501,7 @@
       "title": "NX2navi",
       "summary": "",
       "github_url": "https://github.com/tangerineturtle1/NX2navi",
-      "star": 4362,
+      "star": 4361,
       "last_commit": "2026-11-16",
       "category_tags": [
         "效率工具"
@@ -10526,7 +10526,7 @@
       "title": "player",
       "summary": "A lightweight 2.5D character player for the web, with lip sync and webcam face t…",
       "github_url": "https://github.com/livliv-dev/player",
-      "star": 1653,
+      "star": 1654,
       "last_commit": "2026-11-29",
       "category_tags": [
         "影音播放器"
@@ -10585,7 +10585,7 @@
       "title": "kiri",
       "summary": "A small, fast container runtime for macOS, Windows and Linux",
       "github_url": "https://github.com/libracoder/kiri",
-      "star": 14370,
+      "star": 14380,
       "last_commit": "2026-11-30",
       "category_tags": [
         "效率工具"
@@ -10599,7 +10599,7 @@
       "license": "Apache-2.0",
       "language": "Rust",
       "open_issues": 75,
-      "forks": 700,
+      "forks": 701,
       "topics": [
         "containers",
         "docker",
@@ -10620,7 +10620,7 @@
       "title": "Henge",
       "summary": "Emulate macOS on iOS and iPadOS",
       "github_url": "https://github.com/Leviidev/Henge",
-      "star": 2725,
+      "star": 2727,
       "last_commit": "2026-11-15",
       "category_tags": [
         "效率工具"
@@ -10632,7 +10632,7 @@
       "license": "GPL-2.0",
       "language": "C",
       "open_issues": 148,
-      "forks": 251,
+      "forks": 252,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-02",
@@ -10681,7 +10681,7 @@
       "title": "mygo-music",
       "summary": "A native music player you extend with plugins",
       "github_url": "https://github.com/egoist/mygo-music",
-      "star": 1601,
+      "star": 1604,
       "last_commit": "2026-11-25",
       "category_tags": [
         "影音播放器"
@@ -10731,8 +10731,8 @@
       "title": "pinky",
       "summary": "Let AI agents use your phone, with you in the loop.",
       "github_url": "https://github.com/DIYgod/pinky",
-      "star": 2890,
-      "last_commit": "2026-11-29",
+      "star": 2891,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -10765,7 +10765,7 @@
       "title": "gif-factory",
       "summary": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
       "github_url": "https://github.com/WoYun520/gif-factory",
-      "star": 2145,
+      "star": 2146,
       "last_commit": "2026-11-20",
       "category_tags": [
         "效率工具"
@@ -10833,7 +10833,7 @@
       "title": "chimera-vocal-synth",
       "summary": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
       "github_url": "https://github.com/jamesondh/chimera-vocal-synth",
-      "star": 3519,
+      "star": 3523,
       "last_commit": "2026-11-28",
       "category_tags": [
         "效率工具"
@@ -10970,7 +10970,7 @@
       "title": "S2Arm",
       "summary": "Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten…",
       "github_url": "https://github.com/jhaizhou-ops/S2Arm",
-      "star": 4100,
+      "star": 4108,
       "last_commit": "2026-11-30",
       "category_tags": [
         "游戏"
@@ -10981,8 +10981,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "C#",
-      "open_issues": 829,
-      "forks": 686,
+      "open_issues": 828,
+      "forks": 687,
       "topics": [
         "apple-silicon",
         "arm64",
@@ -11103,7 +11103,7 @@
       "title": "PulsoIcon",
       "summary": "Animated React icons — every Lucide icon plus extra icons and brand logos, each…",
       "github_url": "https://github.com/CityPulso/PulsoIcon",
-      "star": 627,
+      "star": 628,
       "last_commit": "2026-11-22",
       "category_tags": [
         "设计"
@@ -11128,7 +11128,7 @@
       "title": "dsh-game-studio",
       "summary": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar,…",
       "github_url": "https://github.com/ZSeven-W/dsh-game-studio",
-      "star": 1010,
+      "star": 1012,
       "last_commit": "2026-11-21",
       "category_tags": [
         "游戏"
@@ -11164,7 +11164,7 @@
       "title": "CUI",
       "summary": "Native UI components for C: about 150 of them, with spring motion and full keybo…",
       "github_url": "https://github.com/yappologistic/CUI",
-      "star": 1330,
+      "star": 1331,
       "last_commit": "2026-11-29",
       "category_tags": [
         "效率工具"
@@ -16088,7 +16088,7 @@
       "title": "GestaltX",
       "summary": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese…",
       "github_url": "https://github.com/huamidev/GestaltX",
-      "star": 9142,
+      "star": 9144,
       "last_commit": "2026-11-17",
       "category_tags": [
         "NAS存储"
@@ -16100,7 +16100,7 @@
       "license": "GPL-3.0",
       "language": "Swift",
       "open_issues": 118,
-      "forks": 2785,
+      "forks": 2786,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-09",
@@ -16113,7 +16113,7 @@
       "title": "agent_skills",
       "summary": "Agent skills",
       "github_url": "https://github.com/janestreet/agent_skills",
-      "star": 12299,
+      "star": 12309,
       "last_commit": "2026-11-17",
       "category_tags": [
         "AI&Agent"
@@ -16138,7 +16138,7 @@
       "title": "kubai-icons",
       "summary": "An agent skill that draws animated icons in one consistent style, for Claude Cod…",
       "github_url": "https://github.com/kubai087/kubai-icons",
-      "star": 1479,
+      "star": 1483,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -16150,7 +16150,7 @@
       "license": "NOASSERTION",
       "language": "JavaScript",
       "open_issues": 1,
-      "forks": 68,
+      "forks": 67,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -21253,7 +21253,7 @@
       "title": "Erosion-CN",
       "summary": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（简体中文防白苹果安全加固版）",
       "github_url": "https://github.com/Kianuni/Erosion-CN",
-      "star": 2975,
+      "star": 2976,
       "last_commit": "2026-11-29",
       "category_tags": [
         "系统工具"
@@ -22838,7 +22838,7 @@
       "title": "HolyArrs",
       "summary": "One self-hosted app for your shows, movies and music.",
       "github_url": "https://github.com/HolyArrs/HolyArrs",
-      "star": 3074,
+      "star": 3075,
       "last_commit": "2026-11-30",
       "category_tags": [
         "影音播放器"
@@ -22870,7 +22870,7 @@
       "title": "homelab-diagram",
       "summary": "Renders an r/homelab-style network diagram from a YAML inventory (Python → SVG/P…",
       "github_url": "https://github.com/Goblinmine/homelab-diagram",
-      "star": 2125,
+      "star": 2127,
       "last_commit": "2026-11-29",
       "category_tags": [
         "设计"
@@ -23412,7 +23412,7 @@
       "title": "WQFiles",
       "summary": "File browser, app data manager and cache cleaner for iOS 27 (worse_query, no jai…",
       "github_url": "https://github.com/kolbicz/WQFiles",
-      "star": 1410,
+      "star": 1414,
       "last_commit": "2026-11-28",
       "category_tags": [
         "逆向开发"
@@ -61340,9 +61340,1857 @@
       "homepage": "",
       "repo_created": "2026-11-26",
       "created_at": "2026-11-30 01:53:42"
+    },
+    {
+      "id": "chunkbuffer/gemma-3-local-ai-win64",
+      "gh_id": 1477280832,
+      "crawl_date": "2026-11-30",
+      "title": "gemma-3-local-ai-win64",
+      "summary": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference…",
+      "github_url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+      "star": 790,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "cuda",
+        "gemma",
+        "gemma-3",
+        "gemma-3-2026",
+        "gemma-3-installer",
+        "gemma-3-local-ai",
+        "gemma-3-local-ai-win64",
+        "gemma-3-portable",
+        "gemma-3-setup",
+        "gemma-3-windows",
+        "gemma-pro"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:10"
+    },
+    {
+      "id": "graysons504/liveportrait-webui",
+      "gh_id": 1477145361,
+      "crawl_date": "2026-11-30",
+      "title": "liveportrait-webui",
+      "summary": "LivePortrait — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF infer…",
+      "github_url": "https://github.com/Graysons504/liveportrait-webui",
+      "star": 660,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "liveportrait",
+        "liveportrait-2026",
+        "liveportrait-installer",
+        "liveportrait-portable",
+        "liveportrait-pro",
+        "liveportrait-setup",
+        "liveportrait-webui",
+        "liveportrait-windows",
+        "liveportraitpro-installer",
+        "ollama",
+        "stable-diffusion"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:10"
+    },
+    {
+      "id": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "gh_id": 1477256916,
+      "crawl_date": "2026-11-30",
+      "title": "gpt-sovits-local-ai-x64",
+      "summary": "GPT-SoVITS — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inferen…",
+      "github_url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "star": 387,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "gpt",
+        "gpt-sovits",
+        "gpt-sovits-2026",
+        "gpt-sovits-installer",
+        "gpt-sovits-local-ai",
+        "gpt-sovits-local-ai-x64",
+        "gpt-sovits-portable",
+        "gpt-sovits-pro",
+        "gpt-sovits-setup",
+        "gpt-sovits-windows",
+        "ollama"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "pinepointer/valorant-external-cheat-x64",
+      "gh_id": 1477261584,
+      "crawl_date": "2026-11-30",
+      "title": "valorant-external-cheat-x64",
+      "summary": "Valorant — External DirectX 11/12 ESP overlay, radar helper, and FOV configurati…",
+      "github_url": "https://github.com/pinepointer/valorant-external-cheat-x64",
+      "star": 361,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "valorant",
+        "valorant-cheat",
+        "valorant-cheats",
+        "valorant-esp",
+        "valorant-external-cheat",
+        "valorant-external-cheat-x64",
+        "valorant-mod-menu",
+        "valorant-overlay",
+        "valorant-trainer",
+        "valorant-trainer-mod",
+        "valorantmodmenu-trainer",
+        "valoranttrainermodmenu"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "gable81/gmgn-sniper-bot-mev-x64",
+      "gh_id": 1477260586,
+      "crawl_date": "2026-11-30",
+      "title": "gmgn-sniper-bot-mev-x64",
+      "summary": "GMGN Sniper Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, a…",
+      "github_url": "https://github.com/gable81/gmgn-sniper-bot-mev-x64",
+      "star": 340,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "gmgn",
+        "gmgn-sniper",
+        "gmgn-sniper-2026",
+        "gmgn-sniper-bot-bot",
+        "gmgn-sniper-bot-github",
+        "gmgn-sniper-bot-mev",
+        "gmgn-sniper-bot-mev-x64",
+        "gmgn-sniper-bot-sniper-bot",
+        "gmgn-sniper-portable",
+        "gmgn-sniper-windows",
+        "gmgnsniper-bot",
+        "solana-trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "levipatterson938/sillytavern-portable-x64",
+      "gh_id": 1477253991,
+      "crawl_date": "2026-11-30",
+      "title": "sillytavern-portable-x64",
+      "summary": "SillyTavern — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF infere…",
+      "github_url": "https://github.com/levipatterson938/sillytavern-portable-x64",
+      "star": 337,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "cuda",
+        "deepseek-r1",
+        "sillytavern",
+        "sillytavern-2026",
+        "sillytavern-installer",
+        "sillytavern-portable",
+        "sillytavern-portable-x64",
+        "sillytavern-pro",
+        "sillytavern-setup",
+        "sillytavern-windows",
+        "sillytavernpro-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "tesfayehansen835/comfyui-triton-windows-cuda-x64",
+      "gh_id": 1477254886,
+      "crawl_date": "2026-11-30",
+      "title": "comfyui-triton-windows-cuda-x64",
+      "summary": "ComfyUI Triton Windows — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 /…",
+      "github_url": "https://github.com/TesfayeHansen835/comfyui-triton-windows-cuda-x64",
+      "star": 334,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "comfyui-triton",
+        "comfyui-triton-2026",
+        "comfyui-triton-portable",
+        "comfyui-triton-windows",
+        "comfyui-triton-windows-cuda",
+        "comfyui-triton-windows-cuda-x64",
+        "comfyui-triton-windows-installer",
+        "comfyui-triton-windows-portable",
+        "comfyui-triton-windows-setup",
+        "comfyui-triton-windows-windows",
+        "comfyuitritonwindows-install"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "spindlemarble/rvc-v2-voice-changer-webui-x64",
+      "gh_id": 1477256337,
+      "crawl_date": "2026-11-30",
+      "title": "rvc-v2-voice-changer-webui-x64",
+      "summary": "RVC v2 Voice Changer — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GG…",
+      "github_url": "https://github.com/spindlemarble/rvc-v2-voice-changer-webui-x64",
+      "star": 329,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "rvc",
+        "rvc-v2",
+        "rvc-v2-2026",
+        "rvc-v2-portable",
+        "rvc-v2-voice",
+        "rvc-v2-voice-changer",
+        "rvc-v2-voice-changer-installer",
+        "rvc-v2-voice-changer-portable",
+        "rvc-v2-voice-changer-webui",
+        "rvc-v2-voice-changer-webui-x64",
+        "rvc-v2-voice-changer-windows",
+        "rvc-v2-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "kettlequorum/facefusion-3-cuda-x64",
+      "gh_id": 1477257279,
+      "crawl_date": "2026-11-30",
+      "title": "facefusion-3-cuda-x64",
+      "summary": "FaceFusion 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF infer…",
+      "github_url": "https://github.com/kettlequorum/facefusion-3-cuda-x64",
+      "star": 329,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "facefusion",
+        "facefusion-3",
+        "facefusion-3-2026",
+        "facefusion-3-cuda",
+        "facefusion-3-cuda-x64",
+        "facefusion-3-installer",
+        "facefusion-3-portable",
+        "facefusion-3-setup",
+        "facefusion-3-windows",
+        "facefusion-pro",
+        "facefusion3pro-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "lantern665/meteora-dlmm-bot-cli",
+      "gh_id": 1477146300,
+      "crawl_date": "2026-11-30",
+      "title": "meteora-dlmm-bot-cli",
+      "summary": "Meteora DLMM Bot — Low-latency RPC execution engine, Jito MEV bundle submitter,…",
+      "github_url": "https://github.com/lantern665/meteora-dlmm-bot-cli",
+      "star": 322,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "meteora",
+        "meteora-dlmm",
+        "meteora-dlmm-2026",
+        "meteora-dlmm-bot-bot",
+        "meteora-dlmm-bot-cli",
+        "meteora-dlmm-bot-github",
+        "meteora-dlmm-bot-sniper-bot",
+        "meteora-dlmm-portable",
+        "meteora-dlmm-windows",
+        "meteoradlmm-bot",
+        "meteoradlmmbot",
+        "solana-trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "echowheat99/koboldcpp-webui",
+      "gh_id": 1477058071,
+      "crawl_date": "2026-11-30",
+      "title": "koboldcpp-webui",
+      "summary": "KoboldCPP — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inferenc…",
+      "github_url": "https://github.com/echowheat99/koboldcpp-webui",
+      "star": 320,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "cuda",
+        "deepseek-r1",
+        "gguf",
+        "koboldcpp",
+        "koboldcpp-2026",
+        "koboldcpp-installer",
+        "koboldcpp-portable",
+        "koboldcpp-pro",
+        "koboldcpp-setup",
+        "koboldcpp-webui",
+        "koboldcpp-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "davidgentry960/flux-1-dev-gguf-portable-x64",
+      "gh_id": 1477255865,
+      "crawl_date": "2026-11-30",
+      "title": "flux-1-dev-gguf-portable-x64",
+      "summary": "Flux.1 Dev GGUF — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF in…",
+      "github_url": "https://github.com/davidgentry960/flux-1-dev-gguf-portable-x64",
+      "star": 320,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "flux",
+        "flux-1",
+        "flux-1-2026",
+        "flux-1-dev",
+        "flux-1-dev-gguf",
+        "flux-1-dev-gguf-installer",
+        "flux-1-dev-gguf-portable",
+        "flux-1-dev-gguf-portable-x64",
+        "flux-1-dev-gguf-windows",
+        "flux-1-dev-setup",
+        "flux-1-portable",
+        "flux-1-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "marblebootloader230/f5-tts-portable-x64",
+      "gh_id": 1477256914,
+      "crawl_date": "2026-11-30",
+      "title": "f5-tts-portable-x64",
+      "summary": "F5-TTS — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference r…",
+      "github_url": "https://github.com/marblebootloader230/f5-tts-portable-x64",
+      "star": 317,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "f5",
+        "f5-tts",
+        "f5-tts-2026",
+        "f5-tts-installer",
+        "f5-tts-portable",
+        "f5-tts-portable-x64",
+        "f5-tts-pro",
+        "f5-tts-setup",
+        "f5-tts-windows",
+        "ollama",
+        "stable-diffusion"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "caddysystemd870/bullx-neo-bot-cli",
+      "gh_id": 1477146571,
+      "crawl_date": "2026-11-30",
+      "title": "bullx-neo-bot-cli",
+      "summary": "BullX Neo Bot — Low-latency RPC execution engine, Jito MEV bundle submitter, and…",
+      "github_url": "https://github.com/caddysystemd870/bullx-neo-bot-cli",
+      "star": 317,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "bullx",
+        "bullx-neo",
+        "bullx-neo-2026",
+        "bullx-neo-bot-bot",
+        "bullx-neo-bot-cli",
+        "bullx-neo-bot-github",
+        "bullx-neo-bot-sniper-bot",
+        "bullx-neo-portable",
+        "bullx-neo-windows",
+        "bullxneo-bot",
+        "bullxneobot",
+        "solana-trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "prairiesshd93/jito-mev-shredstream-bot-trading",
+      "gh_id": 1477146765,
+      "crawl_date": "2026-11-30",
+      "title": "jito-mev-shredstream-bot-trading",
+      "summary": "Jito MEV Shredstream Bot — Low-latency RPC execution engine, Jito MEV bundle sub…",
+      "github_url": "https://github.com/prairiesshd93/jito-mev-shredstream-bot-trading",
+      "star": 316,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "jito",
+        "jito-mev",
+        "jito-mev-2026",
+        "jito-mev-portable",
+        "jito-mev-shredstream",
+        "jito-mev-shredstream-bot-github",
+        "jito-mev-shredstream-bot-trading",
+        "jito-mev-sniper-bot",
+        "jito-mev-windows",
+        "jitomevshredstream-bot",
+        "jitomevshredstreambot",
+        "solana-trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "kirkh805/roop-unleashed-local-ai-x64",
+      "gh_id": 1477257324,
+      "crawl_date": "2026-11-30",
+      "title": "roop-unleashed-local-ai-x64",
+      "summary": "Roop Unleashed — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inf…",
+      "github_url": "https://github.com/Kirkh805/roop-unleashed-local-ai-x64",
+      "star": 314,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "roop",
+        "roop-unleashed",
+        "roop-unleashed-2026",
+        "roop-unleashed-installer",
+        "roop-unleashed-local-ai",
+        "roop-unleashed-local-ai-x64",
+        "roop-unleashed-portable",
+        "roop-unleashed-pro",
+        "roop-unleashed-setup",
+        "roop-unleashed-windows",
+        "roopunleashedpro",
+        "roopunleashedpro-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "anchorgauge/atlasos-playbook-setup",
+      "gh_id": 1477061183,
+      "crawl_date": "2026-11-30",
+      "title": "atlasos-playbook-setup",
+      "summary": "AtlasOS Playbook — Standalone Windows 10/11 (x64) portable workspace, configurat…",
+      "github_url": "https://github.com/anchorgauge/atlasos-playbook-setup",
+      "star": 313,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "atlasos",
+        "atlasos-playbook-2026",
+        "atlasos-playbook-download",
+        "atlasos-playbook-portable",
+        "atlasos-playbook-setup",
+        "atlasos-playbook-windows",
+        "atlasos-playbook-windows-11",
+        "atlasosplaybook",
+        "atlasosplaybook-setup",
+        "portable-app",
+        "windows-10",
+        "windows-11"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "erwinmccray956/hyperliquid-trading-bot-mev-x64",
+      "gh_id": 1477259360,
+      "crawl_date": "2026-11-30",
+      "title": "hyperliquid-trading-bot-mev-x64",
+      "summary": "Hyperliquid Trading Bot — Low-latency RPC execution engine, Jito MEV bundle subm…",
+      "github_url": "https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64",
+      "star": 301,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "hyperliquid",
+        "hyperliquid-sniper-bot",
+        "hyperliquid-trading",
+        "hyperliquid-trading-2026",
+        "hyperliquid-trading-bot-bot",
+        "hyperliquid-trading-bot-github",
+        "hyperliquid-trading-bot-mev",
+        "hyperliquid-trading-bot-mev-x64",
+        "hyperliquid-trading-portable",
+        "hyperliquid-trading-windows",
+        "hyperliquidtrading-bot",
+        "solana-trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "cem99974/steamtools-windows-x64",
+      "gh_id": 1477062007,
+      "crawl_date": "2026-11-30",
+      "title": "steamtools-windows-x64",
+      "summary": "SteamTools — Standalone Windows 10/11 (x64) portable workspace, configuration pr…",
+      "github_url": "https://github.com/Cem99974/steamtools-windows-x64",
+      "star": 301,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "portable-app",
+        "steamtools",
+        "steamtools-2026",
+        "steamtools-download",
+        "steamtools-portable",
+        "steamtools-pro",
+        "steamtools-setup",
+        "steamtools-windows",
+        "steamtools-windows-11",
+        "steamtools-windows-x64",
+        "windows-10",
+        "windows-11"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:12"
+    },
+    {
+      "id": "lathe-timber/voicemod-pro-v3-vst3",
+      "gh_id": 1477146027,
+      "crawl_date": "2026-11-30",
+      "title": "voicemod-pro-v3-vst3",
+      "summary": "Voicemod Pro v3 — Standalone Windows 10/11 (x64) portable workspace, configurati…",
+      "github_url": "https://github.com/lathe-timber/voicemod-pro-v3-vst3",
+      "star": 300,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "voicemod",
+        "voicemod-pro",
+        "voicemod-pro-2026",
+        "voicemod-pro-portable",
+        "voicemod-pro-v3-full",
+        "voicemod-pro-v3-setup",
+        "voicemod-pro-v3-vst3",
+        "voicemod-pro-v3-windows-download",
+        "voicemod-pro-windows",
+        "voicemod-v3",
+        "voicemodprov3",
+        "voicemodprov3-setup"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "lisa35688/applio-rvc-cuda-x64",
+      "gh_id": 1477256340,
+      "crawl_date": "2026-11-30",
+      "title": "applio-rvc-cuda-x64",
+      "summary": "Applio RVC — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inferen…",
+      "github_url": "https://github.com/lisa35688/applio-rvc-cuda-x64",
+      "star": 299,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "applio",
+        "applio-rvc",
+        "applio-rvc-2026",
+        "applio-rvc-cuda",
+        "applio-rvc-cuda-x64",
+        "applio-rvc-installer",
+        "applio-rvc-portable",
+        "applio-rvc-pro",
+        "applio-rvc-setup",
+        "applio-rvc-windows",
+        "comfyui",
+        "ollama"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "zinniaenamel16/deepseek-r1-portable-x64",
+      "gh_id": 1477252981,
+      "crawl_date": "2026-11-30",
+      "title": "deepseek-r1-portable-x64",
+      "summary": "DeepSeek R1 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF infere…",
+      "github_url": "https://github.com/zinniaenamel16/deepseek-r1-portable-x64",
+      "star": 295,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "cuda",
+        "deepseek",
+        "deepseek-r1",
+        "deepseek-r1-2026",
+        "deepseek-r1-installer",
+        "deepseek-r1-portable",
+        "deepseek-r1-portable-x64",
+        "deepseek-r1-pro",
+        "deepseek-r1-setup",
+        "deepseek-r1-windows",
+        "gguf"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "timberrelay/project-zomboid-mod-menu-x64",
+      "gh_id": 1477261127,
+      "crawl_date": "2026-11-30",
+      "title": "project-zomboid-mod-menu-x64",
+      "summary": "Project Zomboid — Standalone 64-bit Windows trainer, memory hotkey manager, and…",
+      "github_url": "https://github.com/timberrelay/project-zomboid-mod-menu-x64",
+      "star": 294,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "project",
+        "project-cheat",
+        "project-mod-menu",
+        "project-trainer",
+        "project-zomboid",
+        "project-zomboid-cheat",
+        "project-zomboid-mod-menu",
+        "project-zomboid-mod-menu-x64",
+        "project-zomboid-mods",
+        "project-zomboid-trainer",
+        "projectzomboidmod-trainer",
+        "projectzomboidtrainer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "thistlegrove/farming-simulator-25-mod-menu",
+      "gh_id": 1477148433,
+      "crawl_date": "2026-11-30",
+      "title": "farming-simulator-25-mod-menu",
+      "summary": "Farming Simulator 25 — Standalone 64-bit Windows trainer, memory hotkey manager,…",
+      "github_url": "https://github.com/thistlegrove/farming-simulator-25-mod-menu",
+      "star": 294,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "farming",
+        "farming-cheat",
+        "farming-simulator",
+        "farming-simulator-25",
+        "farming-simulator-25-cheat",
+        "farming-simulator-25-mod-menu",
+        "farming-simulator-25-mods",
+        "farming-simulator-25-trainer",
+        "farming-simulator-cheat",
+        "farming-simulator-mod-menu",
+        "farming-simulator-trainer",
+        "farming-trainer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "wong492/deepfacelive-portable-x64",
+      "gh_id": 1477257319,
+      "crawl_date": "2026-11-30",
+      "title": "deepfacelive-portable-x64",
+      "summary": "DeepFaceLive — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF infer…",
+      "github_url": "https://github.com/wong492/deepfacelive-portable-x64",
+      "star": 293,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "deepfacelive",
+        "deepfacelive-2026",
+        "deepfacelive-installer",
+        "deepfacelive-portable",
+        "deepfacelive-portable-x64",
+        "deepfacelive-pro",
+        "deepfacelive-setup",
+        "deepfacelive-windows",
+        "deepfacelivepro-installer",
+        "ollama",
+        "stable-diffusion"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "archwayjam40/capcut-pro-desktop-portable",
+      "gh_id": 1477060471,
+      "crawl_date": "2026-11-30",
+      "title": "capcut-pro-desktop-portable",
+      "summary": "CapCut Pro Desktop — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF…",
+      "github_url": "https://github.com/archwayjam40/capcut-pro-desktop-portable",
+      "star": 292,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "capcut",
+        "capcut-pro",
+        "capcut-pro-2026",
+        "capcut-pro-desktop",
+        "capcut-pro-desktop-installer",
+        "capcut-pro-desktop-portable",
+        "capcut-pro-desktop-setup",
+        "capcut-pro-desktop-windows",
+        "capcut-pro-portable",
+        "capcut-pro-windows",
+        "capcutprodesktoppro",
+        "capcutprodesktoppro-installe"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "glade1940/comfyui-manager-fp8-x64",
+      "gh_id": 1477254891,
+      "crawl_date": "2026-11-30",
+      "title": "comfyui-manager-fp8-x64",
+      "summary": "ComfyUI Manager — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF in…",
+      "github_url": "https://github.com/glade1940/comfyui-manager-fp8-x64",
+      "star": 290,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "comfyui-manager",
+        "comfyui-manager-2026",
+        "comfyui-manager-fp8",
+        "comfyui-manager-fp8-x64",
+        "comfyui-manager-installer",
+        "comfyui-manager-portable",
+        "comfyui-manager-pro",
+        "comfyui-manager-setup",
+        "comfyui-manager-windows",
+        "comfyuimanagerpro",
+        "comfyuimanagerpro-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "vojtechs199/deepseek-v3-webui-x64",
+      "gh_id": 1477252984,
+      "crawl_date": "2026-11-30",
+      "title": "deepseek-v3-webui-x64",
+      "summary": "DeepSeek V3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF infere…",
+      "github_url": "https://github.com/Vojtechs199/deepseek-v3-webui-x64",
+      "star": 286,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "deepseek-v3-2026",
+        "deepseek-v3-installer",
+        "deepseek-v3-portable",
+        "deepseek-v3-pro",
+        "deepseek-v3-setup",
+        "deepseek-v3-webui",
+        "deepseek-v3-webui-x64",
+        "deepseek-v3-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "ishita5492/millennium-steam-utility",
+      "gh_id": 1477145771,
+      "crawl_date": "2026-11-30",
+      "title": "millennium-steam-utility",
+      "summary": "Millennium Steam — Standalone Windows 10/11 (x64) portable workspace, configurat…",
+      "github_url": "https://github.com/ishita5492/millennium-steam-utility",
+      "star": 280,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "millennium",
+        "millennium-steam",
+        "millennium-steam-2026",
+        "millennium-steam-download",
+        "millennium-steam-portable",
+        "millennium-steam-pro",
+        "millennium-steam-setup",
+        "millennium-steam-utility",
+        "millennium-steam-windows",
+        "millennium-steam-windows-11",
+        "millenniumsteampro",
+        "millenniumsteampro-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "yildiz13158/qwen-3-fp8-x64",
+      "gh_id": 1477253002,
+      "crawl_date": "2026-11-30",
+      "title": "qwen-3-fp8-x64",
+      "summary": "Qwen 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference r…",
+      "github_url": "https://github.com/Yildiz13158/qwen-3-fp8-x64",
+      "star": 276,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "cuda",
+        "qwen",
+        "qwen-3",
+        "qwen-3-2026",
+        "qwen-3-fp8",
+        "qwen-3-fp8-x64",
+        "qwen-3-installer",
+        "qwen-3-portable",
+        "qwen-3-setup",
+        "qwen-3-windows",
+        "qwen-pro"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "zachery243/soundpad-studio",
+      "gh_id": 1477062566,
+      "crawl_date": "2026-11-30",
+      "title": "soundpad-studio",
+      "summary": "Soundpad — Standalone Windows 10/11 (x64) portable workspace, configuration prof…",
+      "github_url": "https://github.com/Zachery243/soundpad-studio",
+      "star": 276,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "soundpad",
+        "soundpad-2026",
+        "soundpad-full",
+        "soundpad-portable",
+        "soundpad-pro",
+        "soundpad-setup",
+        "soundpad-studio",
+        "soundpad-vst",
+        "soundpad-vst3",
+        "soundpad-windows",
+        "soundpad-windows-download",
+        "vst3"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "kafkabronzework/lm-studio-webui-x64",
+      "gh_id": 1477253480,
+      "crawl_date": "2026-11-30",
+      "title": "lm-studio-webui-x64",
+      "summary": "LM Studio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inferenc…",
+      "github_url": "https://github.com/kafkabronzework/lm-studio-webui-x64",
+      "star": 275,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "lm",
+        "lm-studio",
+        "lm-studio-2026",
+        "lm-studio-cuda",
+        "lm-studio-installer",
+        "lm-studio-portable",
+        "lm-studio-setup",
+        "lm-studio-webui",
+        "lm-studio-webui-x64",
+        "lm-studio-windows",
+        "lmstudiocudagguf",
+        "lmstudiocudagguf-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "sanchez175/hunyuanvideo-local-fp8-x64",
+      "gh_id": 1477255303,
+      "crawl_date": "2026-11-30",
+      "title": "hunyuanvideo-local-fp8-x64",
+      "summary": "HunyuanVideo Local — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF…",
+      "github_url": "https://github.com/Sanchez175/hunyuanvideo-local-fp8-x64",
+      "star": 271,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "hunyuanvideo",
+        "hunyuanvideo-local",
+        "hunyuanvideo-local-2026",
+        "hunyuanvideo-local-fp8",
+        "hunyuanvideo-local-fp8-x64",
+        "hunyuanvideo-local-installer",
+        "hunyuanvideo-local-portable",
+        "hunyuanvideo-local-pro",
+        "hunyuanvideo-local-setup",
+        "hunyuanvideo-local-windows",
+        "hunyuanvideolocalpro",
+        "hunyuanvideolocalpro-install"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "firmwareawl171/equicord-setup",
+      "gh_id": 1477061860,
+      "crawl_date": "2026-11-30",
+      "title": "equicord-setup",
+      "summary": "Equicord — Standalone Windows 10/11 (x64) portable workspace, configuration prof…",
+      "github_url": "https://github.com/firmwareawl171/equicord-setup",
+      "star": 270,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "equicord",
+        "equicord-2026",
+        "equicord-download",
+        "equicord-portable",
+        "equicord-pro",
+        "equicord-setup",
+        "equicord-windows",
+        "equicord-windows-11",
+        "portable-app",
+        "software",
+        "windows-10",
+        "windows-11"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "gateway5508/wan-2-1-video-ai-webui-x64",
+      "gh_id": 1477255280,
+      "crawl_date": "2026-11-30",
+      "title": "wan-2-1-video-ai-webui-x64",
+      "summary": "Wan 2.1 Video AI — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF i…",
+      "github_url": "https://github.com/gateway5508/wan-2-1-video-ai-webui-x64",
+      "star": 267,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "wan",
+        "wan-2",
+        "wan-2-1",
+        "wan-2-1-video-ai",
+        "wan-2-1-video-ai-installer",
+        "wan-2-1-video-ai-portable",
+        "wan-2-1-video-ai-webui",
+        "wan-2-1-video-ai-webui-x64",
+        "wan-2-1-video-ai-windows",
+        "wan-2-2026",
+        "wan-2-portable",
+        "wan-2-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "runtimejunit768/winhance-windows-debloater-portable-x64",
+      "gh_id": 1477259636,
+      "crawl_date": "2026-11-30",
+      "title": "winhance-windows-debloater-portable-x64",
+      "summary": "Winhance Windows Debloater — Standalone Windows 10/11 (x64) portable workspace,…",
+      "github_url": "https://github.com/runtimejunit768/winhance-windows-debloater-portable-x64",
+      "star": 259,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "winhance",
+        "winhance-debloater",
+        "winhance-windows",
+        "winhance-windows-2026",
+        "winhance-windows-debloater-download",
+        "winhance-windows-debloater-portable",
+        "winhance-windows-debloater-setup",
+        "winhance-windows-debloater-windows",
+        "winhance-windows-portable",
+        "winhance-windows-windows",
+        "winhancewindows",
+        "winhancewindows-setup"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "lambda53/ark-survival-ascended-mod-menu-x64",
+      "gh_id": 1477262607,
+      "crawl_date": "2026-11-30",
+      "title": "ark-survival-ascended-mod-menu-x64",
+      "summary": "ARK: Survival Ascended — Standalone 64-bit Windows trainer, memory hotkey manage…",
+      "github_url": "https://github.com/lambda53/ark-survival-ascended-mod-menu-x64",
+      "star": 258,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "ark",
+        "ark-cheat",
+        "ark-survival",
+        "ark-survival-ascended",
+        "ark-survival-ascended-cheat",
+        "ark-survival-ascended-mod-menu",
+        "ark-survival-ascended-mod-menu-x64",
+        "ark-survival-ascended-trainer",
+        "ark-survival-cheat",
+        "ark-survival-mod-menu",
+        "ark-survival-trainer",
+        "ark-trainer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "forthsaddle/cursor-ide-manager-x64",
+      "gh_id": 1477250872,
+      "crawl_date": "2026-11-30",
+      "title": "cursor-ide-manager-x64",
+      "summary": "Cursor IDE — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inferen…",
+      "github_url": "https://github.com/forthsaddle/cursor-ide-manager-x64",
+      "star": 258,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "claude-code",
+        "cursor",
+        "cursor-ide",
+        "cursor-ide-2026",
+        "cursor-ide-manager-x64",
+        "cursor-ide-portable",
+        "cursor-ide-pro",
+        "cursor-ide-reset",
+        "cursor-ide-trial-reset",
+        "cursor-ide-windows",
+        "cursor-pro",
+        "deepseek-r1"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "loon24/red-dead-redemption-2-trainer-x64",
+      "gh_id": 1477261149,
+      "crawl_date": "2026-11-30",
+      "title": "red-dead-redemption-2-trainer-x64",
+      "summary": "Red Dead Redemption 2 — Standalone 64-bit Windows trainer, memory hotkey manager…",
+      "github_url": "https://github.com/loon24/red-dead-redemption-2-trainer-x64",
+      "star": 257,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "red",
+        "red-cheat",
+        "red-dead",
+        "red-dead-cheat",
+        "red-dead-mod-menu",
+        "red-dead-redemption",
+        "red-dead-redemption-2-cheat",
+        "red-dead-redemption-2-mod-menu",
+        "red-dead-redemption-2-trainer",
+        "red-dead-redemption-2-trainer-x64",
+        "red-dead-trainer",
+        "red-trainer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "maximilianwallace/swift-executor-pc",
+      "gh_id": 1477055913,
+      "crawl_date": "2026-11-30",
+      "title": "swift-executor-pc",
+      "summary": "Swift Executor — Luau script hub, auto-farm configuration, ESP visual module, an…",
+      "github_url": "https://github.com/maximilianwallace/swift-executor-pc",
+      "star": 254,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Luau",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "luau-executor",
+        "roblox",
+        "roblox-executor",
+        "swift",
+        "swift-download-pc",
+        "swift-executor",
+        "swift-executor-executor",
+        "swift-executor-pc",
+        "swift-keyless",
+        "swift-roblox-executor",
+        "swiftexecutorroblox-setup",
+        "swiftexecutorrobloxpc"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "gatehouse-beacon/v0-ui-generator-unlocker",
+      "gh_id": 1477057067,
+      "crawl_date": "2026-11-30",
+      "title": "v0-ui-generator-unlocker",
+      "summary": "v0 UI Generator — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF in…",
+      "github_url": "https://github.com/gatehouse-beacon/v0-ui-generator-unlocker",
+      "star": 253,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "v0",
+        "v0-ui",
+        "v0-ui-2026",
+        "v0-ui-generator",
+        "v0-ui-generator-pro",
+        "v0-ui-generator-reset",
+        "v0-ui-generator-trial-reset",
+        "v0-ui-generator-windows",
+        "v0-ui-portable",
+        "v0-ui-windows",
+        "v0uigeneratorpro",
+        "v0uigeneratorpro-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "saifuller/windsurf-editor-session-manager-win64",
+      "gh_id": 1477280342,
+      "crawl_date": "2026-11-30",
+      "title": "windsurf-editor-session-manager-win64",
+      "summary": "Windsurf Editor — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF in…",
+      "github_url": "https://github.com/SaiFuller/windsurf-editor-session-manager-win64",
+      "star": 252,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "claude-code",
+        "windsurf",
+        "windsurf-editor",
+        "windsurf-editor-2026",
+        "windsurf-editor-portable",
+        "windsurf-editor-pro",
+        "windsurf-editor-reset",
+        "windsurf-editor-session-manager-win",
+        "windsurf-editor-trial-reset",
+        "windsurf-editor-windows",
+        "windsurfeditorpro",
+        "windsurfeditorpro-installer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "ganderwalnut81/aider-ai-coding-pro-reset-x64",
+      "gh_id": 1477252342,
+      "crawl_date": "2026-11-30",
+      "title": "aider-ai-coding-pro-reset-x64",
+      "summary": "Aider AI Coding — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF in…",
+      "github_url": "https://github.com/ganderwalnut81/aider-ai-coding-pro-reset-x64",
+      "star": 252,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "aider",
+        "aider-ai",
+        "aider-ai-2026",
+        "aider-ai-coding",
+        "aider-ai-coding-pro",
+        "aider-ai-coding-pro-reset",
+        "aider-ai-coding-pro-reset-x64",
+        "aider-ai-coding-reset",
+        "aider-ai-coding-trial-reset",
+        "aider-ai-coding-windows",
+        "aider-ai-portable",
+        "aider-ai-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "olarson908/roo-code-session-manager-x64",
+      "gh_id": 1477251971,
+      "crawl_date": "2026-11-30",
+      "title": "roo-code-session-manager-x64",
+      "summary": "Roo Code — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference…",
+      "github_url": "https://github.com/oLarson908/roo-code-session-manager-x64",
+      "star": 252,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "claude-code",
+        "cursor-pro",
+        "deepseek-r1",
+        "roo",
+        "roo-code",
+        "roo-code-2026",
+        "roo-code-portable",
+        "roo-code-pro",
+        "roo-code-reset",
+        "roo-code-session-manager-x64",
+        "roo-code-trial-reset",
+        "roo-code-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "auk-quill/dead-rails-roblox-script-win64",
+      "gh_id": 1477280344,
+      "crawl_date": "2026-11-30",
+      "title": "dead-rails-roblox-script-win64",
+      "summary": "Dead Rails Roblox Script — Luau script hub, auto-farm configuration, ESP visual…",
+      "github_url": "https://github.com/auk-quill/dead-rails-roblox-script-win64",
+      "star": 251,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Lua",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "dead",
+        "dead-rails",
+        "dead-rails-autofarm",
+        "dead-rails-roblox",
+        "dead-rails-roblox-script",
+        "dead-rails-roblox-script-win64",
+        "dead-rails-roblox-scripthub",
+        "dead-rails-script",
+        "dead-rails-script-pastebin",
+        "dead-script",
+        "roblox-script",
+        "roblox-scripts"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "tuckergallagher149/steamtools-manifest-dlc-unlocker-setup",
+      "gh_id": 1477050711,
+      "crawl_date": "2026-11-30",
+      "title": "steamtools-manifest-dlc-unlocker-setup",
+      "summary": "SteamTools Manifest & DLC Manager — Standalone Windows 10/11 (x64) portable work…",
+      "github_url": "https://github.com/tuckergallagher149/steamtools-manifest-dlc-unlocker-setup",
+      "star": 250,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "depot-downloader",
+        "steam-utility",
+        "steamtools",
+        "steamtools-manifest",
+        "steamtools-manifest-2026",
+        "steamtools-manifest-dlc",
+        "steamtools-manifest-dlc-setup",
+        "steamtools-manifest-portable",
+        "steamtools-manifest-windows",
+        "steamtoolsmanifestdlc",
+        "windows-10",
+        "windows-11"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "kristofer399/krita-ai-diffusion-cuda-x64",
+      "gh_id": 1477257879,
+      "crawl_date": "2026-11-30",
+      "title": "krita-ai-diffusion-cuda-x64",
+      "summary": "Krita AI Diffusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF…",
+      "github_url": "https://github.com/kristofer399/krita-ai-diffusion-cuda-x64",
+      "star": 249,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "krita",
+        "krita-ai",
+        "krita-ai-2026",
+        "krita-ai-diffusion",
+        "krita-ai-diffusion-cuda",
+        "krita-ai-diffusion-cuda-x64",
+        "krita-ai-diffusion-installer",
+        "krita-ai-diffusion-portable",
+        "krita-ai-diffusion-setup",
+        "krita-ai-diffusion-windows",
+        "krita-ai-portable",
+        "krita-ai-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "zofiabanerjee/fooocus-local-sdxl-1-cuda-x64",
+      "gh_id": 1477247215,
+      "crawl_date": "2026-11-30",
+      "title": "fooocus-local-sdxl-1-cuda-x64",
+      "summary": "Fooocus Local Studio SDXL 1-Click Portable — Standalone Windows 10/11 (x64) loca…",
+      "github_url": "https://github.com/ZofiaBanerjee/fooocus-local-sdxl-1-cuda-x64",
+      "star": 249,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "comfyui",
+        "cuda",
+        "deepseek-r1",
+        "fooocus",
+        "fooocus-local-sdxl-1-cuda-x64",
+        "fooocus-sdxl-1",
+        "gguf",
+        "ollama"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-11-30 02:54:14"
     }
   ],
   "meta": {
-    "updated_at": "2026-11-30 01:54:33"
+    "updated_at": "2026-11-30 02:55:01"
   }
 }
