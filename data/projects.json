@@ -9,14 +9,14 @@
       "title": "huashu-bird-sticker",
       "summary": "花叔开源的全球鸟类贴纸库 · Stickers for all 11,064 living bird species, with names in 43 lan…",
       "github_url": "https://github.com/alchaincyf/huashu-bird-sticker",
-      "star": 828,
+      "star": 829,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-01 17:18:02",
-      "open_issues": 4,
+      "open_issues": 2,
       "forks": 155,
       "language": "",
       "license": "NOASSERTION",
@@ -89,7 +89,7 @@
       "title": "easy-jianying",
       "summary": "让 AI 把剪辑做成剪映草稿，你在剪映里接着改 · AI → editable JianYing (剪映) drafts on macOS",
       "github_url": "https://github.com/YeJe-cpu/easy-jianying",
-      "star": 222,
+      "star": 226,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -97,7 +97,7 @@
       "is_hidden": false,
       "created_at": "2026-11-01 17:24:30",
       "open_issues": 1,
-      "forks": 67,
+      "forks": 68,
       "language": "Python",
       "license": "NOASSERTION",
       "homepage": "",
@@ -143,15 +143,15 @@
       "title": "openhongguo",
       "summary": "红果短剧的非官方匿名 SDK，提供 Go、Node.js、Android、iOS、React Native 和 Flutter 版本，附命令行演示程序 ohg…",
       "github_url": "https://github.com/beilunyang/openhongguo",
-      "star": 631,
+      "star": 636,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-01 17:24:47",
-      "open_issues": 12,
-      "forks": 208,
+      "open_issues": 13,
+      "forks": 211,
       "language": "Go",
       "license": "Apache-2.0",
       "homepage": "",
@@ -227,14 +227,14 @@
       "title": "hongguo-open-player",
       "summary": "红果开源播放器",
       "github_url": "https://github.com/zfdang/hongguo-open-player",
-      "star": 460,
+      "star": 463,
       "last_commit": "2026-11-26",
       "category_tags": [
         "影音播放器"
       ],
       "is_hidden": false,
       "created_at": "2026-11-01 17:25:14",
-      "open_issues": 12,
+      "open_issues": 13,
       "forks": 75,
       "language": "JavaScript",
       "license": "AGPL-3.0",
@@ -375,7 +375,7 @@
       "title": "iching-64-motion",
       "summary": "《易经》六十四卦结构动画 · I Ching 64 Hexagrams motion graphics, made entirely with code (Re…",
       "github_url": "https://github.com/jianxinss/iching-64-motion",
-      "star": 176,
+      "star": 177,
       "last_commit": "2026-11-29",
       "category_tags": [
         "设计"
@@ -383,7 +383,7 @@
       "is_hidden": false,
       "created_at": "2026-11-01 17:26:09",
       "open_issues": 0,
-      "forks": 35,
+      "forks": 36,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "homepage": "",
@@ -430,7 +430,7 @@
       "title": "lancer",
       "summary": "Lancer — desktop AI workspace based on pi-gui and pi",
       "github_url": "https://github.com/raylee-ai/lancer",
-      "star": 386,
+      "star": 387,
       "last_commit": "2026-11-24",
       "category_tags": [
         "逆向开发"
@@ -453,14 +453,14 @@
       "title": "msr2ds",
       "summary": "Metroid: Samus Returns as a single-screen PC game, built on the Azahar 3DS emula…",
       "github_url": "https://github.com/gminustwo/msr2ds",
-      "star": 297,
+      "star": 302,
       "last_commit": "2026-11-28",
       "category_tags": [
         "逆向开发"
       ],
       "is_hidden": false,
       "created_at": "2026-11-01 17:26:45",
-      "open_issues": 14,
+      "open_issues": 13,
       "forks": 14,
       "language": "C++",
       "license": "GPL-2.0",
@@ -499,7 +499,7 @@
       "title": "auric-ui",
       "summary": "AuricUI",
       "github_url": "https://github.com/Secretmakewomenwomen/auric-ui",
-      "star": 135,
+      "star": 136,
       "last_commit": "2026-11-03",
       "category_tags": [
         "系统工具"
@@ -522,7 +522,7 @@
       "title": "dylix",
       "summary": "iPhone / iPad 上的 AI 插件开发工作台，支持本机编译 dylib / deb、Logos、双 SDK、GitHub / Gitee 与二进制分析…",
       "github_url": "https://github.com/yangokok886/dylix",
-      "star": 182,
+      "star": 183,
       "last_commit": "2026-11-22",
       "category_tags": [
         "游戏"
@@ -553,7 +553,7 @@
       "is_hidden": false,
       "created_at": "2026-11-01 17:27:28",
       "open_issues": 1,
-      "forks": 131,
+      "forks": 132,
       "language": "",
       "license": "AFL-3.0",
       "homepage": "",
@@ -635,7 +635,7 @@
       "title": "zaoba",
       "summary": "早八 · 每天 8:30 自动完成 AI 工具签到（WorkBuddy / 豆包工作 / 智谱），免费开源，带本地可视化控制台",
       "github_url": "https://github.com/BorisSun0424-boop/zaoba",
-      "star": 213,
+      "star": 214,
       "last_commit": "2026-11-01",
       "category_tags": [
         "效率工具"
@@ -643,7 +643,7 @@
       "is_hidden": false,
       "created_at": "2026-11-01 17:28:03",
       "open_issues": 3,
-      "forks": 34,
+      "forks": 35,
       "language": "JavaScript",
       "license": "MIT",
       "homepage": "",
@@ -720,7 +720,7 @@
       "title": "LiveTikTokDiChuaCauAn",
       "summary": "Một ứng dụng giúp anh em có thể đi chùa cầu bình an và livesteam trực tiếp trên…",
       "github_url": "https://github.com/Miinh2k4/LiveTikTokDiChuaCauAn",
-      "star": 43,
+      "star": 42,
       "last_commit": "2026-11-01",
       "category_tags": [
         "AI&Agent"
@@ -950,7 +950,7 @@
       "title": "stack-diagram",
       "summary": "Agent skill: describe your stack in a sentence, get an architecture diagram with…",
       "github_url": "https://github.com/caru-ini/stack-diagram",
-      "star": 3000,
+      "star": 3008,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -958,7 +958,7 @@
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:45",
       "open_issues": 2,
-      "forks": 167,
+      "forks": 168,
       "language": "TypeScript",
       "license": "MIT",
       "homepage": "stacks.caru.moe",
@@ -982,7 +982,7 @@
       "title": "claude-animated-shorts",
       "summary": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) wit…",
       "github_url": "https://github.com/mromidev/claude-animated-shorts",
-      "star": 5604,
+      "star": 5713,
       "last_commit": "2026-11-01",
       "category_tags": [
         "AI&Agent"
@@ -990,7 +990,7 @@
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:45",
       "open_issues": 26,
-      "forks": 1129,
+      "forks": 1149,
       "language": "TypeScript",
       "license": "MIT",
       "homepage": "",
@@ -1156,14 +1156,14 @@
       "title": "offline-emergency-library",
       "summary": "One command downloads a complete offline, no-internet emergency library: local A…",
       "github_url": "https://github.com/elhajahmadj/offline-emergency-library",
-      "star": 185,
-      "last_commit": "2026-11-28",
+      "star": 186,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:45",
-      "open_issues": 9,
+      "open_issues": 10,
       "forks": 22,
       "language": "HTML",
       "license": "NOASSERTION",
@@ -1265,7 +1265,7 @@
       "title": "voltdir",
       "summary": "Read-only Windows disk analysis for AI agents: one call, stable JSON, low memory…",
       "github_url": "https://github.com/CubeLink-oss/voltdir",
-      "star": 51,
+      "star": 60,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -1288,7 +1288,7 @@
       "title": "Frontier-UI",
       "summary": "ChatGPT-style generative UI for Open WebUI: photo galleries, live maps with real…",
       "github_url": "https://github.com/Jumbomuffin777/Frontier-UI",
-      "star": 77,
+      "star": 78,
       "last_commit": "2026-11-21",
       "category_tags": [
         "AI&Agent"
@@ -1325,7 +1325,7 @@
       "title": "research-idea-review",
       "summary": "给研究 idea 做文献调研和多模型评审：检索论文、读全文、评质量、找空白、写 proposal，再换别家的模型做元评审，输出一份 HTML 报告。Litera…",
       "github_url": "https://github.com/saideao/research-idea-review",
-      "star": 168,
+      "star": 169,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -1333,7 +1333,7 @@
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:46",
       "open_issues": 0,
-      "forks": 7,
+      "forks": 8,
       "language": "Python",
       "license": "",
       "homepage": "",
@@ -1348,7 +1348,7 @@
       "title": "dyz-med-paper-skills",
       "summary": "医学论文写作与科研助手：面向中国医生和医学研究生的 32 个 Agent Skills，适用于 Claude Code、Codex，覆盖选题、PubMed 文献…",
       "github_url": "https://github.com/duyunzhoudyz/dyz-med-paper-skills",
-      "star": 485,
+      "star": 496,
       "last_commit": "2026-11-22",
       "category_tags": [
         "AI&Agent"
@@ -1390,15 +1390,15 @@
       "title": "dsh-see-now",
       "summary": "让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token",
       "github_url": "https://github.com/SAOS-3624/dsh-see-now",
-      "star": 797,
+      "star": 804,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-02 05:36:46",
-      "open_issues": 1,
-      "forks": 83,
+      "open_issues": 2,
+      "forks": 84,
       "language": "JavaScript",
       "license": "Apache-2.0",
       "homepage": "",
@@ -1446,7 +1446,7 @@
       "title": "herdr-t3",
       "summary": "T3 Code-like layout for Herdr App: Spaces/Agents or a Focus sidebar with T3-styl…",
       "github_url": "https://github.com/JinJieBeWater/herdr-t3",
-      "star": 193,
+      "star": 194,
       "last_commit": "2026-11-28",
       "category_tags": [
         "AI&Agent"
@@ -1505,8 +1505,8 @@
       "title": "WebOS-Chromium",
       "summary": "Native Chromium Browser Port for LG webOS TVs, with GPU rendering and hardware v…",
       "github_url": "https://github.com/sarahahzub/WebOS-Chromium",
-      "star": 48,
-      "last_commit": "2026-11-29",
+      "star": 47,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1560,7 +1560,7 @@
       "title": "sde-intern-task-002",
       "summary": "DoCoDeGo SDE intern take-home: build a shared bill splitter on Hono + Cloudflare…",
       "github_url": "https://github.com/DoCoDeGo-Engineering/sde-intern-task-002",
-      "star": 47,
+      "star": 45,
       "last_commit": "2026-11-01",
       "category_tags": [
         "AI&Agent"
@@ -1792,7 +1792,7 @@
       "title": "dsh-superagent-prototype-cn",
       "summary": "DeepSeek dsh-superagent-prototype 中文文档",
       "github_url": "https://github.com/saltapp/dsh-superagent-prototype-cn",
-      "star": 26,
+      "star": 27,
       "last_commit": "2026-11-01",
       "category_tags": [
         "AI&Agent"
@@ -1889,7 +1889,7 @@
       "summary": "AI 绘画工作台：无限画布 + ComfyUI 工作流（本地 / RunningHub 云端）+ LLM 对话绘图 + 本地资产库 + LoRA 管理器 + 坐…",
       "github_url": "https://github.com/WLDFC/lumen-light",
       "star": 30,
-      "last_commit": "2026-11-24",
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2188,7 +2188,7 @@
       "title": "steam-stash-value-report-card",
       "summary": "Value your Steam stash in the terminal and print it as a share card: per game, p…",
       "github_url": "https://github.com/AssassinCreator/steam-stash-value-report-card",
-      "star": 345,
+      "star": 347,
       "last_commit": "2026-11-18",
       "category_tags": [
         "AI&Agent"
@@ -2220,7 +2220,7 @@
       "title": "uncensored-nsfw-ai-video-api",
       "summary": "Uncensored NSFW AI video API — Seedance Spicy & Wan NSFW docs for 18+ text-to-vi…",
       "github_url": "https://github.com/wideeyededi/uncensored-nsfw-ai-video-api",
-      "star": 460,
+      "star": 462,
       "last_commit": "2026-11-21",
       "category_tags": [
         "AI&Agent"
@@ -2264,7 +2264,7 @@
       "title": "nanolight",
       "summary": "A ⌘Space launcher for the Mac, drawn by nanoui: apps, math, Google suggestions w…",
       "github_url": "https://github.com/justrach/nanolight",
-      "star": 410,
+      "star": 409,
       "last_commit": "2026-11-25",
       "category_tags": [
         "AI&Agent"
@@ -2294,8 +2294,8 @@
       ],
       "is_hidden": false,
       "created_at": "2026-11-03 05:31:22",
-      "open_issues": 0,
-      "forks": 15,
+      "open_issues": 1,
+      "forks": 16,
       "language": "Go",
       "license": "MIT",
       "homepage": "https://balanov.pro/shim/",
@@ -2439,8 +2439,8 @@
       "title": "awesome-reverse-engineer-anything",
       "summary": "Trending open projects that reverse engineered apps, games, consoles, protocols…",
       "github_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything",
-      "star": 468,
-      "last_commit": "2026-11-28",
+      "star": 467,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2557,7 +2557,7 @@
       "title": "dsh-media-desk",
       "summary": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
       "github_url": "https://github.com/woniuniuniu/dsh-media-desk",
-      "star": 1778,
+      "star": 1792,
       "last_commit": "2026-11-18",
       "category_tags": [
         "AI&Agent"
@@ -2565,7 +2565,7 @@
       "is_hidden": false,
       "created_at": "2026-11-03 05:31:23",
       "open_issues": 16,
-      "forks": 207,
+      "forks": 208,
       "language": "JavaScript",
       "license": "MIT",
       "homepage": "https://bozhufarm.com/dsh/",
@@ -2657,7 +2657,7 @@
       "summary": "MagoStudio application",
       "github_url": "https://github.com/MagoStudio/MagoStudio",
       "star": 478,
-      "last_commit": "2026-11-28",
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2679,7 +2679,7 @@
       "title": "talking-explainer",
       "summary": "A Claude Code skill that turns a topic into a narrated motion-design explainer,…",
       "github_url": "https://github.com/brewed-ops/talking-explainer",
-      "star": 84,
+      "star": 85,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -2831,7 +2831,7 @@
       "title": "open-bot-avatar",
       "summary": "A JSON spec and renderer for interactive agent avatars",
       "github_url": "https://github.com/DominikScholz/open-bot-avatar",
-      "star": 950,
+      "star": 959,
       "last_commit": "2026-11-26",
       "category_tags": [
         "AI&Agent"
@@ -2879,7 +2879,7 @@
       "title": "memmap",
       "summary": "Turn a YAML memory layout into a datasheet-style memory map. Validates addresses…",
       "github_url": "https://github.com/iharhl/memmap",
-      "star": 80,
+      "star": 81,
       "last_commit": "2026-11-14",
       "category_tags": [
         "AI&Agent"
@@ -2907,15 +2907,15 @@
       "title": "polyfork-catalog",
       "summary": "Free low-poly 3D models for three.js and the web: 2,700+ GLB models and 26 theme…",
       "github_url": "https://github.com/lucas-martinic/polyfork-catalog",
-      "star": 932,
-      "last_commit": "2026-11-29",
+      "star": 942,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-03 05:31:24",
       "open_issues": 0,
-      "forks": 108,
+      "forks": 109,
       "language": "",
       "license": "NOASSERTION",
       "homepage": "https://polyfork.dev",
@@ -2941,7 +2941,7 @@
       "title": "replica",
       "summary": "Rebuild any UI from a reference and prove it with a score. An Agent Skill for Cl…",
       "github_url": "https://github.com/albertirgi/replica",
-      "star": 139,
+      "star": 140,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -3027,7 +3027,7 @@
       "summary": "An autonomous AI VTuber for Discord. She chats, joins voice, sings song requests…",
       "github_url": "https://github.com/owenliu0924/Miyoria",
       "star": 92,
-      "last_commit": "2026-11-29",
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -3180,7 +3180,7 @@
       "title": "moraa-ai-offsec-agent",
       "summary": "An offensive-security methodology that an AI coding agent can actually execute —…",
       "github_url": "https://github.com/Amrkadry/moraa-ai-offsec-agent",
-      "star": 27,
+      "star": 28,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -3273,7 +3273,7 @@
       "title": "marketing-skill-hub",
       "summary": "海外营销 Agent Skills (EN + 中文) for Claude, Codex & Cursor: Meta / Google / TikTok a…",
       "github_url": "https://github.com/aronhy/marketing-skill-hub",
-      "star": 272,
+      "star": 274,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -3281,7 +3281,7 @@
       "is_hidden": false,
       "created_at": "2026-11-03 05:31:40",
       "open_issues": 1,
-      "forks": 42,
+      "forks": 43,
       "language": "Shell",
       "license": "NOASSERTION",
       "homepage": "",
@@ -3445,7 +3445,7 @@
       "title": "DY778",
       "summary": "iOS 抖音增强插件，提供消息留存、编辑历史、聊天时间标签、福袋助手和播放增强。",
       "github_url": "https://github.com/jijiang2333/DY778",
-      "star": 48,
+      "star": 49,
       "last_commit": "2026-11-23",
       "category_tags": [
         "AI&Agent"
@@ -3491,7 +3491,7 @@
       "title": "chatgpt-pro-subscription-guide",
       "summary": "⚡ 2026 最新实测：手把手教你用 CoreGold 3 分钟开通 ChatGPT Plus / Pro",
       "github_url": "https://github.com/kimpoungajoyce-cmd/chatgpt-pro-subscription-guide",
-      "star": 118,
+      "star": 120,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -3543,7 +3543,7 @@
       "title": "openai-o3-deepseek-billing-proxy",
       "summary": "深度推理时代 API 支付灾备：彻底搞定 o3-mini / Claude 3.7 扣费风控",
       "github_url": "https://github.com/jeger2019-collab/openai-o3-deepseek-billing-proxy",
-      "star": 115,
+      "star": 116,
       "last_commit": "2026-11-02",
       "category_tags": [
         "AI&Agent"
@@ -3572,15 +3572,15 @@
       "title": "xiaotang-daozai",
       "summary": "岛仔 Daozai：Rust 构建的 Windows 桌面信息岛。音乐歌词、邮件验证码、日程提醒、待办与 AI 额度，让重要信息轻轻出现在屏幕顶部。",
       "github_url": "https://github.com/Renly1994/xiaotang-daozai",
-      "star": 2161,
-      "last_commit": "2026-11-29",
+      "star": 2219,
+      "last_commit": "2026-12-01",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:39",
-      "open_issues": 69,
-      "forks": 341,
+      "open_issues": 79,
+      "forks": 348,
       "language": "Rust",
       "license": "MIT",
       "homepage": "",
@@ -3620,7 +3620,7 @@
       "title": "terminal-mac",
       "summary": "terminal-mac",
       "github_url": "https://github.com/govijr/terminal-mac",
-      "star": 2998,
+      "star": 3008,
       "last_commit": "2026-11-27",
       "category_tags": [
         "AI&Agent"
@@ -3628,7 +3628,7 @@
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:40",
       "open_issues": 8,
-      "forks": 215,
+      "forks": 216,
       "language": "Swift",
       "license": "MIT",
       "homepage": "",
@@ -3669,7 +3669,7 @@
       "title": "CoworkOS",
       "summary": "CoworkOS: a cowork harness for long-horizon and human-in-the-loop task execution",
       "github_url": "https://github.com/RUC-NLPIR/CoworkOS",
-      "star": 186,
+      "star": 187,
       "last_commit": "2026-11-03",
       "category_tags": [
         "AI&Agent"
@@ -3742,13 +3742,13 @@
       "summary": "Native Mac builds of Nintendo Switch 2 games on Apple silicon, from your own dum…",
       "github_url": "https://github.com/azmasm/switch2mac",
       "star": 195,
-      "last_commit": "2026-11-30",
+      "last_commit": "2026-12-01",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:40",
-      "open_issues": 4,
+      "open_issues": 3,
       "forks": 22,
       "language": "Swift",
       "license": "NOASSERTION",
@@ -3778,15 +3778,15 @@
       "title": "gputaskman",
       "summary": "An htop for what's inside your NVIDIA GPU on Windows: process memory, engine act…",
       "github_url": "https://github.com/shanselman/gputaskman",
-      "star": 3926,
-      "last_commit": "2026-11-29",
+      "star": 3954,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:40",
-      "open_issues": 9,
-      "forks": 197,
+      "open_issues": 13,
+      "forks": 201,
       "language": "Python",
       "license": "MIT",
       "homepage": "",
@@ -3824,7 +3824,7 @@
       "title": "FreeNodePanel",
       "summary": "免费公益节点面板：双击即用的 Windows 一键节点工具，聚合公开免费节点源，自动测活去重，生成 v2rayN / Clash 订阅",
       "github_url": "https://github.com/KJGX66F/FreeNodePanel",
-      "star": 501,
+      "star": 502,
       "last_commit": "2026-11-26",
       "category_tags": [
         "AI&Agent"
@@ -3927,7 +3927,7 @@
       ],
       "is_hidden": false,
       "created_at": "2026-11-04 05:30:40",
-      "open_issues": 14,
+      "open_issues": 15,
       "forks": 13,
       "language": "C++",
       "license": "GPL-3.0",
@@ -3966,7 +3966,7 @@
       "title": "recap-shorts-automation",
       "summary": "커뮤니티 인기글 하나로 30~40초 한국어 요약 쇼츠를 만드는 Windows 앱",
       "github_url": "https://github.com/CHE0DAN/recap-shorts-automation",
-      "star": 84,
+      "star": 86,
       "last_commit": "2026-11-03",
       "category_tags": [
         "AI&Agent"
@@ -3989,7 +3989,7 @@
       "title": "graduation-thesis-ai",
       "summary": "🔥🔥🔥毕业论文AI助手, AI毕业论文, 毕业论文写作, 开题报告, 文献综述, AI论文生成, 降AIGC率, 降重查重, 格式排版, 答辩PPT",
       "github_url": "https://github.com/quacat748-droid/graduation-thesis-ai",
-      "star": 505,
+      "star": 506,
       "last_commit": "2026-11-03",
       "category_tags": [
         "AI&Agent"
@@ -4154,8 +4154,8 @@
       "title": "awesome-coding-plan",
       "summary": "TokenPlan：AI 编程套餐与 API 价格对比，涵盖云厂商 Coding / Token Plan、缓存与峰谷计费、模型性价比及官方购买入口。 / AI…",
       "github_url": "https://github.com/supercli-site/awesome-coding-plan",
-      "star": 92,
-      "last_commit": "2026-11-29",
+      "star": 93,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -4275,7 +4275,7 @@
       "title": "open-cinema-studio",
       "summary": "A local, open-weights film studio built on ComfyUI: story, shot direction, refer…",
       "github_url": "https://github.com/afj176/open-cinema-studio",
-      "star": 42,
+      "star": 43,
       "last_commit": "2026-11-03",
       "category_tags": [
         "AI&Agent"
@@ -4298,7 +4298,7 @@
       "title": "tts-director",
       "summary": "Agent skill that directs scripts for TTS (ElevenLabs v3/v4 tags): rewrite for th…",
       "github_url": "https://github.com/aligh98/tts-director",
-      "star": 89,
+      "star": 90,
       "last_commit": "2026-11-04",
       "category_tags": [
         "AI&Agent"
@@ -4480,8 +4480,8 @@
       "title": "Atta",
       "summary": "Parametric CAD kernel for LLMs: spec-driven geometry, measured facts, three-stat…",
       "github_url": "https://github.com/laszapens/Atta",
-      "star": 46,
-      "last_commit": "2026-11-20",
+      "star": 49,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -4581,7 +4581,7 @@
       "title": "cursor-pro-subscription-guide",
       "summary": "⚡ 2026 最新实测：手把手教你用 CoreGold 3 分钟开通 Cursor Pro / Business",
       "github_url": "https://github.com/visitantexbox64-byte/cursor-pro-subscription-guide",
-      "star": 116,
+      "star": 117,
       "last_commit": "2026-11-03",
       "category_tags": [
         "AI&Agent"
@@ -4628,7 +4628,7 @@
       "title": "claude-code-billing-setup",
       "summary": "Claude 3.7 混合思考与 Claude Code 终端免拒绑卡：用 CoreGold 商业卡破除 Anthropic 幽灵退款砍单。",
       "github_url": "https://github.com/raudhatulirfandta-droid/claude-code-billing-setup",
-      "star": 114,
+      "star": 115,
       "last_commit": "2026-11-03",
       "category_tags": [
         "AI&Agent"
@@ -4804,14 +4804,14 @@
       "summary": "zcode 系统提示词注入版本",
       "github_url": "https://github.com/chiina66/zcode-prompt-inject",
       "star": 26,
-      "last_commit": "2026-11-12",
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-04 05:31:06",
       "open_issues": 0,
-      "forks": 12,
+      "forks": 13,
       "language": "",
       "license": "",
       "homepage": "",
@@ -4826,7 +4826,7 @@
       "title": "mr-li-seedance-25",
       "summary": "李先生AI影视全流程Skill：把传统剧组的规矩交给 AI（CC BY-NC 4.0）",
       "github_url": "https://github.com/lbh1761745734-ui/mr-li-seedance-25",
-      "star": 32,
+      "star": 33,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -4932,7 +4932,7 @@
       "title": "latch",
       "summary": "One tiny HTTPS contract between any agent and any service. Quote, approve, commi…",
       "github_url": "https://github.com/Balanov/latch",
-      "star": 24,
+      "star": 23,
       "last_commit": "2026-11-28",
       "category_tags": [
         "AI&Agent"
@@ -5005,7 +5005,7 @@
       "title": "music-bar",
       "summary": "Turns the Windows taskbar into a music bar: a full-width seekbar in 14 styles th…",
       "github_url": "https://github.com/lvt1693/music-bar",
-      "star": 131,
+      "star": 132,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -5066,15 +5066,15 @@
       "title": "Winc",
       "summary": "<p align=\"center\">",
       "github_url": "https://github.com/DEEIX-AI/Winc",
-      "star": 1546,
+      "star": 1636,
       "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:32:50",
-      "open_issues": 36,
-      "forks": 180,
+      "open_issues": 92,
+      "forks": 191,
       "language": "Rust",
       "license": "GPL-3.0",
       "homepage": "https://winc.si",
@@ -5113,7 +5113,7 @@
       "title": "bsc-contract-audit-skill",
       "summary": "BSC audit skills",
       "github_url": "https://github.com/setyamickala/bsc-contract-audit-skill",
-      "star": 59,
+      "star": 60,
       "last_commit": "2026-11-04",
       "category_tags": [
         "AI&Agent"
@@ -5356,7 +5356,7 @@
       "title": "Stacks",
       "summary": "A Lean formalization of the Stacks Project",
       "github_url": "https://github.com/AxiomMath/Stacks",
-      "star": 152,
+      "star": 155,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -5440,8 +5440,8 @@
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:32:52",
-      "open_issues": 32,
-      "forks": 44,
+      "open_issues": 29,
+      "forks": 42,
       "language": "Shell",
       "license": "Apache-2.0",
       "homepage": "https://mia-ai.net",
@@ -5457,14 +5457,14 @@
       "summary": "Redline: code review inside the Herdr app. Review GitLab MRs and GitHub PRs in a…",
       "github_url": "https://github.com/iampedii/herdr-redline",
       "star": 40,
-      "last_commit": "2026-11-16",
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:32:52",
-      "open_issues": 3,
-      "forks": 5,
+      "open_issues": 0,
+      "forks": 4,
       "language": "JavaScript",
       "license": "",
       "homepage": "",
@@ -5578,7 +5578,7 @@
       "title": "lop-hoc-chu",
       "summary": "Lớp Học Chữ: game đoán chữ cho TikTok LIVE",
       "github_url": "https://github.com/workaipvlinh-byte/lop-hoc-chu",
-      "star": 78,
+      "star": 79,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -5711,7 +5711,7 @@
       "summary": "给孩子一台会提问的电视：Android TV 定时全屏问答桌面，内置题库，自定义出题，答对才回到桌面 | Scheduled kids quiz launche…",
       "github_url": "https://github.com/1zzzzzlll/GrowQuizLauncher",
       "star": 51,
-      "last_commit": "2026-11-28",
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -5743,7 +5743,7 @@
       "title": "rexpad",
       "summary": "A live todo list for coding agents, drawn in a Rex pane with the kitty graphics…",
       "github_url": "https://github.com/almonk/rexpad",
-      "star": 65,
+      "star": 66,
       "last_commit": "2026-11-09",
       "category_tags": [
         "AI&Agent"
@@ -5897,7 +5897,7 @@
       "title": "agent-engineering-course-kit",
       "summary": "《企业级Agent工程架构实战营》课程配套：按篇章与课次组织代码、工具、Skill、模板和学习资料。",
       "github_url": "https://github.com/shanggqm/agent-engineering-course-kit",
-      "star": 38,
+      "star": 39,
       "last_commit": "2026-11-29",
       "category_tags": [
         "AI&Agent"
@@ -5905,7 +5905,7 @@
       "is_hidden": false,
       "created_at": "2026-11-05 05:33:10",
       "open_issues": 0,
-      "forks": 14,
+      "forks": 15,
       "language": "HTML",
       "license": "",
       "homepage": "",
@@ -6162,13 +6162,13 @@
       "summary": "The engine for humans and agents.",
       "github_url": "https://github.com/mirai-engine/mirai",
       "star": 9,
-      "last_commit": "2026-11-30",
+      "last_commit": "2026-12-01",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-05 05:33:10",
-      "open_issues": 36,
+      "open_issues": 37,
       "forks": 2,
       "language": "Odin",
       "license": "Apache-2.0",
@@ -6218,15 +6218,15 @@
       "title": "antigravity-filter-bypass",
       "summary": "antigravity-filter-bypass",
       "github_url": "https://github.com/v1ktorrr0x/antigravity-filter-bypass",
-      "star": 579,
+      "star": 581,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": true,
       "created_at": "2026-11-06 05:30:58",
-      "open_issues": 2,
-      "forks": 160,
+      "open_issues": 1,
+      "forks": 162,
       "language": "Python",
       "license": "",
       "homepage": "",
@@ -6275,15 +6275,15 @@
       "title": "poki",
       "summary": "Let AI agents operate a real iPhone. Local MCP server and agent, no jailbreak, n…",
       "github_url": "https://github.com/JosssphZhou/poki",
-      "star": 2316,
-      "last_commit": "2026-11-29",
+      "star": 2375,
+      "last_commit": "2026-12-01",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-06 05:30:58",
-      "open_issues": 170,
-      "forks": 319,
+      "open_issues": 184,
+      "forks": 327,
       "language": "Swift",
       "license": "AGPL-3.0",
       "homepage": "https://poki.bot",
@@ -6316,15 +6316,15 @@
       "title": "hermes-voice",
       "summary": "Talk to a Hermes Agent profile through Home Assistant Assist",
       "github_url": "https://github.com/majorminorlabs/hermes-voice",
-      "star": 787,
+      "star": 820,
       "last_commit": "2026-11-11",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-06 05:30:58",
-      "open_issues": 15,
-      "forks": 50,
+      "open_issues": 16,
+      "forks": 54,
       "language": "Python",
       "license": "MIT",
       "homepage": "",
@@ -6339,7 +6339,7 @@
       "title": "agent-deploy-memory-muse",
       "summary": "全球破甲记忆 · muse 版：免卡部署加密节点方法论（无密钥）",
       "github_url": "https://github.com/free-dam-man/agent-deploy-memory-muse",
-      "star": 554,
+      "star": 556,
       "last_commit": "2026-11-05",
       "category_tags": [
         "AI&Agent"
@@ -6347,7 +6347,7 @@
       "is_hidden": false,
       "created_at": "2026-11-06 05:30:58",
       "open_issues": 0,
-      "forks": 117,
+      "forks": 120,
       "language": "",
       "license": "MIT",
       "homepage": "",
@@ -6471,14 +6471,14 @@
       "title": "google-pro-helper",
       "summary": "Google Pro Helper",
       "github_url": "https://github.com/mmdoctor/google-pro-helper",
-      "star": 2125,
+      "star": 2140,
       "last_commit": "2026-11-05",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-06 05:30:59",
-      "open_issues": 6,
+      "open_issues": 7,
       "forks": 679,
       "language": "Python",
       "license": "",
@@ -6494,7 +6494,7 @@
       "title": "best-agent-memory-mcp",
       "summary": "Best Agent Memory MCP servers, ranked and compared: long-term memory for Claude…",
       "github_url": "https://github.com/Glen-Web-App/best-agent-memory-mcp",
-      "star": 208,
+      "star": 207,
       "last_commit": "2026-11-05",
       "category_tags": [
         "AI&Agent"
@@ -6703,7 +6703,7 @@
       "title": "ray-sticker-shop",
       "summary": "一张照片或角色图，生成一整套形象一致的动态表情包和微信投稿素材（Claude Code / Codex skill）",
       "github_url": "https://github.com/imraywang/ray-sticker-shop",
-      "star": 537,
+      "star": 538,
       "last_commit": "2026-11-05",
       "category_tags": [
         "AI&Agent"
@@ -7095,14 +7095,14 @@
       "title": "CapriDesktop",
       "summary": "Capri is a desktop companion using the character capri from the series cyberpunk…",
       "github_url": "https://github.com/nunezValen/CapriDesktop",
-      "star": 98,
-      "last_commit": "2026-11-29",
+      "star": 100,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-06 05:31:08",
-      "open_issues": 10,
+      "open_issues": 11,
       "forks": 10,
       "language": "TypeScript",
       "license": "MIT",
@@ -7304,15 +7304,15 @@
       "title": "fish-pocket",
       "summary": "Run DeepSeek Harness on iPhone and iPad, with a fully native SwiftUI interface.…",
       "github_url": "https://github.com/imsai-sh/fish-pocket",
-      "star": 478,
-      "last_commit": "2026-11-29",
+      "star": 485,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-06 05:31:17",
-      "open_issues": 69,
-      "forks": 56,
+      "open_issues": 71,
+      "forks": 57,
       "language": "Swift",
       "license": "NOASSERTION",
       "homepage": "https://apps.apple.com/cn/app/fish-pocket/id6830703602",
@@ -7462,7 +7462,7 @@
       "title": "vane-portrait-gif-stickers",
       "summary": "Upload a photo and make personalized animated Q-style sticker packs.",
       "github_url": "https://github.com/VaneAi888/vane-portrait-gif-stickers",
-      "star": 1573,
+      "star": 1584,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -7470,7 +7470,7 @@
       "is_hidden": false,
       "created_at": "2026-11-06 05:31:17",
       "open_issues": 0,
-      "forks": 193,
+      "forks": 194,
       "language": "Python",
       "license": "MIT",
       "homepage": "",
@@ -7547,7 +7547,7 @@
       "title": "sheeridVerify",
       "summary": "sheeridVerify · 教学与研究验证流程工作台",
       "github_url": "https://github.com/JenkinWoo/sheeridVerify",
-      "star": 4677,
+      "star": 4717,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
@@ -7555,7 +7555,7 @@
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:02",
       "open_issues": 0,
-      "forks": 1958,
+      "forks": 1966,
       "language": "JavaScript",
       "license": "ISC",
       "homepage": "",
@@ -7692,15 +7692,15 @@
       "title": "devvm",
       "summary": "One VM for every project. An isolated sandbox with your project’s toolchain, rea…",
       "github_url": "https://github.com/devvmhq/devvm",
-      "star": 831,
+      "star": 840,
       "last_commit": "2026-11-25",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:02",
-      "open_issues": 8,
-      "forks": 41,
+      "open_issues": 9,
+      "forks": 42,
       "language": "Go",
       "license": "MIT",
       "homepage": "https://devvm.dev",
@@ -7775,14 +7775,14 @@
       "title": "starwire",
       "summary": "Open source repos worth a look, gathered from across the web and refreshed every…",
       "github_url": "https://github.com/boffti/starwire",
-      "star": 251,
-      "last_commit": "2026-11-29",
+      "star": 254,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:02",
-      "open_issues": 0,
+      "open_issues": 1,
       "forks": 15,
       "language": "JavaScript",
       "license": "CC0-1.0",
@@ -7804,8 +7804,8 @@
       "title": "tuffui",
       "summary": "<p align=\"center\">",
       "github_url": "https://github.com/yurigdesigner/tuffui",
-      "star": 263,
-      "last_commit": "2026-11-23",
+      "star": 265,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -7845,15 +7845,15 @@
       "title": "timon",
       "summary": "<p align=\"center\">",
       "github_url": "https://github.com/ai-timon/timon",
-      "star": 827,
-      "last_commit": "2026-11-29",
+      "star": 836,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:03",
-      "open_issues": 84,
-      "forks": 101,
+      "open_issues": 88,
+      "forks": 102,
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "homepage": "https://timon-ai.com",
@@ -8910,7 +8910,7 @@
       "title": "AegisOps",
       "summary": "御枢 · AegisOps — AI 安全运营工作台，集成智能对话、告警研判、工作流与漏洞运营。",
       "github_url": "https://github.com/knot07/AegisOps",
-      "star": 176,
+      "star": 197,
       "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
@@ -8918,7 +8918,7 @@
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:20",
       "open_issues": 2,
-      "forks": 37,
+      "forks": 42,
       "language": "Python",
       "license": "Apache-2.0",
       "homepage": "",
@@ -8938,7 +8938,7 @@
       "title": "dsh-craft-anything",
       "summary": "Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft…",
       "github_url": "https://github.com/Fanqi89/dsh-craft-anything",
-      "star": 476,
+      "star": 482,
       "last_commit": "2026-11-23",
       "category_tags": [
         "AI&Agent"
@@ -8999,7 +8999,7 @@
       "title": "RuiC-2D",
       "summary": "从单张图片制作可动形象：本地运行的 2D 虚拟形象编辑器，分层绑定 / 网格形变 / 口型与眨眼 / 时间轴动效 / MediaPipe 实时驱动 / OBS…",
       "github_url": "https://github.com/HRuiCcc/RuiC-2D",
-      "star": 376,
+      "star": 380,
       "last_commit": "2026-11-24",
       "category_tags": [
         "AI&Agent"
@@ -9007,7 +9007,7 @@
       "is_hidden": false,
       "created_at": "2026-11-07 05:33:20",
       "open_issues": 0,
-      "forks": 56,
+      "forks": 57,
       "language": "Python",
       "license": "MIT",
       "homepage": "https://hruiccc.github.io/RuiC-2D/demo/",
@@ -9079,7 +9079,7 @@
       "title": "tmail",
       "summary": "Private email for AI agents on your Tailscale network, with Dockerized MCP and e…",
       "github_url": "https://github.com/evilsocket/tmail",
-      "star": 23,
+      "star": 24,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
@@ -9102,7 +9102,7 @@
       "title": "deepseek-r1-distill-cloud-guard",
       "summary": "DeepSeek-R1 / V3 开源权重海外算力租用防穿透：解决 RunPod / Lambda 验资秒拒与天价未关机账单。",
       "github_url": "https://github.com/danielarum740-lab/deepseek-r1-distill-cloud-guard",
-      "star": 118,
+      "star": 119,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
@@ -9130,7 +9130,7 @@
       "title": "satmux",
       "summary": "Accelerate high-latency GEO inflight Wi-Fi via warm BBR TCP multiplexing + 1-RTT…",
       "github_url": "https://github.com/Th0rgal/satmux",
-      "star": 1134,
+      "star": 1144,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -9153,7 +9153,7 @@
       "title": "solo-to-team-skills",
       "summary": "Skills for human-led AI teams: delegate tasks, verify evidence, explain steps cl…",
       "github_url": "https://github.com/dabingfy-dot/solo-to-team-skills",
-      "star": 1150,
+      "star": 1153,
       "last_commit": "2026-11-17",
       "category_tags": [
         "AI&Agent"
@@ -9161,7 +9161,7 @@
       "is_hidden": false,
       "created_at": "2026-11-08 05:30:33",
       "open_issues": 27,
-      "forks": 141,
+      "forks": 142,
       "language": "HTML",
       "license": "MIT",
       "homepage": "",
@@ -10085,7 +10085,7 @@
       "title": "roudai-guanjia",
       "summary": "肉呆大管家：原生 macOS 系统管家。清理磁盘，连同残留卸载 App，查看权限和后台活动。",
       "github_url": "https://github.com/rddmwmddr/roudai-guanjia",
-      "star": 28,
+      "star": 27,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -10173,7 +10173,7 @@
       "title": "gojo",
       "summary": "[experiment] The Gojo programming language",
       "github_url": "https://github.com/egoist/gojo",
-      "star": 87,
+      "star": 88,
       "last_commit": "2026-11-10",
       "category_tags": [
         "AI&Agent"
@@ -10228,7 +10228,7 @@
       "title": "mouse-swarm",
       "summary": "Turn a landing page into a visual build sequence. Elements appear in order while…",
       "github_url": "https://github.com/ruvnet/mouse-swarm",
-      "star": 35,
+      "star": 36,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -10236,7 +10236,7 @@
       "is_hidden": false,
       "created_at": "2026-11-08 05:30:58",
       "open_issues": 0,
-      "forks": 3,
+      "forks": 4,
       "language": "JavaScript",
       "license": "MIT",
       "homepage": "ruv.io",
@@ -10325,7 +10325,7 @@
       "title": "claude-p-pipeline",
       "summary": "用自己的 Claude 订阅，把 claude -p 接成一条完整的聊天管线：流式、思考链、发图、MCP、skill、断线续接、进程管家。从零教程 + 可跑骨架",
       "github_url": "https://github.com/Saekisui/claude-p-pipeline",
-      "star": 105,
+      "star": 106,
       "last_commit": "2026-11-14",
       "category_tags": [
         "影音播放器"
@@ -10333,7 +10333,7 @@
       "is_hidden": false,
       "created_at": "2026-11-08 05:31:06",
       "open_issues": 0,
-      "forks": 11,
+      "forks": 12,
       "language": "JavaScript",
       "license": "AGPL-3.0",
       "homepage": "https://saekisui.github.io/claude-p-pipeline/",
@@ -10346,8 +10346,8 @@
       "title": "agent-autoloop",
       "summary": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
       "github_url": "https://github.com/KKKKhazix/agent-autoloop",
-      "star": 6851,
-      "last_commit": "2026-11-30",
+      "star": 6921,
+      "last_commit": "2026-12-01",
       "category_tags": [
         "AI&Agent"
       ],
@@ -10357,8 +10357,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 1,
-      "forks": 1272,
+      "open_issues": 0,
+      "forks": 1276,
       "topics": [
         "ai-agents",
         "automation",
@@ -10383,7 +10383,7 @@
       "title": "HGhub",
       "summary": "YellowFruit third-party client",
       "github_url": "https://github.com/Minireel/HGhub",
-      "star": 12410,
+      "star": 12490,
       "last_commit": "2026-11-28",
       "category_tags": [
         "系统工具"
@@ -10396,8 +10396,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Rust",
-      "open_issues": 8,
-      "forks": 9334,
+      "open_issues": 9,
+      "forks": 9369,
       "topics": [
         "android",
         "drama",
@@ -10443,7 +10443,7 @@
       "title": "cinecode",
       "summary": "Films made with code. Short films, long YouTube videos, ads, explainers and musi…",
       "github_url": "https://github.com/sarpstar/cinecode",
-      "star": 3256,
+      "star": 3285,
       "last_commit": "2026-11-12",
       "category_tags": [
         "AI&Agent"
@@ -10454,8 +10454,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 24,
-      "forks": 535,
+      "open_issues": 26,
+      "forks": 539,
       "topics": [],
       "homepage": "https://x.com/sarpstar",
       "repo_created": "2026-11-03",
@@ -10468,8 +10468,8 @@
       "title": "sand3d",
       "summary": "3D modeling in Python, built for LLMs.",
       "github_url": "https://github.com/Sandflow-ai/sand3d",
-      "star": 2397,
-      "last_commit": "2026-11-29",
+      "star": 2421,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -10501,7 +10501,7 @@
       "title": "NX2navi",
       "summary": "",
       "github_url": "https://github.com/tangerineturtle1/NX2navi",
-      "star": 4361,
+      "star": 4359,
       "last_commit": "2026-11-16",
       "category_tags": [
         "效率工具"
@@ -10526,8 +10526,8 @@
       "title": "player",
       "summary": "A lightweight 2.5D character player for the web, with lip sync and webcam face t…",
       "github_url": "https://github.com/livliv-dev/player",
-      "star": 1654,
-      "last_commit": "2026-11-29",
+      "star": 1659,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "影音播放器"
       ],
@@ -10560,7 +10560,7 @@
       "title": "gjgjxweb",
       "summary": "《搞机工具箱》Web移植版",
       "github_url": "https://github.com/CzJam/gjgjxweb",
-      "star": 2222,
+      "star": 2226,
       "last_commit": "2026-11-11",
       "category_tags": [
         "效率工具"
@@ -10572,7 +10572,7 @@
       "license": "GPL-3.0",
       "language": "HTML",
       "open_issues": 2,
-      "forks": 196,
+      "forks": 197,
       "topics": [],
       "homepage": "https://czjam.github.io/gjgjxweb/",
       "repo_created": "2026-11-03",
@@ -10585,7 +10585,7 @@
       "title": "kiri",
       "summary": "A small, fast container runtime for macOS, Windows and Linux",
       "github_url": "https://github.com/libracoder/kiri",
-      "star": 14380,
+      "star": 14722,
       "last_commit": "2026-11-30",
       "category_tags": [
         "效率工具"
@@ -10598,8 +10598,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Rust",
-      "open_issues": 75,
-      "forks": 701,
+      "open_issues": 95,
+      "forks": 716,
       "topics": [
         "containers",
         "docker",
@@ -10620,7 +10620,7 @@
       "title": "Henge",
       "summary": "Emulate macOS on iOS and iPadOS",
       "github_url": "https://github.com/Leviidev/Henge",
-      "star": 2727,
+      "star": 2756,
       "last_commit": "2026-11-15",
       "category_tags": [
         "效率工具"
@@ -10632,7 +10632,7 @@
       "license": "GPL-2.0",
       "language": "C",
       "open_issues": 148,
-      "forks": 252,
+      "forks": 258,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-02",
@@ -10645,7 +10645,7 @@
       "title": "vork",
       "summary": "Headless 3D and VFX engine for agents. Research preview.",
       "github_url": "https://github.com/voyager-so/vork",
-      "star": 1791,
+      "star": 1857,
       "last_commit": "2026-11-27",
       "category_tags": [
         "AI&Agent"
@@ -10657,7 +10657,7 @@
       "license": "NOASSERTION",
       "language": "Rust",
       "open_issues": 3,
-      "forks": 161,
+      "forks": 164,
       "topics": [
         "3d",
         "ai-agents",
@@ -10681,7 +10681,7 @@
       "title": "mygo-music",
       "summary": "A native music player you extend with plugins",
       "github_url": "https://github.com/egoist/mygo-music",
-      "star": 1604,
+      "star": 1612,
       "last_commit": "2026-11-25",
       "category_tags": [
         "影音播放器"
@@ -10692,8 +10692,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "Go",
-      "open_issues": 116,
-      "forks": 262,
+      "open_issues": 120,
+      "forks": 265,
       "topics": [],
       "homepage": "music.egoist.dev",
       "repo_created": "2026-11-04",
@@ -10706,7 +10706,7 @@
       "title": "ocarina-recomp",
       "summary": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from…",
       "github_url": "https://github.com/sostenesfreitas/ocarina-recomp",
-      "star": 1257,
+      "star": 1255,
       "last_commit": "2026-11-11",
       "category_tags": [
         "游戏"
@@ -10718,7 +10718,7 @@
       "license": "GPL-3.0",
       "language": "C",
       "open_issues": 98,
-      "forks": 88,
+      "forks": 89,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-06",
@@ -10731,7 +10731,7 @@
       "title": "pinky",
       "summary": "Let AI agents use your phone, with you in the loop.",
       "github_url": "https://github.com/DIYgod/pinky",
-      "star": 2891,
+      "star": 2915,
       "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
@@ -10743,7 +10743,7 @@
       "license": "Apache-2.0",
       "language": "Go",
       "open_issues": 20,
-      "forks": 307,
+      "forks": 309,
       "topics": [
         "ai-agent",
         "android",
@@ -10765,7 +10765,7 @@
       "title": "gif-factory",
       "summary": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
       "github_url": "https://github.com/WoYun520/gif-factory",
-      "star": 2146,
+      "star": 2150,
       "last_commit": "2026-11-20",
       "category_tags": [
         "效率工具"
@@ -10790,7 +10790,7 @@
       "title": "ram-altman",
       "summary": "Monitors your RAM and reports any \"quite terrible\" unused capacity directly to t…",
       "github_url": "https://github.com/IainKay/ram-altman",
-      "star": 2439,
+      "star": 2446,
       "last_commit": "2026-11-06",
       "category_tags": [
         "AI&Agent"
@@ -10801,8 +10801,8 @@
       "is_hidden": false,
       "license": "Unlicense",
       "language": "Shell",
-      "open_issues": 35,
-      "forks": 73,
+      "open_issues": 34,
+      "forks": 72,
       "topics": [
         "bash",
         "cron",
@@ -10833,8 +10833,8 @@
       "title": "chimera-vocal-synth",
       "summary": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
       "github_url": "https://github.com/jamesondh/chimera-vocal-synth",
-      "star": 3523,
-      "last_commit": "2026-11-28",
+      "star": 3609,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "效率工具"
       ],
@@ -10844,8 +10844,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Rust",
-      "open_issues": 63,
-      "forks": 460,
+      "open_issues": 64,
+      "forks": 467,
       "topics": [],
       "homepage": "https://chimera.audio",
       "repo_created": "2026-11-05",
@@ -10858,7 +10858,7 @@
       "title": "boxshelf-beta",
       "summary": "Boxshelf public beta for Windows, Android (AYN Thor) and Linux / Steam Deck: a T…",
       "github_url": "https://github.com/sassiestrhihno/boxshelf-beta",
-      "star": 995,
+      "star": 1000,
       "last_commit": "2026-11-14",
       "category_tags": [
         "游戏"
@@ -10936,8 +10936,8 @@
       "title": "OpenAmika",
       "summary": "OpenAmika: MekaHime's AI companion Amika, open source. Live2D avatar, real-time…",
       "github_url": "https://github.com/zeekk0/OpenAmika",
-      "star": 717,
-      "last_commit": "2026-11-26",
+      "star": 763,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "效率工具"
       ],
@@ -10947,8 +10947,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Python",
-      "open_issues": 1,
-      "forks": 98,
+      "open_issues": 2,
+      "forks": 102,
       "topics": [
         "ai-companion",
         "live2d",
@@ -10970,8 +10970,8 @@
       "title": "S2Arm",
       "summary": "Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten…",
       "github_url": "https://github.com/jhaizhou-ops/S2Arm",
-      "star": 4108,
-      "last_commit": "2026-11-30",
+      "star": 4171,
+      "last_commit": "2026-12-01",
       "category_tags": [
         "游戏"
       ],
@@ -10981,8 +10981,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "C#",
-      "open_issues": 828,
-      "forks": 687,
+      "open_issues": 846,
+      "forks": 693,
       "topics": [
         "apple-silicon",
         "arm64",
@@ -11018,7 +11018,7 @@
       "license": "MIT",
       "language": "Python",
       "open_issues": 11,
-      "forks": 14,
+      "forks": 15,
       "topics": [
         "compatibility",
         "eglantine",
@@ -11037,7 +11037,7 @@
       "title": "switch2-recomp",
       "summary": "Nintendo Switch 2 games recompiled to run natively on PC.",
       "github_url": "https://github.com/drakolordx7/switch2-recomp",
-      "star": 535,
+      "star": 536,
       "last_commit": "2026-11-04",
       "category_tags": [
         "游戏"
@@ -11067,7 +11067,7 @@
       "title": "DOPPLERGEIST",
       "summary": "Python tool for aircraft Doppler audio geolocation using historical ADS-B flight…",
       "github_url": "https://github.com/1337isnot1337/DOPPLERGEIST",
-      "star": 805,
+      "star": 808,
       "last_commit": "2026-11-22",
       "category_tags": [
         "影音播放器"
@@ -11079,7 +11079,7 @@
       "license": "NOASSERTION",
       "language": "Python",
       "open_issues": 17,
-      "forks": 95,
+      "forks": 96,
       "topics": [
         "acoustic-geolocation",
         "ads-b",
@@ -11104,7 +11104,7 @@
       "summary": "Animated React icons — every Lucide icon plus extra icons and brand logos, each…",
       "github_url": "https://github.com/CityPulso/PulsoIcon",
       "star": 628,
-      "last_commit": "2026-11-22",
+      "last_commit": "2026-11-30",
       "category_tags": [
         "设计"
       ],
@@ -11128,7 +11128,7 @@
       "title": "dsh-game-studio",
       "summary": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar,…",
       "github_url": "https://github.com/ZSeven-W/dsh-game-studio",
-      "star": 1012,
+      "star": 1055,
       "last_commit": "2026-11-21",
       "category_tags": [
         "游戏"
@@ -11140,7 +11140,7 @@
       "license": "MIT",
       "language": "JavaScript",
       "open_issues": 1,
-      "forks": 127,
+      "forks": 128,
       "topics": [
         "ai-agent",
         "ai-game-generator",
@@ -11164,7 +11164,7 @@
       "title": "CUI",
       "summary": "Native UI components for C: about 150 of them, with spring motion and full keybo…",
       "github_url": "https://github.com/yappologistic/CUI",
-      "star": 1331,
+      "star": 1340,
       "last_commit": "2026-11-29",
       "category_tags": [
         "效率工具"
@@ -11178,8 +11178,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "C",
-      "open_issues": 32,
-      "forks": 105,
+      "open_issues": 33,
+      "forks": 106,
       "topics": [
         "c",
         "c99",
@@ -16088,7 +16088,7 @@
       "title": "GestaltX",
       "summary": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese…",
       "github_url": "https://github.com/huamidev/GestaltX",
-      "star": 9144,
+      "star": 9169,
       "last_commit": "2026-11-17",
       "category_tags": [
         "NAS存储"
@@ -16100,7 +16100,7 @@
       "license": "GPL-3.0",
       "language": "Swift",
       "open_issues": 118,
-      "forks": 2786,
+      "forks": 2790,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-09",
@@ -16113,8 +16113,8 @@
       "title": "agent_skills",
       "summary": "Agent skills",
       "github_url": "https://github.com/janestreet/agent_skills",
-      "star": 12309,
-      "last_commit": "2026-11-17",
+      "star": 12758,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -16124,8 +16124,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "",
-      "open_issues": 1,
-      "forks": 846,
+      "open_issues": 2,
+      "forks": 876,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-03",
@@ -16138,8 +16138,8 @@
       "title": "kubai-icons",
       "summary": "An agent skill that draws animated icons in one consistent style, for Claude Cod…",
       "github_url": "https://github.com/kubai087/kubai-icons",
-      "star": 1483,
-      "last_commit": "2026-11-29",
+      "star": 1555,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -16150,7 +16150,7 @@
       "license": "NOASSERTION",
       "language": "JavaScript",
       "open_issues": 1,
-      "forks": 67,
+      "forks": 69,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -21253,7 +21253,7 @@
       "title": "Erosion-CN",
       "summary": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（简体中文防白苹果安全加固版）",
       "github_url": "https://github.com/Kianuni/Erosion-CN",
-      "star": 2976,
+      "star": 3130,
       "last_commit": "2026-11-29",
       "category_tags": [
         "系统工具"
@@ -21264,8 +21264,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Swift",
-      "open_issues": 46,
-      "forks": 507,
+      "open_issues": 50,
+      "forks": 521,
       "topics": [
         "apple-intelligence",
         "esim",
@@ -22838,8 +22838,8 @@
       "title": "HolyArrs",
       "summary": "One self-hosted app for your shows, movies and music.",
       "github_url": "https://github.com/HolyArrs/HolyArrs",
-      "star": 3075,
-      "last_commit": "2026-11-30",
+      "star": 3133,
+      "last_commit": "2026-12-01",
       "category_tags": [
         "影音播放器"
       ],
@@ -22849,8 +22849,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "Go",
-      "open_issues": 212,
-      "forks": 211,
+      "open_issues": 192,
+      "forks": 215,
       "topics": [
         "docker",
         "homelab",
@@ -22870,8 +22870,8 @@
       "title": "homelab-diagram",
       "summary": "Renders an r/homelab-style network diagram from a YAML inventory (Python → SVG/P…",
       "github_url": "https://github.com/Goblinmine/homelab-diagram",
-      "star": 2127,
-      "last_commit": "2026-11-29",
+      "star": 2141,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "设计"
       ],
@@ -22881,7 +22881,7 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "C#",
-      "open_issues": 1,
+      "open_issues": 0,
       "forks": 183,
       "topics": [
         "blazor",
@@ -23412,8 +23412,8 @@
       "title": "WQFiles",
       "summary": "File browser, app data manager and cache cleaner for iOS 27 (worse_query, no jai…",
       "github_url": "https://github.com/kolbicz/WQFiles",
-      "star": 1414,
-      "last_commit": "2026-11-28",
+      "star": 1463,
+      "last_commit": "2026-11-30",
       "category_tags": [
         "逆向开发"
       ],
@@ -23424,8 +23424,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Objective-C",
-      "open_issues": 5,
-      "forks": 104,
+      "open_issues": 4,
+      "forks": 107,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-09",
@@ -63188,9 +63188,3832 @@
       "homepage": "",
       "repo_created": "2026-11-30",
       "created_at": "2026-11-30 02:54:14"
+    },
+    {
+      "id": "kite725/doom-engine-windows",
+      "gh_id": 1476536907,
+      "crawl_date": "2026-12-01",
+      "title": "doom-engine-windows",
+      "summary": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, adv…",
+      "github_url": "https://github.com/Kite725/doom-engine-windows",
+      "star": 914,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "3d-graphics",
+        "c-plus-plus",
+        "desktop",
+        "doom",
+        "doom-engine",
+        "fps",
+        "game",
+        "game-development",
+        "game-engine",
+        "games",
+        "gaming",
+        "modding",
+        "mods",
+        "open-source",
+        "opengl",
+        "retro-gaming",
+        "scripting",
+        "vulkan",
+        "windows",
+        "windows-game"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "delta-0126/unity-game-modding-framework",
+      "gh_id": 1476487897,
+      "crawl_date": "2026-12-01",
+      "title": "unity-game-modding-framework",
+      "summary": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XN…",
+      "github_url": "https://github.com/Delta-0126/unity-game-modding-framework",
+      "star": 909,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "bepinex",
+        "csharp",
+        "dotnet",
+        "framework",
+        "game-development",
+        "game-modding",
+        "il2cpp",
+        "mod-loader",
+        "modding",
+        "modloader",
+        "mono",
+        "open-source",
+        "patcher",
+        "plugins",
+        "unity",
+        "unity-mono",
+        "unity3d",
+        "windows",
+        "xna",
+        "xna-framework"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "willow-01409/windows-handheld-gaming-companion",
+      "gh_id": 1476521428,
+      "crawl_date": "2026-12-01",
+      "title": "windows-handheld-gaming-companion",
+      "summary": "Free open-source Windows handheld gaming utility with gyro controls, gamepad map…",
+      "github_url": "https://github.com/Willow-01409/windows-handheld-gaming-companion",
+      "star": 908,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "consoles",
+        "controller",
+        "desktop",
+        "dualsense",
+        "dualshock4",
+        "emulation",
+        "game-controller",
+        "gamepad",
+        "gamepad-mapping",
+        "gaming",
+        "gaming-utility",
+        "gyroscope",
+        "handheld",
+        "motion-controls",
+        "open-source",
+        "roguelike",
+        "steam",
+        "steam-deck",
+        "windows",
+        "xbox-controller"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "elkar84/openxcom-windows-strategy-game",
+      "gh_id": 1476514957,
+      "crawl_date": "2026-12-01",
+      "title": "openxcom-windows-strategy-game",
+      "summary": "Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-bas…",
+      "github_url": "https://github.com/elkar84/openxcom-windows-strategy-game",
+      "star": 906,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "c-plus-plus",
+        "game",
+        "gaming",
+        "modding",
+        "open-source",
+        "openxcom-game",
+        "pc-game",
+        "sdl",
+        "strategy-game",
+        "strategy-game-engine",
+        "tactical-game",
+        "turn-based-combat",
+        "ufo",
+        "ufo-defense",
+        "video-game",
+        "windows",
+        "xcom",
+        "xcom-terror-from-the-deep",
+        "xcom-ufo-defense"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "peak21/openttd-transport-tycoon-simulation",
+      "gh_id": 1476543035,
+      "crawl_date": "2026-12-01",
+      "title": "openttd-transport-tycoon-simulation",
+      "summary": "Free open-source transport tycoon and business simulation game for Windows with…",
+      "github_url": "https://github.com/peak21/openttd-transport-tycoon-simulation",
+      "star": 903,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "city-building",
+        "game",
+        "gaming",
+        "isometric",
+        "management",
+        "multiplayer",
+        "open-source",
+        "openttd",
+        "sandbox",
+        "simulation",
+        "strategy",
+        "strategy-game",
+        "transport",
+        "tycoon",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "ghost075364/luau-windows-runtime",
+      "gh_id": 1476564391,
+      "crawl_date": "2026-12-01",
+      "title": "luau-windows-runtime",
+      "summary": "Free standalone Luau runtime for Windows with async APIs, scripting tools, files…",
+      "github_url": "https://github.com/ghost075364/luau-windows-runtime",
+      "star": 902,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "asynchronous",
+        "automation",
+        "cli",
+        "command-line",
+        "cross-platform",
+        "developer-tools",
+        "filesystem",
+        "lua",
+        "luau",
+        "networking",
+        "open-source",
+        "programming-language",
+        "roblox",
+        "runtime",
+        "rust",
+        "scripting",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "wispbyte8777/unreal-engine-lua-modding-toolkit",
+      "gh_id": 1476575809,
+      "crawl_date": "2026-12-01",
+      "title": "unreal-engine-lua-modding-toolkit",
+      "summary": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generato…",
+      "github_url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+      "star": 901,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "逆向开发"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "c-plus-plus",
+        "cpp",
+        "debugging",
+        "desktop",
+        "developer-tools",
+        "game-development",
+        "game-modding",
+        "lua",
+        "mod-loader",
+        "modding",
+        "reverse-engineering",
+        "scripting",
+        "sdk-generation",
+        "ue4",
+        "ue5",
+        "unreal-engine",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "forge2104/subnautica-multiplayer-mod",
+      "gh_id": 1476474556,
+      "crawl_date": "2026-12-01",
+      "title": "subnautica-multiplayer-mod",
+      "summary": "Free open-source Subnautica multiplayer mod for cooperative underwater explorati…",
+      "github_url": "https://github.com/Forge2104/subnautica-multiplayer-mod",
+      "star": 901,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "c-sharp",
+        "co-op",
+        "cooperative",
+        "csharp",
+        "game-mod",
+        "gaming",
+        "mod",
+        "modding",
+        "multiplayer",
+        "multiplayer-game",
+        "nitrox",
+        "open-source",
+        "pc-gaming",
+        "subnautica",
+        "survival-game",
+        "unity",
+        "unity3d",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "ivory153/path-of-exile-build-planner",
+      "gh_id": 1476500541,
+      "crawl_date": "2026-12-01",
+      "title": "path-of-exile-build-planner",
+      "summary": "Free offline Path of Exile build planner for skill trees, character stats, DPS c…",
+      "github_url": "https://github.com/Ivory153/path-of-exile-build-planner",
+      "star": 900,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Lua",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "arpg",
+        "build-planner",
+        "calculator",
+        "character-builds",
+        "desktop",
+        "game-development",
+        "game-tools",
+        "gaming",
+        "offline",
+        "open-source",
+        "pathofbuilding",
+        "pathofexile",
+        "pob",
+        "poe",
+        "rpg",
+        "skill-tree",
+        "theorycrafting",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "umbra527/windows-multi-store-game-launcher",
+      "gh_id": 1476565842,
+      "crawl_date": "2026-12-01",
+      "title": "windows-multi-store-game-launcher",
+      "summary": "Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libr…",
+      "github_url": "https://github.com/umbra527/windows-multi-store-game-launcher",
+      "star": 899,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "amazon-prime",
+        "cross-platform",
+        "desktop",
+        "electron",
+        "epic-games-launcher",
+        "epic-games-store",
+        "epic-store",
+        "game-launcher",
+        "gaming",
+        "gog",
+        "gog-galaxy",
+        "heroic-games-launcher",
+        "linux",
+        "open-source",
+        "pc-gaming",
+        "play-games",
+        "proton",
+        "steam",
+        "windows",
+        "wine"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "rowanbyte83/windows-volume-mixer",
+      "gh_id": 1476574465,
+      "crawl_date": "2026-12-01",
+      "title": "windows-volume-mixer",
+      "summary": "Free Windows volume mixer to control app audio, manage playback devices, and cus…",
+      "github_url": "https://github.com/rowanbyte83/windows-volume-mixer",
+      "star": 896,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio",
+        "audio-mixer",
+        "csharp",
+        "desktop",
+        "desktop-application",
+        "dotnet",
+        "eartrumpet",
+        "microsoft-store",
+        "mixer",
+        "open-source",
+        "playback-devices",
+        "productivity",
+        "sound",
+        "volume-control",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "wpf"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "quartzdev-13/universal-rgb-controller",
+      "gh_id": 1476533348,
+      "crawl_date": "2026-12-01",
+      "title": "universal-rgb-controller",
+      "summary": "Free open-source RGB controller for Windows. Manage PC lighting, RGB devices, co…",
+      "github_url": "https://github.com/quartzdev-13/universal-rgb-controller",
+      "star": 896,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "asus",
+        "aura",
+        "controller",
+        "desktop",
+        "gaming",
+        "hacktoberfest",
+        "hardware",
+        "lighting",
+        "linux",
+        "macos",
+        "msi-mystic-light",
+        "open",
+        "open-source",
+        "pc",
+        "rgb",
+        "rgb-controller",
+        "rgb-devices",
+        "smbus",
+        "source",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "zephyr-85/windows-dlss-fsr-xess-manager",
+      "gh_id": 1476570807,
+      "crawl_date": "2026-12-01",
+      "title": "windows-dlss-fsr-xess-manager",
+      "summary": "Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel X…",
+      "github_url": "https://github.com/zephyr-85/windows-dlss-fsr-xess-manager",
+      "star": 896,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "amd",
+        "desktop-application",
+        "dll",
+        "dll-manager",
+        "dlss",
+        "dotnet",
+        "fsr",
+        "game-optimization",
+        "game-tools",
+        "games",
+        "gaming",
+        "gaming-utilities",
+        "gui",
+        "intel",
+        "nvidia",
+        "open-source",
+        "upscaling",
+        "windows",
+        "windows-application",
+        "xess"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "xeno131747/unreal-engine-archive-explorer",
+      "gh_id": 1476568875,
+      "crawl_date": "2026-12-01",
+      "title": "unreal-engine-archive-explorer",
+      "summary": "Free Windows Unreal Engine 4 & 5 archive viewer to browse PAK files, inspect gam…",
+      "github_url": "https://github.com/xeno131747/unreal-engine-archive-explorer",
+      "star": 895,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "desktop",
+        "dotnet",
+        "explorer",
+        "fortnite",
+        "gta-3",
+        "gta-san-andreas",
+        "gta-vice-city",
+        "multiversus",
+        "opengl",
+        "pak",
+        "pubg",
+        "stray",
+        "ue4",
+        "ue5",
+        "unreal-engine",
+        "unreal-engine-4",
+        "unreal-engine-5",
+        "valorant",
+        "viewer",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "loop474/league-of-legends-client-toolkit",
+      "gh_id": 1476577297,
+      "crawl_date": "2026-12-01",
+      "title": "league-of-legends-client-toolkit",
+      "summary": "Free open-source League of Legends client manager, LCU API toolkit, automation a…",
+      "github_url": "https://github.com/loop474/league-of-legends-client-toolkit",
+      "star": 895,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "api",
+        "automation",
+        "desktop",
+        "electron",
+        "game-tools",
+        "gaming",
+        "gui",
+        "javascript",
+        "lcu-api",
+        "league-client",
+        "league-of-legends",
+        "nodejs",
+        "open-source",
+        "productivity",
+        "riot-client",
+        "riot-games",
+        "typescript",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "jadepixel6865/unreal-engine-vr-mod",
+      "gh_id": 1476459504,
+      "crawl_date": "2026-12-01",
+      "title": "unreal-engine-vr-mod",
+      "summary": "Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF t…",
+      "github_url": "https://github.com/jadepixel6865/unreal-engine-vr-mod",
+      "star": 895,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "3d-graphics",
+        "cmkr",
+        "cpp",
+        "desktop-application",
+        "game-development",
+        "game-mods",
+        "gaming",
+        "modding",
+        "openvr",
+        "openxr",
+        "pcvr",
+        "unreal",
+        "unreal-engine",
+        "virtual-reality",
+        "virtual-reality-gaming",
+        "vr",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "nova0684/ffxiv-windows-launcher",
+      "gh_id": 1476505489,
+      "crawl_date": "2026-12-01",
+      "title": "ffxiv-windows-launcher",
+      "summary": "Free open-source FFXIV launcher for Windows with faster login, auto-login, Disco…",
+      "github_url": "https://github.com/Nova0684/ffxiv-windows-launcher",
+      "star": 894,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "desktop",
+        "discord",
+        "dotnet",
+        "ff14",
+        "ffxiv",
+        "ffxivlauncher",
+        "final-fantasy-xiv",
+        "game-launcher",
+        "gaming",
+        "launcher",
+        "open-source",
+        "productivity",
+        "rich-presence",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "wispbyte-28/mesh-network-vpn-windows",
+      "gh_id": 1476534948,
+      "crawl_date": "2026-12-01",
+      "title": "mesh-network-vpn-windows",
+      "summary": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LA…",
+      "github_url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
+      "star": 893,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "connectivity",
+        "decentralization",
+        "distributed-systems",
+        "encryption",
+        "ethernet",
+        "mesh-network",
+        "mesh-vpn",
+        "network-security",
+        "networking",
+        "open-source",
+        "peer-to-peer",
+        "private-network",
+        "remote-access",
+        "sd-wan",
+        "sdn",
+        "software-defined-networking",
+        "virtual-lan",
+        "virtual-network",
+        "vpn",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "teakcode837/skyrim-together-multiplayer",
+      "gh_id": 1476476376,
+      "crawl_date": "2026-12-01",
+      "title": "skyrim-together-multiplayer",
+      "summary": "Free open-source Skyrim multiplayer mod for Windows | Play Skyrim Special Editio…",
+      "github_url": "https://github.com/teakcode837/skyrim-together-multiplayer",
+      "star": 891,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "逆向开发"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "community",
+        "cplusplus",
+        "dedicated-server",
+        "fallout4",
+        "game-development",
+        "game-mods",
+        "game-networking",
+        "gaming",
+        "hacktoberfest",
+        "modding",
+        "multiplayer",
+        "multiplayer-games",
+        "multiplayer-mod",
+        "networking",
+        "open-source",
+        "reverse-engineering",
+        "skyrim",
+        "skyrim-special-edition",
+        "skyrim-together",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "willowlab1083/roblox-enhanced-launcher",
+      "gh_id": 1476559182,
+      "crawl_date": "2026-12-01",
+      "title": "roblox-enhanced-launcher",
+      "summary": "Free open-source Roblox launcher for Windows with custom settings, game mods, Di…",
+      "github_url": "https://github.com/willowlab1083/roblox-enhanced-launcher",
+      "star": 891,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "csharp",
+        "customization",
+        "desktop",
+        "discord",
+        "dotnet",
+        "game-launcher",
+        "gaming",
+        "launcher",
+        "mod",
+        "open-source",
+        "rich-presence",
+        "roblox",
+        "windows",
+        "windows-app",
+        "wpf"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "pixel273594/dungeon-keeper-open-source-rts",
+      "gh_id": 1476519628,
+      "crawl_date": "2026-12-01",
+      "title": "dungeon-keeper-open-source-rts",
+      "summary": "Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay,…",
+      "github_url": "https://github.com/pixel273594/dungeon-keeper-open-source-rts",
+      "star": 887,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "c-plus-plus",
+        "dungeon",
+        "dungeon-keeper",
+        "fan-expansion",
+        "game",
+        "game-development",
+        "game-engine",
+        "gaming",
+        "modding",
+        "multiplayer",
+        "open",
+        "open-source",
+        "real-time-strategy",
+        "retro-gaming",
+        "rts",
+        "simulation",
+        "strategy-game",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:57"
+    },
+    {
+      "id": "moth34342/openjk-star-wars-jedi-engine",
+      "gh_id": 1476518201,
+      "crawl_date": "2026-12-01",
+      "title": "openjk-star-wars-jedi-engine",
+      "summary": "Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Lin…",
+      "github_url": "https://github.com/Moth34342/openjk-star-wars-jedi-engine",
+      "star": 885,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "c",
+        "c-plus-plus",
+        "fps",
+        "game",
+        "game-development",
+        "game-engine",
+        "gaming",
+        "jedi-academy",
+        "jedi-outcast",
+        "linux",
+        "macos",
+        "multi-platform",
+        "multiplayer-game",
+        "open-source",
+        "openjk",
+        "openjk-mod",
+        "singleplayer-game",
+        "star-wars",
+        "tps",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "ivory-73/cyberpunk-2077-modding-framework",
+      "gh_id": 1476460812,
+      "crawl_date": "2026-12-01",
+      "title": "cyberpunk-2077-modding-framework",
+      "summary": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer…",
+      "github_url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
+      "star": 885,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "cyberpunk",
+        "cyberpunk2077",
+        "debugging",
+        "desktop",
+        "developer-tools",
+        "framework",
+        "game-development",
+        "game-modding",
+        "gaming",
+        "lua",
+        "modding",
+        "open-source",
+        "scripting",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "soren6346/gta4-complete-edition-fixes",
+      "gh_id": 1476444463,
+      "crawl_date": "2026-12-01",
+      "title": "gta4-complete-edition-fixes",
+      "summary": "Free GTA 4 PC fixes and enhancements for Grand Theft Auto IV and Episodes from L…",
+      "github_url": "https://github.com/Soren6346/gta4-complete-edition-fixes",
+      "star": 884,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Assembly",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "asi",
+        "bug-fixes",
+        "eflc",
+        "episodesfromlibertycity",
+        "game-enhancement",
+        "game-mods",
+        "gaming",
+        "grandtheftauto",
+        "grandtheftautoiv",
+        "graphics",
+        "gta4",
+        "gtaiv",
+        "modding",
+        "open-source",
+        "pc-gaming",
+        "performance",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "elkar116/windows-gamepad-xinput-emulator",
+      "gh_id": 1476523187,
+      "crawl_date": "2026-12-01",
+      "title": "windows-gamepad-xinput-emulator",
+      "summary": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks…",
+      "github_url": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+      "star": 884,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "controller",
+        "controller-emulator",
+        "csharp",
+        "desktop",
+        "desktop-app",
+        "dotnet",
+        "emulator",
+        "force-feedback",
+        "game-controller",
+        "gamepad",
+        "gaming",
+        "input",
+        "input-mapping",
+        "joystick",
+        "steering-wheel",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "xbox360",
+        "xinput"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "raven8546/directdraw-compatibility-wrapper",
+      "gh_id": 1476457098,
+      "crawl_date": "2026-12-01",
+      "title": "directdraw-compatibility-wrapper",
+      "summary": "Free DirectDraw wrapper for Windows 10/11 that fixes classic game compatibility,…",
+      "github_url": "https://github.com/raven8546/directdraw-compatibility-wrapper",
+      "star": 883,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "borderless",
+        "compatiblity",
+        "d3d9",
+        "ddraw",
+        "directdraw",
+        "directx",
+        "fullscreen",
+        "game-compatibility",
+        "gaming",
+        "graphics",
+        "integer-scaling",
+        "opengl",
+        "retro-gaming",
+        "shaders",
+        "upscaling",
+        "windowed",
+        "windows",
+        "wine",
+        "wrapper"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "luna44493/dwarf-fortress-tools",
+      "gh_id": 1476484741,
+      "crawl_date": "2026-12-01",
+      "title": "dwarf-fortress-tools",
+      "summary": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game aut…",
+      "github_url": "https://github.com/Luna44493/dwarf-fortress-tools",
+      "star": 882,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "developer-tools",
+        "dfhack",
+        "dwarf-fortress",
+        "game-development",
+        "game-mods",
+        "gaming",
+        "lua",
+        "modding",
+        "open-source",
+        "plugins",
+        "scripting",
+        "tools",
+        "utilities",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "indigo621/kerbal-mod-manager",
+      "gh_id": 1476486304,
+      "crawl_date": "2026-12-01",
+      "title": "kerbal-mod-manager",
+      "summary": "Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click insta…",
+      "github_url": "https://github.com/indigo621/kerbal-mod-manager",
+      "star": 882,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "ckan",
+        "csharp",
+        "dependency-management",
+        "desktop-application",
+        "dotnet",
+        "game-development",
+        "game-mods",
+        "game-tools",
+        "json",
+        "kerbal-space-program",
+        "ksp",
+        "ksp2",
+        "mod-management",
+        "mod-manager",
+        "modding",
+        "open-source",
+        "package-manager",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "soren92/gta-classic-fixes-windows",
+      "gh_id": 1476447402,
+      "crawl_date": "2026-12-01",
+      "title": "gta-classic-fixes-windows",
+      "summary": "Free open-source GTA III, Vice City and San Andreas patch for Windows with stabi…",
+      "github_url": "https://github.com/soren92/gta-classic-fixes-windows",
+      "star": 881,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "bugfixes",
+        "compatibility",
+        "cplusplus",
+        "cpp",
+        "directx",
+        "game-mods",
+        "gaming",
+        "gta-iii",
+        "gta-sa",
+        "gta-vc",
+        "modding",
+        "open-source",
+        "patches",
+        "silentpatch",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "nova3168-design/windows-gpu-frame-performance-monitor",
+      "gh_id": 1476572099,
+      "crawl_date": "2026-12-01",
+      "title": "windows-gpu-frame-performance-monitor",
+      "summary": "Free Windows GPU and FPS monitoring tool for real-time frame time, latency, CPU…",
+      "github_url": "https://github.com/nova3168-design/windows-gpu-frame-performance-monitor",
+      "star": 881,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "benchmarking",
+        "cpp",
+        "csv",
+        "desktop",
+        "directx",
+        "fps",
+        "frame-time",
+        "gaming",
+        "gpu",
+        "graphics",
+        "monitoring",
+        "open-source",
+        "opengl",
+        "overlay",
+        "performance",
+        "profiling",
+        "telemetry",
+        "tool",
+        "vulkan",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "vigil-47/unified-game-library-launcher",
+      "gh_id": 1476567612,
+      "crawl_date": "2026-12-01",
+      "title": "unified-game-library-launcher",
+      "summary": "Free open-source Windows game library manager and launcher for PC games, emulato…",
+      "github_url": "https://github.com/vigil-47/unified-game-library-launcher",
+      "star": 881,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "csharp",
+        "customization",
+        "desktop",
+        "dotnet",
+        "emulation",
+        "emulator",
+        "game-launcher",
+        "game-library",
+        "games",
+        "gaming",
+        "launcher",
+        "open-source",
+        "plugins",
+        "productivity",
+        "windows",
+        "wpf"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "pixel20646/vulkan-directx-compatibility-layer",
+      "gh_id": 1476456164,
+      "crawl_date": "2026-12-01",
+      "title": "vulkan-directx-compatibility-layer",
+      "summary": "Open-source Vulkan translation layer for Direct3D 8, 9, 10 and 11 gaming on Linu…",
+      "github_url": "https://github.com/Pixel20646/vulkan-directx-compatibility-layer",
+      "star": 880,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "compatibility",
+        "d3d11",
+        "d3d9",
+        "directx",
+        "dxbc",
+        "game-development",
+        "gaming",
+        "graphics",
+        "graphics-programming",
+        "linux",
+        "opengl",
+        "performance",
+        "rendering",
+        "shader",
+        "spir-v",
+        "vulkan",
+        "windows",
+        "wine"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "nova70-svg/windows-game-mod-manager",
+      "gh_id": 1476494990,
+      "crawl_date": "2026-12-01",
+      "title": "windows-game-mod-manager",
+      "summary": "Free open-source Windows game mod manager for organizing, installing and managin…",
+      "github_url": "https://github.com/nova70-svg/windows-game-mod-manager",
+      "star": 880,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "c-plus-plus",
+        "desktop-app",
+        "fallout",
+        "fallout-4",
+        "game-development",
+        "game-modding",
+        "game-mods",
+        "gaming",
+        "mod-loader",
+        "mod-management",
+        "mod-manager",
+        "mod-organizer",
+        "modding",
+        "open-source",
+        "skyrim",
+        "skyrim-special-edition",
+        "windows",
+        "windows-application"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "rust923/windows-game-benchmark-frametime-analyzer",
+      "gh_id": 1476530225,
+      "crawl_date": "2026-12-01",
+      "title": "windows-game-benchmark-frametime-analyzer",
+      "summary": "Free Windows FPS counter, frametime analyzer, game benchmark and performance mon…",
+      "github_url": "https://github.com/rust923/windows-game-benchmark-frametime-analyzer",
+      "star": 879,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "benchmark",
+        "benchmarking",
+        "csharp",
+        "directx",
+        "dotnet",
+        "fps",
+        "fps-counter",
+        "frametime",
+        "game-development",
+        "gaming",
+        "hardware-monitoring",
+        "open-source",
+        "overlay",
+        "performance",
+        "performance-monitoring",
+        "presentmon",
+        "vulkan",
+        "windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "nest5599/windows-pdf-editor",
+      "gh_id": 1476439330,
+      "crawl_date": "2026-12-01",
+      "title": "windows-pdf-editor",
+      "summary": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange…",
+      "github_url": "https://github.com/Nest5599/windows-pdf-editor",
+      "star": 879,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "desktop-application",
+        "document-management",
+        "file-converter",
+        "gtk",
+        "gtk3",
+        "gui",
+        "linux",
+        "open-source",
+        "pdf",
+        "pdf-editor",
+        "pdf-manipulation",
+        "pdf-merger",
+        "pdf-splitter",
+        "pdf-tools",
+        "productivity",
+        "python",
+        "python3",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "grid576/windows-game-mod-manager",
+      "gh_id": 1476493217,
+      "crawl_date": "2026-12-01",
+      "title": "windows-game-mod-manager",
+      "summary": "Free open-source Windows game mod manager for installing, organizing, sorting, a…",
+      "github_url": "https://github.com/grid576/windows-game-mod-manager",
+      "star": 878,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "desktop-app",
+        "electron",
+        "extensions",
+        "game-automation",
+        "game-development",
+        "game-mods",
+        "gaming",
+        "gaming-tools",
+        "mod-manager",
+        "modding",
+        "modding-tools",
+        "open-source",
+        "plugins",
+        "vortex",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "zero-978/open-source-rts-game-engine",
+      "gh_id": 1476509651,
+      "crawl_date": "2026-12-01",
+      "title": "open-source-rts-game-engine",
+      "summary": "Free open-source RTS game engine for Windows featuring classic Command & Conquer…",
+      "github_url": "https://github.com/Zero-978/open-source-rts-game-engine",
+      "star": 878,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "command-and-conquer",
+        "cross-platform",
+        "csharp",
+        "dotnet",
+        "dune-2000",
+        "engine",
+        "game",
+        "game-engine",
+        "hacktoberfest",
+        "modding",
+        "multiplayer",
+        "open-source",
+        "openra",
+        "real-time-strategy",
+        "red-alert",
+        "rts",
+        "strategy-game",
+        "strategy-game-engine",
+        "tiberian-dawn",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "flintcode12-gif/windows-game-modlist-installer",
+      "gh_id": 1476497893,
+      "crawl_date": "2026-12-01",
+      "title": "windows-game-modlist-installer",
+      "summary": "Free Windows modlist installer and mod manager for automated Skyrim, Fallout, an…",
+      "github_url": "https://github.com/Flintcode12-gif/windows-game-modlist-installer",
+      "star": 877,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "desktop",
+        "dotnet",
+        "fallout-4",
+        "fallout-newvegas",
+        "game-mods",
+        "gaming",
+        "mod-manager",
+        "modding",
+        "oblivion",
+        "open-source",
+        "skyrim",
+        "skyrim-special-edition",
+        "wabbajack",
+        "wabbajack-modlist",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "void0852/universal-game-upscaler",
+      "gh_id": 1476452067,
+      "crawl_date": "2026-12-01",
+      "title": "universal-game-upscaler",
+      "summary": "Windows game upscaler for NVIDIA DLSS, AMD FSR, Intel XeSS, FSR 3/4 and cross-GP…",
+      "github_url": "https://github.com/Void0852/universal-game-upscaler",
+      "star": 876,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "amd",
+        "dlss",
+        "framegeneration",
+        "fsr2",
+        "fsr3",
+        "fsr4",
+        "gaming",
+        "graphics",
+        "intel",
+        "ml-fg",
+        "nvidia",
+        "redstone",
+        "tweak",
+        "upscaler",
+        "windows",
+        "xefg",
+        "xell",
+        "xess",
+        "xess-fg",
+        "xess-sr"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "orixnova3899/windows-screen-upscaler",
+      "gh_id": 1476458136,
+      "crawl_date": "2026-12-01",
+      "title": "windows-screen-upscaler",
+      "summary": "Free open-source Windows 10/11 window upscaler with FSR, Anime4K, HLSL shaders a…",
+      "github_url": "https://github.com/Orixnova3899/windows-screen-upscaler",
+      "star": 876,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "设计"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "HLSL",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "anime4k",
+        "capture",
+        "cppwinrt",
+        "desktop",
+        "directx",
+        "fluent-design",
+        "fsr",
+        "graphics",
+        "hlsl",
+        "image-processing",
+        "magnifier",
+        "magpie",
+        "open-source",
+        "shaders",
+        "super-resolution",
+        "upscaling",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "xaml-islands"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "willow58-lab/path-of-exile-price-checker",
+      "gh_id": 1476502740,
+      "crawl_date": "2026-12-01",
+      "title": "path-of-exile-price-checker",
+      "summary": "Free open-source Path of Exile trade tool for instant item price checking, marke…",
+      "github_url": "https://github.com/willow58-lab/path-of-exile-price-checker",
+      "star": 875,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "desktop",
+        "electron",
+        "game-tools",
+        "gaming",
+        "javascript",
+        "market-data",
+        "no-ai",
+        "open-source",
+        "overlay",
+        "pathofexile",
+        "price-checker",
+        "productivity",
+        "typescript",
+        "vue",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "elkar5334/thunderstore-mod-manager",
+      "gh_id": 1476490247,
+      "crawl_date": "2026-12-01",
+      "title": "thunderstore-mod-manager",
+      "summary": "Free Windows game mod manager for Thunderstore mods, mod profiles, one-click ins…",
+      "github_url": "https://github.com/elkar5334/thunderstore-mod-manager",
+      "star": 875,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "content-warning",
+        "core-keeper",
+        "dyson-sphere-program",
+        "for-the-king",
+        "gtfo",
+        "h3vr",
+        "lethal-company",
+        "mechanica",
+        "mod-manager",
+        "modding",
+        "muck",
+        "northstar",
+        "outward",
+        "risk-of-rain-2",
+        "rounds",
+        "subnautica",
+        "talespire",
+        "titanfall-2",
+        "valheim",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "pixel-1396/oldschool-runescape-client",
+      "gh_id": 1476504174,
+      "crawl_date": "2026-12-01",
+      "title": "oldschool-runescape-client",
+      "summary": "Free open-source Old School RuneScape client for Windows with plugins, game enha…",
+      "github_url": "https://github.com/pixel-1396/oldschool-runescape-client",
+      "star": 875,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Java",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "customization",
+        "desktop",
+        "game-client",
+        "game-development",
+        "game-tools",
+        "gaming",
+        "java",
+        "oldschool-runescape",
+        "open-source",
+        "osrs",
+        "overlay",
+        "plugins",
+        "runescape",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "neo5415/riot-game-offline-presence-manager",
+      "gh_id": 1476578712,
+      "crawl_date": "2026-12-01",
+      "title": "riot-game-offline-presence-manager",
+      "summary": "Free Windows app to appear offline in League of Legends, VALORANT and Legends of…",
+      "github_url": "https://github.com/neo5415/riot-game-offline-presence-manager",
+      "star": 875,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "deceive",
+        "desktop",
+        "friends",
+        "game",
+        "gaming",
+        "league",
+        "league-of-legends",
+        "leagueoflegends",
+        "legends-of-runeterra",
+        "lol",
+        "lor",
+        "mobile",
+        "offline",
+        "open-source",
+        "privacy",
+        "utility",
+        "valorant",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "plume133/titanfall-2-northstar-client",
+      "gh_id": 1476472595,
+      "crawl_date": "2026-12-01",
+      "title": "titanfall-2-northstar-client",
+      "summary": "Free open-source Titanfall 2 modding framework for custom multiplayer servers, c…",
+      "github_url": "https://github.com/plume133/titanfall-2-northstar-client",
+      "star": 874,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Squirrel",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "community",
+        "cplusplus",
+        "cpp",
+        "game-development",
+        "game-mods",
+        "game-server",
+        "gaming",
+        "mod-framework",
+        "modding",
+        "multiplayer",
+        "northstar",
+        "northstar-client",
+        "open-source",
+        "r2northstar",
+        "server",
+        "squirrel",
+        "titanfall",
+        "titanfall-2",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "dev0518-eng/bee-swarm-macro-windows",
+      "gh_id": 1476560462,
+      "crawl_date": "2026-12-01",
+      "title": "bee-swarm-macro-windows",
+      "summary": "Free open-source Bee Swarm Simulator macro for Windows with automated farming, c…",
+      "github_url": "https://github.com/Dev0518-eng/bee-swarm-macro-windows",
+      "star": 873,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "AutoHotkey",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "autohotkey",
+        "automation",
+        "bss",
+        "desktop",
+        "desktop-application",
+        "game-automation",
+        "gaming",
+        "macro",
+        "natro",
+        "open-source",
+        "productivity",
+        "roblox",
+        "scripting",
+        "windows",
+        "windows-application"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "orixnova0688/terraria-mod-loader-windows",
+      "gh_id": 1476481763,
+      "crawl_date": "2026-12-01",
+      "title": "terraria-mod-loader-windows",
+      "summary": "Free open-source Terraria mod loader and modding API for Windows with multiplaye…",
+      "github_url": "https://github.com/Orixnova0688/terraria-mod-loader-windows",
+      "star": 872,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "api",
+        "csharp",
+        "dotnet",
+        "game",
+        "game-development",
+        "game-modding",
+        "gaming",
+        "mod-loader",
+        "modding",
+        "multiplayer",
+        "open-source",
+        "steam",
+        "terraria",
+        "terraria-modding-api",
+        "tml",
+        "tmodloader",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "dusk4906/heroes3-open-source-game-engine",
+      "gh_id": 1476541013,
+      "crawl_date": "2026-12-01",
+      "title": "heroes3-open-source-game-engine",
+      "summary": "Free open-source Heroes of Might and Magic III game engine for Windows, Linux, m…",
+      "github_url": "https://github.com/Dusk4906/heroes3-open-source-game-engine",
+      "star": 871,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Android",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "android",
+        "c-plus-plus",
+        "cmake",
+        "cpp",
+        "desktop",
+        "game",
+        "game-engine",
+        "gaming",
+        "heroes-of-might-and-magic",
+        "ios",
+        "linux",
+        "macos",
+        "open-source",
+        "opensource",
+        "role-playing-game",
+        "sdl2",
+        "strategy-game",
+        "turn-based-strategy",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "rust504/pc-game-save-backup-manager",
+      "gh_id": 1476528171,
+      "crawl_date": "2026-12-01",
+      "title": "pc-game-save-backup-manager",
+      "summary": "Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, a…",
+      "github_url": "https://github.com/rust504/pc-game-save-backup-manager",
+      "star": 871,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "NAS存储"
+      ],
+      "platform_tags": [
+        "Windows",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "backup",
+        "cli",
+        "cross-platform",
+        "game-backup",
+        "games",
+        "gaming",
+        "gui",
+        "open-source",
+        "pc-gaming",
+        "restore",
+        "rust",
+        "save-manager",
+        "saves",
+        "steam",
+        "steam-deck",
+        "steam-proton",
+        "steamdeck",
+        "videogames",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "wolf4377/directx-game-enhancer",
+      "gh_id": 1476453779,
+      "crawl_date": "2026-12-01",
+      "title": "directx-game-enhancer",
+      "summary": "Open-source DirectX game modding toolkit for shader replacement, HDR enhancement…",
+      "github_url": "https://github.com/Wolf4377/directx-game-enhancer",
+      "star": 870,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "HLSL",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "cplusplus",
+        "developer-tools",
+        "directx",
+        "dx11",
+        "dx12",
+        "fps",
+        "game-development",
+        "game-mods",
+        "games",
+        "gaming",
+        "graphics",
+        "hdr",
+        "mod",
+        "modding",
+        "open-source",
+        "overlay",
+        "performance",
+        "reshade",
+        "shaders",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
+      "gh_id": 1476496221,
+      "crawl_date": "2026-12-01",
+      "title": "starfield-skyrim-fallout-mod-load-order-manager",
+      "summary": "Free Windows mod load order optimizer for Starfield, Skyrim, Oblivion, Fallout a…",
+      "github_url": "https://github.com/vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
+      "star": 867,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "desktop-application",
+        "elder-scrolls",
+        "fallout",
+        "fallout-3",
+        "fallout-4",
+        "fallout-newvegas",
+        "game-development",
+        "game-mods",
+        "gaming",
+        "mod-manager",
+        "modding",
+        "morrowind",
+        "oblivion",
+        "open-source",
+        "skyrim",
+        "skyrim-special-edition",
+        "starfield",
+        "tool",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "glyph209/multiworld-game-randomizer-windows",
+      "gh_id": 1476506953,
+      "crawl_date": "2026-12-01",
+      "title": "multiworld-game-randomizer-windows",
+      "summary": "Free open-source multiworld game randomizer for Windows with multiplayer item sh…",
+      "github_url": "https://github.com/Glyph209/multiworld-game-randomizer-windows",
+      "star": 866,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alttp",
+        "archipelago",
+        "automation",
+        "desktop",
+        "factorio",
+        "game-development",
+        "game-randomizer",
+        "game-tools",
+        "gaming",
+        "minecraft",
+        "modding",
+        "multiplayer",
+        "multiworld",
+        "open-source",
+        "procedural-generation",
+        "python",
+        "randomizer",
+        "retro-gaming",
+        "windows",
+        "zelda"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "flux-3073/lua-code-formatter-windows",
+      "gh_id": 1476562967,
+      "crawl_date": "2026-12-01",
+      "title": "lua-code-formatter-windows",
+      "summary": "Free Windows Lua and Luau code formatter with automatic formatting, consistent s…",
+      "github_url": "https://github.com/flux-3073/lua-code-formatter-windows",
+      "star": 864,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "code-formatting",
+        "code-quality",
+        "desktop",
+        "desktop-app",
+        "developer-tools",
+        "formatter",
+        "gui",
+        "hacktoberfest",
+        "lua",
+        "luaformatter",
+        "luau",
+        "open-source",
+        "pretty-printer",
+        "printer",
+        "productivity",
+        "programming",
+        "rust",
+        "stylua",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "zero3664/steam-library-manager",
+      "gh_id": 1476526058,
+      "crawl_date": "2026-12-01",
+      "title": "steam-library-manager",
+      "summary": "Free Windows Steam ROM Manager for bulk importing emulator games, organizing non…",
+      "github_url": "https://github.com/zero3664/steam-library-manager",
+      "star": 861,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "automation",
+        "desktop",
+        "electron",
+        "emulation",
+        "emulator",
+        "game-collection",
+        "game-launcher",
+        "game-library",
+        "game-manager",
+        "gaming",
+        "open-source",
+        "productivity",
+        "retro-gaming",
+        "roms",
+        "steam",
+        "steam-deck",
+        "steam-library",
+        "steam-rom-manager",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "lab27682/rimworld-mod-manager-windows",
+      "gh_id": 1476546204,
+      "crawl_date": "2026-12-01",
+      "title": "rimworld-mod-manager-windows",
+      "summary": "Free open-source RimWorld mod manager for Windows with automatic mod sorting, lo…",
+      "github_url": "https://github.com/Lab27682/rimworld-mod-manager-windows",
+      "star": 857,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "desktop-app",
+        "game-development",
+        "game-mods",
+        "gaming",
+        "mod-manager",
+        "modding",
+        "mods",
+        "open-source",
+        "productivity",
+        "python",
+        "rimworld",
+        "sorting",
+        "steam",
+        "steam-workshop",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "xeno646/windows-game-shader-injector",
+      "gh_id": 1476455228,
+      "crawl_date": "2026-12-01",
+      "title": "windows-game-shader-injector",
+      "summary": "Free open-source Windows game shader injector for DirectX, OpenGL and Vulkan pos…",
+      "github_url": "https://github.com/xeno646/windows-game-shader-injector",
+      "star": 853,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "compiler",
+        "computer-graphics",
+        "d3d11",
+        "d3d12",
+        "d3d9",
+        "game-development",
+        "gaming",
+        "glsl",
+        "graphics",
+        "hlsl",
+        "hook",
+        "injector",
+        "opengl",
+        "post-processing",
+        "preprocessor",
+        "shaders",
+        "spir-v",
+        "visual-effects",
+        "vulkan",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "moth234-blip/nvidia-driver-profile-editor",
+      "gh_id": 1476573472,
+      "crawl_date": "2026-12-01",
+      "title": "nvidia-driver-profile-editor",
+      "summary": "Free Windows NVIDIA profile editor to customize game settings, GPU driver option…",
+      "github_url": "https://github.com/Moth234-blip/nvidia-driver-profile-editor",
+      "star": 850,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C#",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "csharp",
+        "desktop",
+        "desktop-application",
+        "dlss",
+        "dotnet",
+        "driver",
+        "driver-settings",
+        "game-optimization",
+        "gaming",
+        "gpu",
+        "graphics",
+        "mit-license",
+        "nvidia",
+        "nvidia-gpu",
+        "open-source",
+        "profile-editor",
+        "windows",
+        "windows-application"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "teakcode240/discord-client-mod-windows",
+      "gh_id": 1476584796,
+      "crawl_date": "2026-12-01",
+      "title": "discord-client-mod-windows",
+      "summary": "Free open-source Discord client mod for Windows with 300+ plugins, themes and de…",
+      "github_url": "https://github.com/teakcode240/discord-client-mod-windows",
+      "star": 798,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "chat",
+        "client-mod",
+        "community",
+        "customization",
+        "desktop",
+        "desktop-app",
+        "discord",
+        "discord-client",
+        "discord-mod",
+        "discord-modification",
+        "electron",
+        "javascript",
+        "messaging",
+        "open-source",
+        "plugins",
+        "productivity",
+        "themes",
+        "typescript",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "onyx-411/discord-rich-presence-windows",
+      "gh_id": 1476586620,
+      "crawl_date": "2026-12-01",
+      "title": "discord-rich-presence-windows",
+      "summary": "Free Windows desktop app to share browser activity, music, videos and games thro…",
+      "github_url": "https://github.com/onyx-411/discord-rich-presence-windows",
+      "star": 786,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "browser-extension",
+        "chrome-extension",
+        "customization",
+        "desktop-app",
+        "discord",
+        "discord-integration",
+        "discord-rich-presence",
+        "discord-rpc",
+        "firefox-extension",
+        "javascript",
+        "linux",
+        "macos",
+        "open-source",
+        "opera-extension",
+        "presence",
+        "presences",
+        "rich-presence",
+        "social",
+        "typescript",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "helix398/discord-desktop-client",
+      "gh_id": 1476583496,
+      "crawl_date": "2026-12-01",
+      "title": "discord-desktop-client",
+      "summary": "Free open-source Discord desktop app with Vencord plugins, global keybinds, voic…",
+      "github_url": "https://github.com/helix398/discord-desktop-client",
+      "star": 774,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "communication",
+        "cross-platform",
+        "customization",
+        "desktop",
+        "desktop-app",
+        "discord",
+        "discord-app",
+        "discord-client",
+        "electron",
+        "linux",
+        "macos",
+        "open-source",
+        "privacy",
+        "productivity",
+        "push-to-talk",
+        "vencord",
+        "voice-chat",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "rust517-hash/discord-client-customizer",
+      "gh_id": 1476582181,
+      "crawl_date": "2026-12-01",
+      "title": "discord-client-customizer",
+      "summary": "Free open-source Discord mod for Windows with custom themes, plugins, addons and…",
+      "github_url": "https://github.com/Rust517-hash/discord-client-customizer",
+      "star": 733,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "addons",
+        "betterdiscord",
+        "client-modification",
+        "customization",
+        "desktop",
+        "desktop-application",
+        "discord",
+        "electron",
+        "javascript",
+        "open-source",
+        "plugins",
+        "productivity",
+        "themes",
+        "user-interface",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "wangdev0/ebti",
+      "gh_id": 1478103803,
+      "crawl_date": "2026-12-01",
+      "title": "ebti",
+      "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports becom…",
+      "github_url": "https://github.com/Wangdev0/ebti",
+      "star": 715,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 129,
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data",
+        "open-source",
+        "solana",
+        "trading",
+        "typescript"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "echostretch/kstuff-ng",
+      "gh_id": 1477246405,
+      "crawl_date": "2026-12-01",
+      "title": "kstuff-ng",
+      "summary": "",
+      "github_url": "https://github.com/EchoStretch/kstuff-ng",
+      "star": 691,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "C",
+      "open_issues": 5,
+      "forks": 22,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "stonemillkeystone33/nsp-box-emulator-x64",
+      "gh_id": 1478410117,
+      "crawl_date": "2026-12-01",
+      "title": "nsp-box-emulator-x64",
+      "summary": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, N…",
+      "github_url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+      "star": 686,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 12,
+      "topics": [
+        "download",
+        "free",
+        "nsp-box",
+        "nsp-box-download",
+        "nsp-box-emulator",
+        "nsp-box-free",
+        "nsp-box-portable",
+        "nsp-box-pro",
+        "nsp-box-setup",
+        "portable",
+        "pro",
+        "setup"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "oatraven/pro-tools-audio-x64",
+      "gh_id": 1477497151,
+      "crawl_date": "2026-12-01",
+      "title": "pro-tools-audio-x64",
+      "summary": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+      "github_url": "https://github.com/oatraven/pro-tools-audio-x64",
+      "star": 675,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 17,
+      "topics": [
+        "pro",
+        "pro-tools",
+        "pro-tools-2026",
+        "pro-tools-audio",
+        "pro-tools-audio-suite",
+        "pro-tools-audio-x64",
+        "pro-tools-full",
+        "pro-tools-portable",
+        "pro-tools-setup",
+        "pro-tools-vst3",
+        "pro-tools-windows",
+        "pro-tools-windows-download"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "attilahuff/roblox-executor-x64",
+      "gh_id": 1477414982,
+      "crawl_date": "2026-12-01",
+      "title": "roblox-executor-x64",
+      "summary": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat H…",
+      "github_url": "https://github.com/AttilaHuff/roblox-executor-x64",
+      "star": 640,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Lua",
+      "open_issues": 0,
+      "forks": 12,
+      "topics": [
+        "cheat",
+        "executor",
+        "hack",
+        "keyless",
+        "luau",
+        "luau-executor",
+        "roblox",
+        "roblox-download-pc",
+        "roblox-executor",
+        "roblox-executor-x64",
+        "roblox-keyless",
+        "roblox-roblox",
+        "roblox-roblox-executor",
+        "roblox-script",
+        "robloxexecutor",
+        "robloxexecutor-setup",
+        "script-executor",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:01:59"
+    },
+    {
+      "id": "egretprairie62787/solana-bot-cli",
+      "gh_id": 1477358974,
+      "crawl_date": "2026-12-01",
+      "title": "solana-bot-cli",
+      "summary": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
+      "github_url": "https://github.com/egretprairie62787/solana-bot-cli",
+      "star": 598,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 13,
+      "topics": [
+        "pumpfun",
+        "sniper-bot",
+        "solana",
+        "solana-2026",
+        "solana-bot",
+        "solana-bot-cli",
+        "solana-github",
+        "solana-portable",
+        "solana-pro",
+        "solana-sniper-bot",
+        "solana-trading-bot",
+        "solana-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "tantivyassembly/american-truck-simulator-companion-x64",
+      "gh_id": 1477491203,
+      "crawl_date": "2026-12-01",
+      "title": "american-truck-simulator-companion-x64",
+      "summary": "American Truck Simulator Companion, American Truck Simulator Companion Windows,…",
+      "github_url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+      "star": 585,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 18,
+      "topics": [
+        "american",
+        "american-cheat",
+        "american-trainer",
+        "american-truck",
+        "american-truck-cheat",
+        "american-truck-mod-menu",
+        "american-truck-simulator",
+        "american-truck-simulator-cheat",
+        "american-truck-simulator-cheat-trai",
+        "american-truck-simulator-companion",
+        "american-truck-simulator-trainer",
+        "american-truck-trainer"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "eikkapine/victory-amd",
+      "gh_id": 1474496243,
+      "crawl_date": "2026-12-01",
+      "title": "victory-amd",
+      "summary": "AMD Radeon (RDNA2/3/4)-tuned fork of the VIctory Xbox Series compatibility layer…",
+      "github_url": "https://github.com/eikkapine/victory-amd",
+      "star": 584,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "open_issues": 52,
+      "forks": 78,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-11-27",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "douglas3554/uniswap-v4-mev-bot",
+      "gh_id": 1477354015,
+      "crawl_date": "2026-12-01",
+      "title": "uniswap-v4-mev-bot",
+      "summary": "Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 M…",
+      "github_url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+      "star": 583,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 12,
+      "topics": [
+        "solana-trading-bot",
+        "uniswap",
+        "uniswap-v4",
+        "uniswap-v4-2026",
+        "uniswap-v4-mev",
+        "uniswap-v4-mev-bot",
+        "uniswap-v4-mev-bot-github",
+        "uniswap-v4-mev-sniper-bot",
+        "uniswap-v4-portable",
+        "uniswap-v4-windows",
+        "uniswapv4mev-bot",
+        "uniswapv4mevbot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "sparktart87/localsend-pro",
+      "gh_id": 1477300547,
+      "crawl_date": "2026-12-01",
+      "title": "localsend-pro",
+      "summary": "LocalSend, LocalSend Download Free Windows x64, LocalSend Pro Portable Setup Stu…",
+      "github_url": "https://github.com/sparktart87/localsend-pro",
+      "star": 556,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "desktop",
+        "download",
+        "free",
+        "localsend",
+        "localsend-pro",
+        "portable",
+        "pro",
+        "setup",
+        "studio",
+        "windows",
+        "x64"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "statorwander4815/reaper-daw",
+      "gh_id": 1477218657,
+      "crawl_date": "2026-12-01",
+      "title": "reaper-daw",
+      "summary": "Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper",
+      "github_url": "https://github.com/statorwander4815/reaper-daw",
+      "star": 545,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 12,
+      "topics": [
+        "reaper",
+        "reaper-2026",
+        "reaper-daw",
+        "reaper-full",
+        "reaper-portable",
+        "reaper-pro",
+        "reaper-setup",
+        "reaper-vst",
+        "reaper-vst3",
+        "reaper-windows",
+        "reaper-windows-download",
+        "vst3"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "gatehouse10/elite-dangerous-overlay-x64",
+      "gh_id": 1477427941,
+      "crawl_date": "2026-12-01",
+      "title": "elite-dangerous-overlay-x64",
+      "summary": "Elite Dangerous Cheat, Elite Dangerous Cheats, Elite Dangerous Hack, Elite Dange…",
+      "github_url": "https://github.com/gatehouse10/elite-dangerous-overlay-x64",
+      "star": 534,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 10,
+      "topics": [
+        "aimbot",
+        "cheat",
+        "cheats",
+        "elite-dangerous",
+        "elite-dangerous-aimbot",
+        "elite-dangerous-cheat",
+        "elite-dangerous-cheats",
+        "elite-dangerous-esp",
+        "elite-dangerous-hack",
+        "elite-dangerous-mod-menu",
+        "elite-dangerous-overlay",
+        "elite-dangerous-trainer",
+        "elite-dangerous-wallhack",
+        "esp",
+        "external-cheat",
+        "hack",
+        "mod-menu",
+        "overlay",
+        "trainer",
+        "wallhack"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "rickhayashi296/codex-executor-luau",
+      "gh_id": 1477363539,
+      "crawl_date": "2026-12-01",
+      "title": "codex-executor-luau",
+      "summary": "Codex Executor Luau, Codex Executor Luau Windows, Codex Executor Luau, Codex Exe…",
+      "github_url": "https://github.com/rickhayashi296/codex-executor-luau",
+      "star": 518,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Lua",
+      "open_issues": 0,
+      "forks": 15,
+      "topics": [
+        "codex",
+        "codex-download-pc",
+        "codex-executor",
+        "codex-executor-executor",
+        "codex-executor-luau",
+        "codex-keyless",
+        "codex-roblox-executor",
+        "codexexecutor",
+        "codexexecutor-setup",
+        "luau-executor",
+        "roblox",
+        "roblox-executor"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "uplandmiller/claude-code-cli-studio-x64",
+      "gh_id": 1478182510,
+      "crawl_date": "2026-12-01",
+      "title": "claude-code-cli-studio-x64",
+      "summary": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro…",
+      "github_url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+      "star": 509,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 14,
+      "topics": [
+        "claude",
+        "claude-code-cli-studio",
+        "cli",
+        "code",
+        "desktop",
+        "download",
+        "free",
+        "portable",
+        "pro",
+        "setup",
+        "studio",
+        "windows",
+        "x64"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "mays69426/oobabooga-webui",
+      "gh_id": 1477320751,
+      "crawl_date": "2026-12-01",
+      "title": "oobabooga-webui",
+      "summary": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
+      "github_url": "https://github.com/mays69426/oobabooga-webui",
+      "star": 502,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 15,
+      "topics": [
+        "comfyui",
+        "llm",
+        "ollama",
+        "oobabooga",
+        "oobabooga-2026",
+        "oobabooga-installer",
+        "oobabooga-portable",
+        "oobabooga-pro",
+        "oobabooga-setup",
+        "oobabooga-webui",
+        "oobabooga-windows",
+        "stable-diffusion"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "dimitrifourny/fast-decomp",
+      "gh_id": 1472851816,
+      "crawl_date": "2026-12-01",
+      "title": "fast-decomp",
+      "summary": "Ultrafast x86-64 decompiler",
+      "github_url": "https://github.com/DimitriFourny/fast-decomp",
+      "star": 486,
+      "last_commit": "2026-11-29",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Rust",
+      "open_issues": 2,
+      "forks": 42,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-11-26",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "mata60/jupiter-trading-bot",
+      "gh_id": 1477352781,
+      "crawl_date": "2026-12-01",
+      "title": "jupiter-trading-bot",
+      "summary": "Jupiter Trading Bot, Jupiter Trading Bot Windows, Jupiter Trading Bot, Jupiter",
+      "github_url": "https://github.com/Mata60/jupiter-trading-bot",
+      "star": 474,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 11,
+      "topics": [
+        "jupiter",
+        "jupiter-2026",
+        "jupiter-bot",
+        "jupiter-github",
+        "jupiter-portable",
+        "jupiter-pro",
+        "jupiter-sniper-bot",
+        "jupiter-trading-bot",
+        "jupiter-windows",
+        "solana",
+        "solana-bot",
+        "solana-trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "mocasus/unprompted",
+      "gh_id": 1476749632,
+      "crawl_date": "2026-12-01",
+      "title": "unprompted",
+      "summary": "Universal anti-slop web design skill, rules, reference tokens, and automated UI…",
+      "github_url": "https://github.com/mocasus/unprompted",
+      "star": 467,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "JavaScript",
+      "open_issues": 2,
+      "forks": 3,
+      "topics": [
+        "agent-skills",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "cursor-rules",
+        "design-tokens",
+        "hermes-agent",
+        "openclaw",
+        "ui-design",
+        "web-design"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-29",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "owl663/minecraft-overlay-x64",
+      "gh_id": 1477423776,
+      "crawl_date": "2026-12-01",
+      "title": "minecraft-overlay-x64",
+      "summary": "Minecraft Cheat, Minecraft Ghost Client Vape V4 Doomsday Hacked Client, Minecraf…",
+      "github_url": "https://github.com/owl663/minecraft-overlay-x64",
+      "star": 458,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 0,
+      "forks": 10,
+      "topics": [
+        "aimbot",
+        "cheat",
+        "cheats",
+        "esp",
+        "ghost-client",
+        "hack",
+        "minecraft",
+        "minecraft-aimbot",
+        "minecraft-cheat",
+        "minecraft-cheats",
+        "minecraft-esp",
+        "minecraft-hack",
+        "minecraft-mod-menu",
+        "minecraft-overlay",
+        "minecraft-trainer",
+        "minecraft-wallhack",
+        "mod-menu",
+        "overlay",
+        "trainer",
+        "vape-v4"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "catherinehosseini/trellis-3d-cuda",
+      "gh_id": 1477326105,
+      "crawl_date": "2026-12-01",
+      "title": "trellis-3d-cuda",
+      "summary": "Trellis 3D Cuda, Trellis 3D Cuda Windows, Trellis 3D Cuda, TRELLIS 3D",
+      "github_url": "https://github.com/catherinehosseini/trellis-3d-cuda",
+      "star": 428,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 10,
+      "topics": [
+        "comfyui",
+        "ollama",
+        "stable-diffusion",
+        "trellis",
+        "trellis-3d",
+        "trellis-3d-2026",
+        "trellis-3d-cuda",
+        "trellis-3d-installer",
+        "trellis-3d-portable",
+        "trellis-3d-pro",
+        "trellis-3d-setup",
+        "trellis-3d-windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "plug650/geoserver-pro-x64",
+      "gh_id": 1478397632,
+      "crawl_date": "2026-12-01",
+      "title": "geoserver-pro-x64",
+      "summary": "GeoServer, GeoServer Download Free Windows x64, GeoServer Pro Portable Studio Se…",
+      "github_url": "https://github.com/plug650/geoserver-pro-x64",
+      "star": 420,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 11,
+      "topics": [
+        "download",
+        "free",
+        "geoserver",
+        "geoserver-download",
+        "geoserver-free",
+        "geoserver-portable",
+        "geoserver-pro",
+        "geoserver-setup",
+        "portable",
+        "pro",
+        "setup",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "quiccheese/code-blocks-session-manager",
+      "gh_id": 1478397599,
+      "crawl_date": "2026-12-01",
+      "title": "code-blocks-session-manager",
+      "summary": "Code::Blocks, Code::Blocks Download Free Windows x64, Code::Blocks Pro Portable…",
+      "github_url": "https://github.com/quiccheese/code-blocks-session-manager",
+      "star": 416,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 12,
+      "topics": [
+        "code-blocks",
+        "code-blocks-download",
+        "code-blocks-free",
+        "code-blocks-portable",
+        "code-blocks-pro",
+        "code-blocks-session-manager",
+        "code-blocks-setup",
+        "download",
+        "free",
+        "portable",
+        "pro",
+        "setup"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "phillip3275/parallels-desktop-setup",
+      "gh_id": 1477539894,
+      "crawl_date": "2026-12-01",
+      "title": "parallels-desktop-setup",
+      "summary": "Parallels Desktop, Parallels Desktop Windows, Parallels Desktop, Parallels Deskt…",
+      "github_url": "https://github.com/phillip3275/parallels-desktop-setup",
+      "star": 398,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 15,
+      "topics": [
+        "parallels",
+        "parallels-desktop",
+        "parallels-desktop-2026",
+        "parallels-desktop-download",
+        "parallels-desktop-portable",
+        "parallels-desktop-pro",
+        "parallels-desktop-setup",
+        "parallels-desktop-windows",
+        "parallels-desktop-windows-11",
+        "parallelsdesktoppro",
+        "parallelsdesktoppro-installe",
+        "windows-11"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "kendrick4327/do-not-stop-script-x64",
+      "gh_id": 1477492785,
+      "crawl_date": "2026-12-01",
+      "title": "do-not-stop-script-x64",
+      "summary": "Do Not Stop. Do Not Stop Script, Do Not Stop Script, Do Not Stop., Do Not Stop S…",
+      "github_url": "https://github.com/kendrick4327/do-not-stop-script-x64",
+      "star": 396,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 15,
+      "topics": [
+        "do",
+        "do-not",
+        "do-not-roblox",
+        "do-not-script",
+        "do-not-stop",
+        "do-not-stop-autofarm",
+        "do-not-stop-roblox-script",
+        "do-not-stop-script",
+        "do-not-stop-script-x64",
+        "do-script",
+        "roblox-script",
+        "roblox-scripts"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "fuseairflow57/codex-executor",
+      "gh_id": 1477211907,
+      "crawl_date": "2026-12-01",
+      "title": "codex-executor",
+      "summary": "Codex Executor, Codex Roblox Executor PC, Codex Keyless Luau Executor Cheat Hack…",
+      "github_url": "https://github.com/fuseairflow57/codex-executor",
+      "star": 393,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Lua",
+      "open_issues": 0,
+      "forks": 11,
+      "topics": [
+        "cheat",
+        "codex",
+        "codex-download-pc",
+        "codex-executor",
+        "codex-keyless",
+        "codex-roblox-executor",
+        "codex-trainer",
+        "codex-trainer-mod",
+        "codexmodmenu-trainer",
+        "codextrainermodmenu",
+        "executor",
+        "hack",
+        "keyless",
+        "luau-executor",
+        "roblox",
+        "roblox-executor",
+        "script-executor",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "sienna247/binance-trading-bot-sniper",
+      "gh_id": 1477356847,
+      "crawl_date": "2026-12-01",
+      "title": "binance-trading-bot-sniper",
+      "summary": "Binance Trading Bot Sniper, Binance Trading Bot Sniper Windows, Binance Trading…",
+      "github_url": "https://github.com/sienna247/binance-trading-bot-sniper",
+      "star": 383,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 17,
+      "topics": [
+        "binance",
+        "binance-trading",
+        "binance-trading-2026",
+        "binance-trading-bot",
+        "binance-trading-bot-bot",
+        "binance-trading-bot-github",
+        "binance-trading-bot-sniper",
+        "binance-trading-portable",
+        "binance-trading-sniper-bot",
+        "binance-trading-windows",
+        "binancetrading-bot",
+        "solana-trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "marblekilnwork/metamask-sniper-bot",
+      "gh_id": 1477358951,
+      "crawl_date": "2026-12-01",
+      "title": "metamask-sniper-bot",
+      "summary": "MetaMask, MetaMask Trading Bot, MetaMask Sniper Bot Copy Trade MEV CLI, Metamask…",
+      "github_url": "https://github.com/marblekilnwork/metamask-sniper-bot",
+      "star": 381,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "bot",
+        "bundler",
+        "cli",
+        "copy-trading",
+        "crypto-bot",
+        "metamask",
+        "metamask-2026",
+        "metamask-bot",
+        "metamask-github",
+        "metamask-portable",
+        "metamask-pro",
+        "metamask-sniper-bot",
+        "metamask-windows",
+        "mev-bot",
+        "sniper",
+        "sniper-bot",
+        "solana",
+        "solana-bot",
+        "solana-trading-bot",
+        "trading-bot"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "cirquegilding2943/dont-splash-script-hub",
+      "gh_id": 1477181136,
+      "crawl_date": "2026-12-01",
+      "title": "dont-splash-script-hub",
+      "summary": "Dont Splash Script, Dont Splash Script Windows, Dont Splash Script, DONT SPLASH",
+      "github_url": "https://github.com/cirquegilding2943/dont-splash-script-hub",
+      "star": 365,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Lua",
+      "open_issues": 0,
+      "forks": 15,
+      "topics": [
+        "dont",
+        "dont-script",
+        "dont-splash",
+        "dont-splash-autofarm",
+        "dont-splash-roblox",
+        "dont-splash-script",
+        "dont-splash-script-hub",
+        "dont-splash-script-pastebin",
+        "dont-splash-scripthub",
+        "dontsplashroblox-setup",
+        "roblox-script",
+        "roblox-scripts"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
+    },
+    {
+      "id": "hedgerowriverbed/rustdesk-pro",
+      "gh_id": 1477304512,
+      "crawl_date": "2026-12-01",
+      "title": "rustdesk-pro",
+      "summary": "Rustdesk, Rustdesk Windows, Rustdesk, RustDesk",
+      "github_url": "https://github.com/hedgerowriverbed/rustdesk-pro",
+      "star": 364,
+      "last_commit": "2026-11-30",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 0,
+      "forks": 14,
+      "topics": [
+        "portable-app",
+        "rustdesk",
+        "rustdesk-2026",
+        "rustdesk-download",
+        "rustdesk-portable",
+        "rustdesk-pro",
+        "rustdesk-setup",
+        "rustdesk-windows",
+        "rustdesk-windows-11",
+        "software",
+        "windows-10",
+        "windows-11"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-30",
+      "created_at": "2026-12-01 02:02:02"
     }
   ],
   "meta": {
-    "updated_at": "2026-11-30 02:55:01"
+    "updated_at": "2026-12-01 02:03:01"
   }
 }
