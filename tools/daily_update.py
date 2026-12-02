@@ -58,6 +58,15 @@ HELLO_DAILY_MAX = 50         # 每天最多从周刊补录几条（≈整期全�
 HELLO_STAR_MIN = 100         # 周刊项目的最低星标门槛（快照值）
 HELLO_MAX_ISSUES = 2         # 单次最多补录的期数
 
+# 抓取节奏与限流（2026-12-02 二次限流实测后调整）：
+# 403 多为 GitHub 二次限流（配额还有几千却在 160 条左右被打断），不是配额耗尽；
+# 处理方式是退避 90 秒后继续并放慢节奏，而不是直接中止整轮刷新。
+REFRESH_BUDGET = 480         # 刷新阶段的时间预算（秒），超时提前结束，保证整轮 ≤10 分钟
+BASE_SLEEP = 0.35            # 正常节奏：约 1.2 请求/秒，避免触发二次限流
+SLOW_SLEEP = 1.2             # 命中二次限流后的慢速节奏
+BACKOFF_SECONDS = 90         # 单次退避时长
+MAX_LIMIT_HITS = 3           # 连续二次限流次数上限，超过则中止
+
 # 说明：iptv / 影视资源导航 / 直播源聚合这类站点存在版权风险，不纳入自动抓取；
 # 个别由用户指定的条目走 data/classic.json 里 user_pinned 的人工补录。
 
@@ -284,9 +293,13 @@ def run(dry_run=False, refresh_limit=0):
         _len = max(1, len(projects))
         _off = (int(time.strftime("%j")) * 300) % _len
         targets = projects[_off:] + projects[:_off]
+    # 已判定删除(is_gone)的条目不再回查：每天重复发 404 请求既浪费配额，也会推高二次限流概率
+    targets = [p for p in targets if not p.get("is_gone")]
     refresh_t0 = time.time()
+    slow = False
+    limit_hits = 0
     for p in targets:
-        if time.time() - refresh_t0 > 480:
+        if time.time() - refresh_t0 > REFRESH_BUDGET:
             report["note"] = "刷新到达时间预算，提前结束"
             break
         full = full_name_of(p)
@@ -301,14 +314,30 @@ def run(dry_run=False, refresh_limit=0):
                 p["is_hidden"] = True
                 report["gone"] = report.get("gone", 0) + 1
                 continue
+            if e.code in (403, 429):
+                limit_hits += 1
+                report["limit_hits"] = limit_hits
+                rem = None
+                try:
+                    rem = int(e.headers.get("X-RateLimit-Remaining"))
+                except Exception:
+                    pass
+                if rem == 0:
+                    report["note"] = "API 配额耗尽，刷新中止"
+                    break
+                if limit_hits >= MAX_LIMIT_HITS:
+                    report["note"] = "二次限流连续 %d 次，刷新中止" % limit_hits
+                    break
+                report["note"] = "二次限流，退避 %d 秒后继续（第 %d 次）" % (BACKOFF_SECONDS, limit_hits)
+                time.sleep(BACKOFF_SECONDS)
+                slow = True
+                continue
             report["refresh_errors"] += 1
-            if e.code == 403:
-                report["note"] = "触发限流，刷新中止"
-                break
             continue
         except Exception:
             report["refresh_errors"] += 1
             continue
+        limit_hits = 0
         p.pop("is_gone", None)
         update_existing(p, repo)
         report["refreshed"] += 1
@@ -319,7 +348,7 @@ def run(dry_run=False, refresh_limit=0):
                     break
         except Exception:
             pass
-        time.sleep(0.15)
+        time.sleep(SLOW_SLEEP if slow else BASE_SLEEP)
 
     # 2) 抓新项目
     by_url = {(p.get("github_url") or "").rstrip("/").lower() for p in projects}
