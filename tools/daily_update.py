@@ -277,7 +277,13 @@ def run(dry_run=False, refresh_limit=0):
               "rate_remaining": None}
 
     # 1) 刷新已有项目
-    targets = projects[:refresh_limit] if refresh_limit else projects
+    if refresh_limit:
+        targets = projects[:refresh_limit]
+    else:
+        # 每天轮换起始位置：总量常超出时间预算，固定从 0 开始会导致后半段永远刷不到
+        _len = max(1, len(projects))
+        _off = (int(time.strftime("%j")) * 300) % _len
+        targets = projects[_off:] + projects[:_off]
     refresh_t0 = time.time()
     for p in targets:
         if time.time() - refresh_t0 > 480:
