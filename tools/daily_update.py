@@ -62,7 +62,13 @@ HELLO_MAX_ISSUES = 2         # 单次最多补录的期数
 # 个别由用户指定的条目走 data/classic.json 里 user_pinned 的人工补录。
 
 BLACKLIST = ["破解", "外挂", "作弊", "盗刷", "挖矿", "木马", "盗版", "付费解锁",
-             "porn", "nsfw", "onlyfans", "keygen", "crack", "cheatengine"]
+             "porn", "nsfw", "onlyfans", "keygen", "crack", "cheatengine",
+             # 灰产/盗版/账号黑产扩充（2026-12-02）
+             "私服", "传奇私服", "破解版", "免激活", "注册机", "卡密", "接码", "短信轰炸",
+             "跑分", "洗钱", "代刷", "刷单", "群控", "云控", "批量注册", "网赚", "博彩",
+             "时时彩", "棋牌", "黑产", "灰产", "改机", "多开器",
+             "cracked", "warez", "piracy", "aimbot", "token grabber", "stealer",
+             "carding", "cvv", "phishing kit", "rat builder", "dll inject"]
 
 CATEGORY_RULES = [
     ("逆向开发", ["reverse", "逆向", "decompil", "frida", "ida", "firmware", "固件", "jailbreak", "越狱", "unlock", "漏洞", "exploit"]),
@@ -272,7 +278,11 @@ def run(dry_run=False, refresh_limit=0):
 
     # 1) 刷新已有项目
     targets = projects[:refresh_limit] if refresh_limit else projects
+    refresh_t0 = time.time()
     for p in targets:
+        if time.time() - refresh_t0 > 480:
+            report["note"] = "刷新到达时间预算，提前结束"
+            break
         full = full_name_of(p)
         if not full:
             continue
