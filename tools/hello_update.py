@@ -173,7 +173,7 @@ def main():
         "dry_run": bool(args.dry),
     }
 
-    if not args.dry and (added or refreshed):
+    if not args.dry:
         payload["rows"] = rows
         payload["cols"] = COLS
         txt = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
