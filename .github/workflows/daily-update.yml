@@ -1,9 +1,11 @@
 name: 每日自动更新收录
 
 on:
-  schedule:
-    # 21:30 UTC = 北京时间次日 05:30
-    - cron: "30 21 * * *"
+  # 2026-12-02 起关闭 GitHub 自带定时：其 schedule 排队常拖到 4–8 小时后甚至整天不派发，
+  # 改由每日 09:00（Asia/Shanghai）的云端任务用 workflow_dispatch API 精确触发（令牌权限 Actions: Read and write）。
+  # 如需恢复定时，取消下面两行注释即可。
+  # schedule:
+  #   - cron: "30 21 * * *"
   workflow_dispatch:   # 也可在网页手动点运行
 
 permissions:
