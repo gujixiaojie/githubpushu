@@ -313,7 +313,7 @@ var PLATFORM_MAP={"Windows":["windows","win11","win10","win32","winui","wpf","wi
   "iOS":["ios","iphone","ipad","swiftui","catalyst"],"鸿蒙":["harmony","鸿蒙","harmonyos","ohos","openharmony"]};
 var STATUSES=["待看","调研中","已采用","放弃"];
 
-var state={items:[],page:1,perPage:30,total:0,selected:{},rawCount:0,resetAt:0};
+var state={items:[],page:1,perPage:30,total:0,selected:{},rawCount:0,resetAt:0,isOffline:false,digestTotal:0};
 var libSelected={};
 function $(id){return document.getElementById(id)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
@@ -362,6 +362,109 @@ function doFetch(url,options,attempt){
   });
 }
 function githubFetch(url,options){return enqueue(function(){return doFetch(url,options||{},0)})}
+/* ---------- 离线兜底：api.github.com 不可达时改用 github.io 上的收录库 ---------- */
+var OFFLINE={data:null,promise:null,loadedAt:"",total:0,warm:false};
+function offlineLoad(){
+  if(OFFLINE.promise)return OFFLINE.promise;
+  var p=fetch("data/projects.json",{cache:"no-store"}).then(function(r){
+    if(!r.ok)throw new Error("HTTP "+r.status);
+    return r.json();
+  }).then(function(d){
+    var raw=(d&&d.projects)||[];
+    var list=raw.filter(function(x){return !x.is_hidden&&!x.is_gone}).map(function(x){
+      var full=String(x.id||"");
+      return{
+        id:full.toLowerCase(),gh_id:0,full_name:full,
+        title:x.title||full.split("/")[1]||full,
+        url:x.github_url||("https://github.com/"+full),
+        summary:String(x.summary||"").replace(/\s+/g," ").trim(),
+        star:x.star||0,forks:x.forks||0,open_issues:x.open_issues||0,watchers:0,
+        homepage:x.homepage||"",language:x.language||"",topics:x.topics||[],
+        created_at:String(x.created_at||"").slice(0,10),
+        pushed_at:String(x.last_commit||"").slice(0,10),
+        is_fork:false,is_archived:false,
+        license:(!x.license||x.license==="NOASSERTION")?"":x.license,
+        default_branch:"",
+        digest_tags:(x.category_tags||[]).concat(x.platform_tags||[]),offline:true
+      };
+    });
+    OFFLINE.data=list;OFFLINE.total=list.length;
+    OFFLINE.loadedAt=(d&&d.meta&&d.meta.updated_at)||"";
+    window.__digestIds=window.__digestIds||{};
+    list.forEach(function(x){window.__digestIds[x.id]=1});
+    state.digestTotal=OFFLINE.total;
+    return list;
+  });
+  OFFLINE.promise=p.catch(function(e){OFFLINE.promise=null;throw e});
+  return OFFLINE.promise;
+}
+function offlineHay(it){
+  return (it.full_name+" "+(it.title||"")+" "+(it.summary||"")+" "+(it.topics||[]).join(" ")
+    +" "+(it.digest_tags||[]).join(" ")+" "+(it.language||"")+" "+(it.license||"")).toLowerCase();
+}
+function offlinePass(it,tokens){
+  var hay=offlineHay(it);
+  for(var i=0;i<tokens.length;i++){if(hay.indexOf(tokens[i])<0)return false}
+  var ms=parseInt($("minStar").value||"0",10);if(ms>0&&it.star<ms)return false;
+  var mf=parseInt($("minForks").value||"0",10);if(mf>0&&it.forks<mf)return false;
+  var lang=$("lang").value.trim().toLowerCase();
+  if(lang&&it.language.toLowerCase()!==lang)return false;
+  var au=$("author").value.trim().toLowerCase();
+  if(au&&it.full_name.toLowerCase().indexOf(au+"/")!==0)return false;
+  var tp=$("topic").value.trim().toLowerCase();
+  if(tp&&(it.topics||[]).map(function(x){return x.toLowerCase()}).indexOf(tp)<0)return false;
+  var lk=$("licenseKey").value.trim().toLowerCase();
+  if(lk&&it.license.toLowerCase()!==lk)return false;
+  var cd=daysAgo($("createdDays").value);if(cd&&it.created_at&&it.created_at<cd)return false;
+  var pd=daysAgo($("pushedDays").value);if(pd&&it.pushed_at&&it.pushed_at<pd)return false;
+  var ex=$("excludeWords").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  for(var j=0;j<ex.length;j++){if(hay.indexOf(ex[j])>=0)return false}
+  return true;
+}
+function offlineRateUI(){
+  state.isOffline=true;state.resetAt=0;tickReset();
+  $("rateState").textContent="离线模式";$("rateRemain").textContent="—";
+}
+function offlineQuery(){
+  var tokens=$("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return offlineLoad().then(function(list){
+    var hit=list.filter(function(it){return offlinePass(it,tokens)});
+    state.rawCount=hit.length;state.page=1;state.isBatch=false;
+    state.items=applyHotSort(applyMerge(hit)).slice(0,500);
+    state.perPage=state.items.length;
+    offlineRateUI();render();
+    return hit.length;
+  });
+}
+function enterOffline(){
+  $("searchBtn").disabled=false;
+  toast("api.github.com 不可达，已切换离线检索");
+  return offlineQuery().catch(function(err){
+    $("rateState").textContent="失败";
+    toast("离线数据加载失败："+err.message);
+  });
+}
+function offlineBatch(words){
+  return offlineLoad().then(function(list){
+    var merged={},raw=0;
+    words.forEach(function(w){
+      var tokens=w.toLowerCase().split(/\s+/).filter(Boolean);
+      var hit=list.filter(function(it){return offlinePass(it,tokens)});
+      raw+=hit.length;
+      hit.forEach(function(it){if(!merged[it.id])merged[it.id]=it});
+    });
+    state.rawCount=raw;state.isBatch=true;state.page=1;
+    state.items=applyHotSort(applyMerge(Object.keys(merged).map(function(k){return merged[k]}))).slice(0,500);
+    state.perPage=state.items.length;
+    $("searchBtn").disabled=false;
+    offlineRateUI();render();
+  }).catch(function(err){
+    $("searchBtn").disabled=false;$("rateState").textContent="失败";
+    toast("离线数据加载失败："+err.message);
+  });
+}
+function isNetErr(msg){return /Failed to fetch|NetworkError|Load failed|ERR_|fetch failed/i.test(String(msg||""))}
+
 
 /* ---------- 视图切换 ---------- */
 var VIEWS={
@@ -494,7 +597,12 @@ function search(page){
     state.items=applyHotSort(applyMerge(res.items));
     state.perPage=parseInt($("perPage").value,10);
     render();
-  }).catch(function(e){$("searchBtn").disabled=false;toast(e.message);$("rateState").textContent="失败"})
+    if(!OFFLINE.warm){OFFLINE.warm=true;offlineLoad().then(function(){if(state.items.length)render()}).catch(function(){OFFLINE.warm=false})}
+  }).catch(function(e){
+    $("searchBtn").disabled=false;
+    if(isNetErr(e.message)||/403|429|限流/i.test(String(e.message)))return enterOffline();
+    toast(e.message);$("rateState").textContent="失败";
+  })
 }
 /* 批量关键词：逐行检索，合并、按 gh_id/url 去重 */
 function batchSearch(){
@@ -525,8 +633,10 @@ function batchSearch(){
     state.perPage=state.items.length;
     $("rateState").textContent="正常";
     render();
-  }).catch(function(e){$("searchBtn").disabled=false;toast(e.message);
-    $("rateState").textContent="失败"});
+  }).catch(function(e){
+    $("searchBtn").disabled=false;
+    if(isNetErr(e.message)||/403|429|限流/i.test(String(e.message)))return offlineBatch(words);
+    toast(e.message);$("rateState").textContent="失败"});
 }
 function updateRate(r){
   $("rateState").textContent="正常";
@@ -544,8 +654,11 @@ setInterval(tickReset,1000);
 function render(){
   var lib=loadLib();
   var libIds={};lib.forEach(function(x){libIds[x.id]=1});
-  $("resultCount").textContent="共找到 "+state.rawCount.toLocaleString()+" 个项目"+
-    ($("mergeSame").checked?"，归并后本页显示 "+state.items.length+" 个":"，当前第 "+state.page+" 页");
+  $("resultCount").textContent=state.isOffline
+    ? "离线检索命中 "+state.rawCount.toLocaleString()+" 条（显示前 "+state.items.length+" 条；收录库共 "+(OFFLINE.total||0)
+      +" 条，版本 "+OFFLINE.loadedAt+"，来自 github.io，不含 GitHub 全站结果）"
+    : "共找到 "+state.rawCount.toLocaleString()+" 个项目"+
+      ($("mergeSame").checked?"，归并后本页显示 "+state.items.length+" 个":"，当前第 "+state.page+" 页");
   var box=$("results");
   if(!state.items.length){box.innerHTML='<div class="empty-box">没有符合条件的项目，试试放宽筛选条件</div>';
     $("pager").innerHTML="";updateSelCount();return}
@@ -580,6 +693,10 @@ function render(){
   renderPager();updateSelCount();
 }
 function renderPager(){
+  if(state.isOffline){
+    $("pager").innerHTML=state.rawCount>state.items.length
+      ?'<div style="color:#666;font-size:12px;padding:6px 2px">离线模式不分页，已显示前 '+state.items.length+' 条，请用关键词缩小范围</div>':"";
+    return}
   if(state.isBatch){$("pager").innerHTML="";return}
   if(!$("mergeSame").checked){
     var pages=Math.max(1,Math.ceil(state.rawCount/state.perPage));
@@ -789,7 +906,12 @@ function openReadme(fullName){
       if(t.length>6000)t=t.slice(0,6000)+"\n\n…（内容过长已截断，完整内容请在 GitHub 查看）";
       $("readmeContent").textContent=t;
     });
-  }).catch(function(e){$("readmeContent").textContent="加载异常："+e.message});
+  }).catch(function(e){
+    var repo="https://github.com/"+fullName;
+    $("readmeContent").innerHTML='<div style="line-height:1.9">网络无法访问 api.github.com（'+esc(e.message)
+      +'），README 无法在线抓取。<br>可直接在 GitHub 打开：<a href="'+esc(repo)+'" target="_blank" rel="noopener">'
+      +esc(repo)+'</a></div>';
+  });
 }
 $("readmeClose").addEventListener("click",function(){$("readmeModal").hidden=true});
 $("readmeModal").addEventListener("click",function(e){if(e.target===this)this.hidden=true});
