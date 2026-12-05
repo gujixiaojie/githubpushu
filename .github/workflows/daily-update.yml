@@ -11,6 +11,13 @@ on:
 permissions:
   contents: write
 
+# 2026-12-05 新增：同一时间只允许一个数据更新任务运行。
+# 旧配置下 09:00 与 11:00（或手动点运行）可能并发执行，两次运行各自 commit 再 push，
+# 后 push 的一方会把先完成的数据覆盖掉，且 Pages 会连触两次构建。
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -44,10 +51,12 @@ jobs:
             echo "无变更，跳过提交"
           else
             git commit -m "自动更新收录 $(date '+%Y-%m-%d %H:%M')"
-            # 定时任务可能排队数小时才执行，期间仓库已有网页提交，直接 push 会被拒绝
+            # 运行期间远端可能已被网页提交改动，直接 push 会被拒绝。
+            # 2026-12-05：原来的 rebase -X theirs 在冲突时会用「远端」覆盖 data/*.json，
+            # 等于把本次刚抓到的数据丢掉却不报错。改为 merge -X ours：冲突时保留本次生成的文件。
             for i in 1 2 3; do
               git fetch origin main
-              git rebase -X theirs origin/main >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1 || true
+              git merge -X ours --no-edit origin/main >/dev/null 2>&1 || git merge --abort >/dev/null 2>&1 || true
               if git push; then
                 echo "推送成功（第 $i 次）"
                 break

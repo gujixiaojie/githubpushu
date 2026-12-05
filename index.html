@@ -974,6 +974,22 @@ var dl=$("langList");LANGS.forEach(function(l){var o=document.createElement("opt
 renderPresets();updateLibCount();backupReminder(false);
 })();
 </script>
+<script>
+/* Service Worker（2026-12-05：规范化到 body 内，并在新版本接管后自动刷新一次） */
+if("serviceWorker" in navigator){
+  var hadCtrl=!!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange",function(){
+    if(!hadCtrl)return;                      // 首次安装不刷新，避免无谓重载
+    try{
+      if(sessionStorage.getItem("ghpf_sw_reloaded"))return;
+      sessionStorage.setItem("ghpf_sw_reloaded","1");
+    }catch(e){}
+    location.reload();
+  });
+  window.addEventListener("load",function(){
+    navigator.serviceWorker.register("sw.js").catch(function(){});
+  });
+}
+</script>
 </body>
 </html>
-<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});})}</script>

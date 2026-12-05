@@ -294,7 +294,8 @@ def run(dry_run=False, refresh_limit=0):
         _off = (int(time.strftime("%j")) * 300) % _len
         targets = projects[_off:] + projects[:_off]
     # 已判定删除(is_gone)的条目不再回查：每天重复发 404 请求既浪费配额，也会推高二次限流概率
-    targets = [p for p in targets if not p.get("is_gone")]
+    # 2026-12-05：已隐藏但未判死的条目同样不回查（当前 25 条 spam 农场，页面本就不展示）
+    targets = [p for p in targets if not p.get("is_gone") and not p.get("is_hidden")]
     refresh_t0 = time.time()
     slow = False
     limit_hits = 0
@@ -486,9 +487,11 @@ def run(dry_run=False, refresh_limit=0):
             report["added"] += 1
             report["hello_added"] += 1
 
-    # 3) 记录星标历史
+    # 3) 记录星标历史（2026-12-05：隐藏条目不写，避免不可见数据把 history 撑大）
     day = time.strftime("%Y-%m-%d")
     for p in projects:
+        if p.get("is_hidden"):
+            continue
         key = p.get("id") or (p.get("github_url") or "").rstrip("/").lower()
         if not key:
             continue
