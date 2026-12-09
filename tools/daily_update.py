@@ -565,7 +565,8 @@ def run(dry_run=False, refresh_limit=0):
     pm["visible"] = len(visible)
     pm["hidden"] = len(projects) - len(visible)
     pm["gone"] = sum(1 for p in projects if p.get("is_gone"))
-    pm["today_added"] = report["added"]
+    # 用「当天抓取入库的条数」而不是本轮 added，补跑/重跑时口径才稳定（不会因为第二次跑 0 条而变成 0）
+    pm["today_added"] = sum(1 for p in projects if p.get("crawl_date") == bj_stamp("%Y-%m-%d"))
     save_json(PROJECTS_FILE, projects_doc)
 
     # 2026-12-09：另出一份「只含可见条目」的精简数据给前端（原 projects.json 2.2MB
