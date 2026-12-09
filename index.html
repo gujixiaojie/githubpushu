@@ -264,8 +264,8 @@ textarea{resize:vertical;min-height:54px}
       <div class="fld-label">GitHub Token（可选，不填为匿名访问）</div>
       <input id="tokenInput" type="password" placeholder="ghp_xxx 或 github_pat_xxx">
       <div class="chk-group" style="margin-top:10px">
-        <label><input type="radio" name="tokenMode" value="persist" checked> 持久保存（localStorage）</label>
-        <label><input type="radio" name="tokenMode" value="memory"> 仅内存（关闭页面即失效）</label>
+        <label><input type="radio" name="tokenMode" value="persist"> 持久保存（localStorage）</label>
+        <label><input type="radio" name="tokenMode" value="memory" checked> 仅内存（关闭页面即失效，推荐）</label>
       </div>
       <div class="filter-actions"><button class="btn btn-primary btn-sm" id="saveToken">保存</button>
         <button class="btn btn-ghost btn-sm" id="removeToken">删除已存 Token</button></div>
@@ -334,7 +334,7 @@ function detectPlatform(t,s,tp){var text=(t+" "+s+" "+tp.join(" ")).toLowerCase(
 
 /* ---------- Token（持久化 / 内存模式） ---------- */
 var memToken="";
-function tokenMode(){return localStorage.getItem(LS_TOKEN_MODE)||"persist"}
+function tokenMode(){return localStorage.getItem(LS_TOKEN_MODE)||"memory"}
 function getToken(){return tokenMode()==="memory"?memToken:(localStorage.getItem(LS_TOKEN)||"")}
 function setToken(v){
   if(tokenMode()==="memory"){memToken=v;localStorage.removeItem(LS_TOKEN)}
@@ -366,9 +366,12 @@ function githubFetch(url,options){return enqueue(function(){return doFetch(url,o
 var OFFLINE={data:null,promise:null,loadedAt:"",total:0,warm:false};
 function offlineLoad(){
   if(OFFLINE.promise)return OFFLINE.promise;
-  var p=fetch("data/projects.json",{cache:"no-store"}).then(function(r){
-    if(!r.ok)throw new Error("HTTP "+r.status);
-    return r.json();
+  var p=fetch("data/visible.json").then(function(r){
+    if(r.ok)return r.json();
+    return fetch("data/projects.json").then(function(r2){
+      if(!r2.ok)throw new Error("HTTP "+r2.status);
+      return r2.json();
+    });
   }).then(function(d){
     var raw=(d&&d.projects)||[];
     var list=raw.filter(function(x){return !x.is_hidden&&!x.is_gone}).map(function(x){
@@ -380,7 +383,9 @@ function offlineLoad(){
         summary:String(x.summary||"").replace(/\s+/g," ").trim(),
         star:x.star||0,forks:x.forks||0,open_issues:x.open_issues||0,watchers:0,
         homepage:x.homepage||"",language:x.language||"",topics:x.topics||[],
-        created_at:String(x.created_at||"").slice(0,10),
+        /* 2026-12-09：原来用了 x.created_at（入库时间），离线「创建时间」筛的是入库时间；
+           真正的建仓时间是 repo_created。 */
+        created_at:String(x.repo_created||"").slice(0,10),
         pushed_at:String(x.last_commit||"").slice(0,10),
         is_fork:false,is_archived:false,
         license:(!x.license||x.license==="NOASSERTION")?"":x.license,

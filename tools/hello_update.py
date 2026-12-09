@@ -24,7 +24,7 @@ import re
 import sys
 import time
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HELLO_FILE = os.path.join(ROOT, "hello.json")
@@ -157,7 +157,8 @@ def main():
     meta["source"] = "HelloGitHub 月刊"
     meta["rss"] = RSS_URL
     meta["rss_issue_max"] = rss_max
-    meta["last_check"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    # 2026-12-09：runner 为 UTC，改成北京时间（否则页面心跳显示凌晨 01:54）
+    meta["last_check"] = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
     meta["star_note"] = "星标为 HelloGitHub 站点快照，收录时未逐条回查"
 
     report = {

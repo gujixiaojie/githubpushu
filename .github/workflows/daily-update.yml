@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "digest-bot"
           git config user.email "digest-bot@users.noreply.github.com"
-          git add data/projects.json data/star_history.json data/classic.json hello.json
+          git add data/projects.json data/visible.json data/star_history.json data/classic.json hello.json
           if git diff --cached --quiet; then
             echo "无变更，跳过提交"
           else
@@ -54,14 +54,22 @@ jobs:
             # 运行期间远端可能已被网页提交改动，直接 push 会被拒绝。
             # 2026-12-05：原来的 rebase -X theirs 在冲突时会用「远端」覆盖 data/*.json，
             # 等于把本次刚抓到的数据丢掉却不报错。改为 merge -X ours：冲突时保留本次生成的文件。
+            pushed=0
             for i in 1 2 3; do
               git fetch origin main
               git merge -X ours --no-edit origin/main >/dev/null 2>&1 || git merge --abort >/dev/null 2>&1 || true
               if git push; then
                 echo "推送成功（第 $i 次）"
+                pushed=1
                 break
               fi
               echo "推送失败，5 秒后重试（第 $i 次）"
               sleep 5
             done
+            # 2026-12-09：原来三次都失败时脚本照常结束、step 仍报 success，
+            # 数据其实没进仓库（静默丢数据）。这里显式失败，让 Actions 变红。
+            if [ "$pushed" != "1" ]; then
+              echo "三次推送均失败，本轮数据未进仓库"
+              exit 1
+            fi
           fi

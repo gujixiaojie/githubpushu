@@ -242,6 +242,9 @@ function velOf(p){
 function healthOf(p){
   var score=0;
   var ref=String(p.last_commit||p.pushed_at||"").slice(0,10);
+  /* 2026-12-09：HelloGitHub 行没有 last_commit，旧逻辑会算成「停滞 20 分」，
+     点评也跟着写「活跃度评估为停滞」。缺数据不等于不活跃，这里单独返回 na。 */
+  if(!ref)return {score:null,label:"无更新数据",na:true};
   var age=ref?daysBetween(ref,new Date()):99999;
   if(age<=30)score+=40;else if(age<=90)score+=30;else if(age<=180)score+=20;
   else if(age<=365)score+=10;
@@ -258,7 +261,11 @@ function healthOf(p){
 }
 function reviewOf(p){
   var h=healthOf(p),cats=p.category_tags||[],cat=cats[0]||"效率工具";
-  var lang=p.language||"多语言",lic=p.license||"",star=p.star||0;
+  if(h.na){
+    return "这是 HelloGitHub 月刊第 "+(p.issue||"—")+" 期收录的「"+cat+"」项目，目前 "+
+      Number(p.star||0).toLocaleString()+" 星；星标为收录时的站点快照，未回查更新与活跃度，采用前请打开仓库确认现状。";
+  }
+  var lang=p.language||"未标注语种",lic=p.license||"",star=p.star||0;
   var s="这是一个「"+cat+"」方向的 "+lang+" 项目；目前 "+star+
     " 星，活跃度评估为「"+h.label+"」（"+h.score+" 分）；";
   s+=lic?("采用 "+lic+" 协议，可按协议使用；"):"未标注开源协议，商用前需先确认授权；";
@@ -295,8 +302,9 @@ function boot(d,h,c,e){
   LATEST=ALL.map(function(p){return p.crawl_date}).sort().pop()||"";
   var meta=d.meta||{};
   var newest=ALL.filter(function(p){return p.crawl_date===LATEST}).length;
-  $("metaLine").innerHTML="共 "+(ALL.length+CLASSIC.length+HELLO.length)+" 个收录项目（每日新收录 "+ALL.length+
-    " · 经典库 "+CLASSIC.length+" · HelloGitHub "+HELLO.length+"）· 更新于 "+(meta.updated_at||LATEST)+
+  $("metaLine").innerHTML="收录库 "+(ALL.length+CLASSIC.length)+" 条（每日新收录 "+ALL.length+
+    " · 经典库 "+CLASSIC.length+"）· 另含 HelloGitHub 月刊参考 "+HELLO.length+
+    " 条（不计入收录库总数）· 更新于 "+(meta.updated_at||LATEST)+
     ' <span class="new-pill">最新收录日 '+newest+' 条</span>'+
     ' <a href="'+((HMETA.rss)||"https://hellogithub.com/rss")+'" target="_blank" rel="noopener"'+
     ' style="font-size:12px;color:#2f6fbf;text-decoration:none">HelloGitHub RSS ↗</a>';
@@ -309,14 +317,15 @@ var DAYKEY=(function(){var d=new Date();return ""+d.getFullYear()+
   ("0"+d.getHours()).slice(-2)+Math.floor(d.getMinutes()/10);})();
 var LOADFAIL=[];
 /* 单个数据文件失败时自动重试 2 次（换随机参数绕开缓存），仍失败则记录并提示，避免静默丢数据 */
-function fetchJson(path,fb,name){
+function fetchJson(path,fb,name,altPath){
   function once(n){
     var u=path+"?v="+DAYKEY+(n?"&r="+Math.random().toString(36).slice(2):"");
-    return fetch(u,{cache:"no-store"}).then(function(r){
+    return fetch(u).then(function(r){
       if(!r.ok)throw new Error("HTTP "+r.status);
       return r.json();
     }).catch(function(){
       if(n<2)return new Promise(function(res){setTimeout(res,700)}).then(function(){return once(n+1)});
+      if(altPath&&n>=2)return fetchJson(altPath,fb,name,null);
       LOADFAIL.push(name);return fb;
     });
   }
@@ -326,7 +335,7 @@ var LOADED=false;
 function loadAll(){
   if(LOADED)return;LOADED=true;
   Promise.all([
-    fetchJson("data/projects.json",{projects:[]},"每日库"),
+    fetchJson("data/visible.json",{projects:[]},"每日库","data/projects.json"),
     fetchJson("data/star_history.json",{history:{}},"星标历史"),
     fetchJson("data/classic.json",{items:[]},"经典库"),
     fetchJson("hello.json",{rows:[]},"HelloGitHub 月刊")
@@ -350,7 +359,8 @@ function fillOptions(){
     o.value=v;o.textContent=v;$("platSel").appendChild(o)});
   var lics={};allItems().forEach(function(p){lics[p.license||"未知"]=1});
   Object.keys(lics).sort().forEach(function(v){var o=document.createElement("option");
-    o.value=v==="未知"?"":v;o.textContent=v;$("licSel").appendChild(o)});
+    /* 2026-12-09：原来「未知」映射到空值，等于选了不筛（显示全部）。改成特殊值 */
+    o.value=v==="未知"?"__none__":v;o.textContent=v;$("licSel").appendChild(o)});
   fillGroupSel();
 }
 function fillGroupSel(){
@@ -367,7 +377,7 @@ function render(){
   var list=base.filter(function(p){
     if(cat&&(p.category_tags||[]).indexOf(cat)<0)return false;
     if(plat&&(p.platform_tags||[]).indexOf(plat)<0)return false;
-    if(lic&&(p.license||"")!==lic)return false;
+    if(lic==="__none__"?(p.license||"")!=="":(lic&&(p.license||"")!==lic))return false;
     if(grp==="__pinned"&&!gm(p.id).pin)return false;
     if(grp&&grp!=="__pinned"&&gm(p.id).group!==grp)return false;
     if($("fNewbie").checked&&!(p.open_issues>0))return false;
@@ -412,7 +422,8 @@ function render(){
       '<option value="">未分组</option>'+GROUPS.map(function(g){return'<option '+(mm.group===g?"selected":"")+'>'+esc(g)+"</option>"}).join("")+"</select>";
     var note=mm.note?'<div class="note-line">备注：'+esc(mm.note)+"</div>":"";
     var h=healthOf(p),hlClass=h.label==="健康"?"hl-ok":h.label==="放缓"?"hl-warn":"hl-stop";
-    var hl=p.hellogithub?"":'<span class="hl '+hlClass+'">'+h.label+" "+h.score+"</span>";
+    var hl=p.hellogithub?"":(h.na?'<span class="hl" style="background:#eceff3;color:#607086">'+h.label+"</span>"
+      :'<span class="hl '+hlClass+'">'+h.label+" "+h.score+"</span>");
     var v=velOf(p),vTxt=v!==null?'<span class="vel">日均 +'+v+" ★</span>":"";
     var sp=spark(p);
     var review=$("fReview").checked?'<div class="review-line">'+esc(reviewOf(p))+"</div>":"";
@@ -436,11 +447,11 @@ function renderDashboard(){
   var pinned=ALL.filter(function(p){return gm(p.id).pin}).length;
   var rated=ALL.filter(function(p){return gm(p.id).rating}).length;
   var withIss=ALL.filter(function(p){return p.open_issues>0}).length;
-  var hc={"健康":0,"放缓":0,"停滞":0},scoreSum=0;
-  ALL.forEach(function(p){var h=healthOf(p);hc[h.label]++;scoreSum+=h.score});
-  var cells=[["项目总数",total],["置顶",pinned],["已评分",rated],["新手友好",withIss],
+  var hc={"健康":0,"放缓":0,"停滞":0},scoreSum=0,scored=0;
+  ALL.forEach(function(p){var h=healthOf(p);if(h.na)return;hc[h.label]++;scoreSum+=h.score;scored++});
+  var cells=[["项目总数",total],["置顶",pinned],["已评分",rated],["有未关闭 Issue",withIss],
     ["健康",hc["健康"]],["放缓",hc["放缓"]],["停滞",hc["停滞"]],
-    ["平均健康分",Math.round(scoreSum/total)],
+    ["平均健康分",scored?Math.round(scoreSum/scored):"—"],
     ["分类数",uniq("category_tags").length],["平台数",uniq("platform_tags").length]];
   $("dashGrid").innerHTML=cells.map(function(c){return'<div class="dash-cell"><div class="n">'+c[1]
     +'</div><div class="l">'+c[0]+"</div></div>"}).join("");

@@ -19,11 +19,27 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timedelta, timezone
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 PROJECTS_FILE = os.path.join(DATA_DIR, "projects.json")
 HISTORY_FILE = os.path.join(DATA_DIR, "star_history.json")
+VISIBLE_FILE = os.path.join(DATA_DIR, "visible.json")
+
+
+# 2026-12-09：GitHub Actions runner 是 UTC，之前 updated_at / crawl_date / created_at
+# 都按 UTC 写，页面「更新于」显示成凌晨 01:54（实际北京时间 09:54），差 8 小时。
+# 统一改用北京时间，crawl_date 也按北京时间算（避免 0–8 点跑出跨日错位）。
+BJT = timezone(timedelta(hours=8))
+
+
+def bj_now():
+    return datetime.now(BJT)
+
+
+def bj_stamp(fmt="%Y-%m-%d %H:%M:%S"):
+    return bj_now().strftime(fmt)
 
 API = "https://api.github.com"
 UA = "Doubao-Digest-Bot"
@@ -31,7 +47,9 @@ TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 
 STAR_MIN = 5
 SUMMARY_MAX = 80
-HISTORY_MAX_POINTS = 180
+# 2026-12-09：180 点 × 约 1160 条可见项目，star_history 已到 2.6MB 并会涨到 14MB，
+# 且被 Service Worker 预缓存给每个访客。压到 60 点（约一个季度走势）足够看趋势。
+HISTORY_MAX_POINTS = 60
 SEARCH_PAGES = 3
 PER_PAGE = 50
 NEW_WINDOW_DAYS = 7
@@ -50,6 +68,9 @@ CLASSIC_KEYWORDS = [
     "emulator", "ocr", "pdf", "markdown", "docker", "terminal", "monitor",
     "automation", "self-hosted",
 ]
+# 2026-12-09：25 个关键词每天全查，产出常年 0–3 条，还占掉近半搜索配额。
+# 改成每天轮换 5 个（按日序取模），5 天一轮；请求数从 25 降到 5。
+CLASSIC_KEYWORDS_PER_DAY = 5
 # HelloGitHub 参考通道：RSS 只给期号与分类统计，项目明细在期号页的 __NEXT_DATA__
 HELLO_FILE = os.path.join(BASE_DIR, "hello.json")
 HELLO_RSS = "https://hellogithub.com/rss"
@@ -77,7 +98,14 @@ BLACKLIST = ["破解", "外挂", "作弊", "盗刷", "挖矿", "木马", "盗版
              "跑分", "洗钱", "代刷", "刷单", "群控", "云控", "批量注册", "网赚", "博彩",
              "时时彩", "棋牌", "黑产", "灰产", "改机", "多开器",
              "cracked", "warez", "piracy", "aimbot", "token grabber", "stealer",
-             "carding", "cvv", "phishing kit", "rat builder", "dll inject"]
+             "carding", "cvv", "phishing kit", "rat builder", "dll inject",
+             # 2026-12-09：12-08 被 GitHub 成批封禁的 347 条刷量农场，特征高度一致，
+             # 全是游戏外挂/破解「portable-x64」包。原黑名单只看 name+description，
+             # 这些词能直接命中，提前拦可省掉一半无效请求。
+             "portable-x64", "portable x64", "mod menu", "melonloader",
+             "preactivated", "colorbot", "external player", "game trainer",
+             "recoil compensation", "spread compensation", "wallhack", "esp hack",
+             "speed hack", "unlocker for", "activation bypass"]
 
 CATEGORY_RULES = [
     ("逆向开发", ["reverse", "逆向", "decompil", "frida", "ida", "firmware", "固件", "jailbreak", "越狱", "unlock", "漏洞", "exploit"]),
@@ -227,12 +255,12 @@ def to_item(repo):
     return {
         "id": full.lower(),
         "gh_id": int(repo.get("id") or 0),
-        "crawl_date": time.strftime("%Y-%m-%d"),
+        "crawl_date": bj_stamp("%Y-%m-%d"),
         "title": (repo.get("name") or full.split("/")[-1])[:60],
         "summary": clip(repo.get("description") or ""),
         "github_url": repo.get("html_url") or ("https://github.com/" + full),
         "star": int(repo.get("stargazers_count") or 0),
-        "last_commit": (repo.get("pushed_at") or "")[:10] or time.strftime("%Y-%m-%d"),
+        "last_commit": (repo.get("pushed_at") or "")[:10] or bj_stamp("%Y-%m-%d"),
         "category_tags": [classify(repo.get("name"), repo.get("description"), repo.get("topics"))],
         "platform_tags": detect_platforms(repo.get("name"), repo.get("description"), repo.get("topics")),
         "is_hidden": False,
@@ -243,7 +271,8 @@ def to_item(repo):
         "topics": repo.get("topics") or [],
         "homepage": (repo.get("homepage") or "").strip(),
         "repo_created": (repo.get("created_at") or "")[:10],
-        "created_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+        "is_archived": bool(repo.get("archived")),
+        "created_at": bj_stamp(),
     }
 
 
@@ -257,6 +286,12 @@ def update_existing(item, repo):
     item["homepage"] = (repo.get("homepage") or "").strip()
     item["topics"] = repo.get("topics") or []
     item["last_commit"] = (repo.get("pushed_at") or "")[:10] or item.get("last_commit")
+    # 2026-12-09：补 is_archived（原来这个字段从没写过，页面里「归档封顶 20 分」的分支是死代码）
+    item["is_archived"] = bool(repo.get("archived"))
+    if not item.get("summary"):
+        item["summary"] = clip(repo.get("description") or "")
+    if repo.get("created_at") and not item.get("repo_created"):
+        item["repo_created"] = (repo.get("created_at") or "")[:10]
 
 
 def full_name_of(item):
@@ -276,8 +311,8 @@ def run(dry_run=False, refresh_limit=0):
     classic_doc = load_json(CLASSIC_FILE, {"items": [], "meta": {}})
     classics = classic_doc.get("items", [])
 
-    report = {"date": time.strftime("%Y-%m-%d"), "existing": len(projects),
-              "refreshed": 0, "refresh_errors": 0,
+    report = {"date": bj_stamp("%Y-%m-%d"), "existing": len(projects),
+              "refreshed": 0, "refresh_errors": 0, "gone": 0, "limit_hits": 0,
               "candidates": 0, "added": 0,
               "skipped_dup": 0, "skipped_star": 0, "skipped_blacklist": 0,
               "classic_total": len(classics), "classic_checked": 0, "classic_added": 0,
@@ -401,7 +436,12 @@ def run(dry_run=False, refresh_limit=0):
     by_cid = {(c.get("github_url") or "").rstrip("/").lower(): c for c in classics}
     c_since = time.strftime("%Y-%m-%d",
                             time.localtime(time.time() - CLASSIC_WINDOW_DAYS * 86400))
-    for kw in CLASSIC_KEYWORDS:
+    # 2026-12-09：关键词按日序轮换，每天只查 5 个（5 天一轮），省下 20 次搜索配额
+    _kw_off = (int(bj_stamp("%j")) * CLASSIC_KEYWORDS_PER_DAY) % len(CLASSIC_KEYWORDS)
+    kws_today = [CLASSIC_KEYWORDS[(_kw_off + i) % len(CLASSIC_KEYWORDS)]
+                 for i in range(CLASSIC_KEYWORDS_PER_DAY)]
+    report["classic_keywords"] = kws_today
+    for kw in kws_today:
         if report["classic_added"] >= CLASSIC_DAILY_MAX:
             break
         q = "%s in:name,description,readme pushed:>=%s stars:>=%d fork:false archived:false" % (
@@ -488,7 +528,7 @@ def run(dry_run=False, refresh_limit=0):
             report["hello_added"] += 1
 
     # 3) 记录星标历史（2026-12-05：隐藏条目不写，避免不可见数据把 history 撑大）
-    day = time.strftime("%Y-%m-%d")
+    day = bj_stamp("%Y-%m-%d")
     for p in projects:
         if p.get("is_hidden"):
             continue
@@ -504,16 +544,37 @@ def run(dry_run=False, refresh_limit=0):
         if len(series) > HISTORY_MAX_POINTS:
             del series[:-HISTORY_MAX_POINTS]
 
+    # 2026-12-09：历史里仍有 1000+ 条属于隐藏/已删条目，纯属死重（约 1.2MB）。
+    # 只保留当前可见条目的曲线，隐藏条目的旧点一并清掉；项目重新可见时从当天重新积累。
+    keep_keys = {(p.get("id") or "").lower() for p in projects if not p.get("is_hidden")}
+    keep_keys |= {(p.get("github_url") or "").rstrip("/").lower() for p in projects if not p.get("is_hidden")}
+    for k in list(history.keys()):
+        if k.lower() not in keep_keys:
+            del history[k]
+
     if dry_run:
         report["dry_run"] = True
         return report
 
     projects_doc["projects"] = projects
-    projects_doc.setdefault("meta", {})["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
+    pm = projects_doc.setdefault("meta", {})
+    pm["updated_at"] = bj_stamp()
+    # 2026-12-09：把统计口径写进 meta，前端/脚本不用再自己数，避免和钉钉口径打架
+    visible = [p for p in projects if not p.get("is_hidden")]
+    pm["total"] = len(projects)
+    pm["visible"] = len(visible)
+    pm["hidden"] = len(projects) - len(visible)
+    pm["gone"] = sum(1 for p in projects if p.get("is_gone"))
+    pm["today_added"] = report["added"]
     save_json(PROJECTS_FILE, projects_doc)
+
+    # 2026-12-09：另出一份「只含可见条目」的精简数据给前端（原 projects.json 2.2MB
+    # 有一半是隐藏/已删条目，前端每次都要下全量）。结构与 projects.json 相同，可直接替换。
+    save_json(VISIBLE_FILE, {"projects": visible, "meta": pm})
+
     classic_doc["items"] = classics
     cmeta = classic_doc.setdefault("meta", {})
-    cmeta["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
+    cmeta["updated_at"] = bj_stamp()
     cmeta["total"] = len(classics)
     cmeta["daily_added"] = report["classic_added"]
     save_json(CLASSIC_FILE, classic_doc)
