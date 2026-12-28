@@ -16415,7 +16415,7 @@
       "title": "autodesk-revit",
       "summary": "Autodesk Revit 2026 automated deployment pipeline pre-configured environment rea…",
       "github_url": "https://github.com/PlanetCraneInterface/autodesk-revit",
-      "star": 131,
+      "star": 132,
       "last_commit": "2026-11-08",
       "category_tags": [
         "设计"
@@ -16697,7 +16697,7 @@
       "title": "GestaltX",
       "summary": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese…",
       "github_url": "https://github.com/huamidev/GestaltX",
-      "star": 11469,
+      "star": 11563,
       "last_commit": "2026-12-24",
       "category_tags": [
         "NAS存储"
@@ -16708,8 +16708,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Swift",
-      "open_issues": 182,
-      "forks": 2921,
+      "open_issues": 189,
+      "forks": 2930,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-09",
@@ -16723,7 +16723,7 @@
       "title": "agent_skills",
       "summary": "Agent skills",
       "github_url": "https://github.com/janestreet/agent_skills",
-      "star": 21756,
+      "star": 21872,
       "last_commit": "2026-11-30",
       "category_tags": [
         "AI&Agent"
@@ -16735,7 +16735,7 @@
       "license": "MIT",
       "language": "",
       "open_issues": 6,
-      "forks": 1524,
+      "forks": 1536,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-03",
@@ -16749,8 +16749,8 @@
       "title": "kubai-icons",
       "summary": "An agent skill that draws animated icons in one consistent style, for Claude Cod…",
       "github_url": "https://github.com/kubai087/kubai-icons",
-      "star": 2377,
-      "last_commit": "2026-12-26",
+      "star": 2406,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "AI&Agent"
       ],
@@ -16760,8 +16760,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "JavaScript",
-      "open_issues": 10,
-      "forks": 117,
+      "open_issues": 9,
+      "forks": 118,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -21870,7 +21870,7 @@
       "title": "Erosion-CN",
       "summary": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（简体中文防白苹果安全加固版）",
       "github_url": "https://github.com/Kianuni/Erosion-CN",
-      "star": 3902,
+      "star": 3925,
       "last_commit": "2026-12-24",
       "category_tags": [
         "系统工具"
@@ -23456,7 +23456,7 @@
       "title": "HolyArrs",
       "summary": "One self-hosted app for your shows, movies and music.",
       "github_url": "https://github.com/HolyArrs/HolyArrs",
-      "star": 4310,
+      "star": 4372,
       "last_commit": "2026-12-27",
       "category_tags": [
         "影音播放器"
@@ -23467,8 +23467,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "Go",
-      "open_issues": 372,
-      "forks": 285,
+      "open_issues": 387,
+      "forks": 289,
       "topics": [
         "docker",
         "emby",
@@ -23503,7 +23503,7 @@
       "title": "homelab-diagram",
       "summary": "Renders an r/homelab-style network diagram from a YAML inventory (Python → SVG/P…",
       "github_url": "https://github.com/Goblinmine/homelab-diagram",
-      "star": 3923,
+      "star": 3960,
       "last_commit": "2026-12-26",
       "category_tags": [
         "设计"
@@ -23514,8 +23514,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "C#",
-      "open_issues": 15,
-      "forks": 313,
+      "open_issues": 16,
+      "forks": 317,
       "topics": [
         "blazor",
         "blazor-webassembly",
@@ -24046,8 +24046,8 @@
       "title": "WQFiles",
       "summary": "File browser, app data manager and cache cleaner for iOS 27 (worse_query, no jai…",
       "github_url": "https://github.com/kolbicz/WQFiles",
-      "star": 2466,
-      "last_commit": "2026-12-25",
+      "star": 2486,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "逆向开发"
       ],
@@ -24058,8 +24058,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Objective-C",
-      "open_issues": 9,
-      "forks": 187,
+      "open_issues": 12,
+      "forks": 193,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-09",
@@ -24443,7 +24443,7 @@
       "title": "supermimic",
       "summary": "Humanoid whole-body motion tracking with one differentiable world model.",
       "github_url": "https://github.com/HybridRobotics/supermimic",
-      "star": 2512,
+      "star": 2515,
       "last_commit": "2026-12-25",
       "category_tags": [
         "效率工具"
@@ -24455,7 +24455,7 @@
       "license": "Apache-2.0",
       "language": "Python",
       "open_issues": 29,
-      "forks": 222,
+      "forks": 223,
       "topics": [],
       "homepage": "https://supermimic.github.io",
       "repo_created": "2026-11-10",
@@ -24469,7 +24469,7 @@
       "title": "WowType",
       "summary": "像微信输入法一样顺手的Linux输入法：长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。",
       "github_url": "https://github.com/Gloridust/WowType",
-      "star": 1607,
+      "star": 1621,
       "last_commit": "2026-12-19",
       "category_tags": [
         "效率工具"
@@ -24480,8 +24480,8 @@
       "is_hidden": false,
       "license": "",
       "language": "Rust",
-      "open_issues": 75,
-      "forks": 105,
+      "open_issues": 76,
+      "forks": 106,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-06",
@@ -24495,7 +24495,7 @@
       "title": "ding",
       "summary": "Toasts with real spring physics. One toast that morphs in place. No dependencies…",
       "github_url": "https://github.com/YusufCeng1z/ding",
-      "star": 950,
+      "star": 951,
       "last_commit": "2026-12-08",
       "category_tags": [
         "效率工具"
@@ -24538,7 +24538,7 @@
       "title": "worse_query",
       "summary": "A sandbox escape for iOS 26 and 27, again",
       "github_url": "https://github.com/forcequitOS/worse_query",
-      "star": 928,
+      "star": 931,
       "last_commit": "2026-11-08",
       "category_tags": [
         "效率工具"
@@ -24550,7 +24550,7 @@
       "license": "GPL-3.0",
       "language": "Objective-C",
       "open_issues": 0,
-      "forks": 197,
+      "forks": 199,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-08",
@@ -24653,7 +24653,7 @@
       "title": "finallyshell",
       "summary": "类finalshell的ssh客户端 // An source-available finalshell copy, with go runtime and m…",
       "github_url": "https://github.com/TooonyChen/finallyshell",
-      "star": 915,
+      "star": 921,
       "last_commit": "2026-12-11",
       "category_tags": [
         "系统工具"
@@ -24665,7 +24665,7 @@
       "license": "NOASSERTION",
       "language": "Go",
       "open_issues": 55,
-      "forks": 142,
+      "forks": 143,
       "topics": [
         "finalshell",
         "libghostty",
@@ -24686,7 +24686,7 @@
       "title": "line-art-animation",
       "summary": "A Claude skill and TypeScript library for animated line-art SVG components: ink…",
       "github_url": "https://github.com/JDhruv14/line-art-animation",
-      "star": 1776,
+      "star": 1792,
       "last_commit": "2026-11-28",
       "category_tags": [
         "设计"
@@ -24698,7 +24698,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "open_issues": 4,
-      "forks": 226,
+      "forks": 227,
       "topics": [
         "claude-skill",
         "line-art",
@@ -24717,8 +24717,8 @@
       "title": "bowel",
       "summary": "Bowel is a mihomo client for macOS, Windows, Linux and Android.",
       "github_url": "https://github.com/21stware/bowel",
-      "star": 1649,
-      "last_commit": "2026-12-27",
+      "star": 1725,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "效率工具"
       ],
@@ -24731,8 +24731,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Go",
-      "open_issues": 13,
-      "forks": 100,
+      "open_issues": 15,
+      "forks": 112,
       "topics": [
         "android",
         "clash",
@@ -24767,8 +24767,8 @@
       "title": "yogurt",
       "summary": "Private AI meeting notes. Free and open source.",
       "github_url": "https://github.com/FrigadeHQ/yogurt",
-      "star": 5392,
-      "last_commit": "2026-12-26",
+      "star": 5417,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "效率工具"
       ],
@@ -24781,8 +24781,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 121,
-      "forks": 515,
+      "open_issues": 122,
+      "forks": 519,
       "topics": [
         "ai-meeting-assistant",
         "ai-notetaker",
@@ -24817,8 +24817,8 @@
       "title": "mkw-recomp",
       "summary": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC prog…",
       "github_url": "https://github.com/adriadam10/mkw-recomp",
-      "star": 2323,
-      "last_commit": "2026-12-26",
+      "star": 2330,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -24828,8 +24828,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "C",
-      "open_issues": 88,
-      "forks": 190,
+      "open_issues": 101,
+      "forks": 193,
       "topics": [
         "linux",
         "windows"
@@ -24846,8 +24846,8 @@
       "title": "agentes-chat",
       "summary": "Open-source, self-hosted Slack alternative where your team and AI agents work to…",
       "github_url": "https://github.com/agentes-chat/agentes-chat",
-      "star": 2474,
-      "last_commit": "2026-12-27",
+      "star": 2484,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "AI&Agent"
       ],
@@ -24858,8 +24858,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "TypeScript",
-      "open_issues": 624,
-      "forks": 545,
+      "open_issues": 592,
+      "forks": 546,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -24894,7 +24894,7 @@
       "title": "ANR",
       "summary": "Apex Neural Rendering (ANR) by Apex Compute",
       "github_url": "https://github.com/apex-compute/ANR",
-      "star": 3472,
+      "star": 3473,
       "last_commit": "2026-11-19",
       "category_tags": [
         "效率工具"
@@ -24920,7 +24920,7 @@
       "title": "lot-map",
       "summary": "A live map beside the chat that shows what Claude Code is doing: tool calls, mod…",
       "github_url": "https://github.com/alexeyw/lot-map",
-      "star": 1320,
+      "star": 1322,
       "last_commit": "2026-12-23",
       "category_tags": [
         "AI&Agent"
@@ -24956,8 +24956,8 @@
       "title": "panel",
       "summary": "The open source ServerOS panel: one place to run the Linux servers you already o…",
       "github_url": "https://github.com/serveroshq/panel",
-      "star": 1463,
-      "last_commit": "2026-12-26",
+      "star": 1469,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -24967,8 +24967,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "PHP",
-      "open_issues": 28,
-      "forks": 155,
+      "open_issues": 30,
+      "forks": 156,
       "topics": [
         "agpl",
         "control-panel",
@@ -24993,7 +24993,7 @@
       "summary": "PerkRadar — A self-hosted deals aggregator that fetches freebies, limited-time o…",
       "github_url": "https://github.com/luobinger/PerkRadar",
       "star": 564,
-      "last_commit": "2026-12-26",
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -25059,7 +25059,7 @@
       "title": "sandbox-mcp",
       "summary": "Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI t…",
       "github_url": "https://github.com/shanselman/sandbox-mcp",
-      "star": 519,
+      "star": 518,
       "last_commit": "2026-12-23",
       "category_tags": [
         "AI&Agent"
@@ -25094,7 +25094,7 @@
       "title": "Kernarium",
       "summary": "Run real Linux kernel natively on iOS",
       "github_url": "https://github.com/imxieyi/Kernarium",
-      "star": 4022,
+      "star": 4047,
       "last_commit": "2026-12-25",
       "category_tags": [
         "游戏"
@@ -25107,8 +25107,8 @@
       "is_hidden": false,
       "license": "GPL-2.0",
       "language": "C++",
-      "open_issues": 18,
-      "forks": 435,
+      "open_issues": 20,
+      "forks": 438,
       "topics": [
         "andarium",
         "android",
@@ -25212,7 +25212,7 @@
       "title": "airpointer",
       "summary": "",
       "github_url": "https://github.com/musubipapi/airpointer",
-      "star": 478,
+      "star": 477,
       "last_commit": "2026-11-09",
       "category_tags": [
         "效率工具"
@@ -25273,7 +25273,7 @@
       "title": "auto-ontology-mcp",
       "summary": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP se…",
       "github_url": "https://github.com/gogoymh/auto-ontology-mcp",
-      "star": 668,
+      "star": 670,
       "last_commit": "2026-12-21",
       "category_tags": [
         "AI&Agent"
@@ -25309,7 +25309,7 @@
       "title": "SnowLuma",
       "summary": "Next Remote Protocol Framework.",
       "github_url": "https://github.com/TomyJan/SnowLuma",
-      "star": 759,
+      "star": 762,
       "last_commit": "2026-11-09",
       "category_tags": [
         "效率工具"
@@ -25321,7 +25321,7 @@
       "license": "NOASSERTION",
       "language": "TypeScript",
       "open_issues": 0,
-      "forks": 1237,
+      "forks": 1238,
       "topics": [
         "bot",
         "napcat",
@@ -25340,7 +25340,7 @@
       "title": "study-materials-fork",
       "summary": "A cross-platform Tauri 2 interface and interaction practice project",
       "github_url": "https://github.com/AIRzZ90/study-materials-fork",
-      "star": 796,
+      "star": 795,
       "last_commit": "2026-11-12",
       "category_tags": [
         "效率工具"
@@ -25352,7 +25352,7 @@
       "license": "NOASSERTION",
       "language": "TypeScript",
       "open_issues": 1,
-      "forks": 1245,
+      "forks": 1243,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-12",
@@ -25366,7 +25366,7 @@
       "title": "HGhub-MacOS-iOS-Version",
       "summary": "HGhub 跨平台客户端 (macOS & iOS 增强版) · 支持 Apple Silicon / Intel 双架构 DMG 与 iOS 免签 IPA ·…",
       "github_url": "https://github.com/LNPANDY/HGhub-MacOS-iOS-Version",
-      "star": 500,
+      "star": 499,
       "last_commit": "2026-11-13",
       "category_tags": [
         "效率工具"
@@ -25380,7 +25380,7 @@
       "license": "",
       "language": "",
       "open_issues": 0,
-      "forks": 331,
+      "forks": 330,
       "topics": [
         "apple-silicon",
         "dmg",
@@ -25415,7 +25415,7 @@
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "open_issues": 0,
-      "forks": 114,
+      "forks": 113,
       "topics": [],
       "homepage": "https://pibrowse.dev/",
       "repo_created": "2026-11-10",
@@ -25430,7 +25430,7 @@
       "summary": "A lightweight Calibre alternative",
       "github_url": "https://github.com/djyde/dalibre",
       "star": 481,
-      "last_commit": "2026-12-26",
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -25491,7 +25491,7 @@
       "title": "lichii-shader-sync",
       "summary": "",
       "github_url": "https://github.com/oceanpacificpeace/lichii-shader-sync",
-      "star": 300,
+      "star": 301,
       "last_commit": "2026-11-13",
       "category_tags": [
         "NAS存储"
@@ -25529,7 +25529,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "open_issues": 1,
-      "forks": 1464,
+      "forks": 1468,
       "topics": [],
       "homepage": "https://deepseek-ai.github.io/chat-demo/",
       "repo_created": "2026-11-12",
@@ -25590,7 +25590,7 @@
       "title": "relax",
       "summary": "Relax Rust JIT",
       "github_url": "https://github.com/makepad/relax",
-      "star": 750,
+      "star": 751,
       "last_commit": "2026-12-20",
       "category_tags": [
         "效率工具"
@@ -25616,7 +25616,7 @@
       "title": "open-orange",
       "summary": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your…",
       "github_url": "https://github.com/rivet-dev/open-orange",
-      "star": 983,
+      "star": 985,
       "last_commit": "2026-12-23",
       "category_tags": [
         "效率工具"
@@ -25732,7 +25732,7 @@
       "title": "SignDrop",
       "summary": "Windows Common Log FileSystem Authentication 0day Local Privilege Escalation Vul…",
       "github_url": "https://github.com/MSNightmare/SignDrop",
-      "star": 577,
+      "star": 578,
       "last_commit": "2026-11-10",
       "category_tags": [
         "效率工具"
@@ -25758,7 +25758,7 @@
       "title": "MiniMax-H3-Image",
       "summary": "MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and edi…",
       "github_url": "https://github.com/MiniMax-AI/MiniMax-H3-Image",
-      "star": 589,
+      "star": 591,
       "last_commit": "2026-11-11",
       "category_tags": [
         "AI&Agent"
@@ -25791,7 +25791,7 @@
       "title": "artex",
       "summary": "Source-built, locally bound FailSafe distribution of ARTEX (v0.3.15)",
       "github_url": "https://github.com/failsafe-security/artex",
-      "star": 1424,
+      "star": 1457,
       "last_commit": "2026-12-16",
       "category_tags": [
         "效率工具"
@@ -25803,7 +25803,7 @@
       "license": "AGPL-3.0",
       "language": "Go",
       "open_issues": 4,
-      "forks": 601,
+      "forks": 611,
       "topics": [
         "ai-penetration-testing",
         "ai-security",
@@ -25838,7 +25838,7 @@
       "title": "FlowHMR-Windows",
       "summary": "FlowHMR 的 Windows 桌面版：视频动捕、3D 预览和 FBX 导出。",
       "github_url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
-      "star": 1298,
+      "star": 1312,
       "last_commit": "2026-12-15",
       "category_tags": [
         "效率工具"
@@ -25849,8 +25849,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 6,
-      "forks": 120,
+      "open_issues": 8,
+      "forks": 122,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-09",
@@ -25912,7 +25912,7 @@
       "title": "tinker-ai-skill",
       "summary": "Agent Skill for fine-tuning an agentic model on your own Claude Code sessions wi…",
       "github_url": "https://github.com/drost-ai/tinker-ai-skill",
-      "star": 343,
+      "star": 342,
       "last_commit": "2026-11-07",
       "category_tags": [
         "AI&Agent"
@@ -25938,7 +25938,7 @@
       "title": "guizang-game-skill",
       "summary": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code…",
       "github_url": "https://github.com/op7418/guizang-game-skill",
-      "star": 689,
+      "star": 691,
       "last_commit": "2026-11-11",
       "category_tags": [
         "AI&Agent"
@@ -26008,7 +26008,7 @@
       "title": "article2media",
       "summary": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code…",
       "github_url": "https://github.com/threerocks/article2media",
-      "star": 748,
+      "star": 751,
       "last_commit": "2026-12-26",
       "category_tags": [
         "AI&Agent"
@@ -26055,8 +26055,8 @@
       "title": "phonebox",
       "summary": "Turn an old Android phone into a local desk panel for Windows, Linux and macOS.…",
       "github_url": "https://github.com/ersinkoc/phonebox",
-      "star": 20016,
-      "last_commit": "2026-12-27",
+      "star": 20304,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "影音播放器"
       ],
@@ -26070,8 +26070,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "JavaScript",
-      "open_issues": 19,
-      "forks": 1909,
+      "open_issues": 13,
+      "forks": 1936,
       "topics": [
         "ai-coding",
         "android",
@@ -26118,7 +26118,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "open_issues": 2,
-      "forks": 71,
+      "forks": 72,
       "topics": [
         "dynamic-island",
         "nextjs",
@@ -26139,7 +26139,7 @@
       "title": "cinematic-skill",
       "summary": "Agent skill for narrated cinematic films built entirely from code: one continuou…",
       "github_url": "https://github.com/Moh4696/cinematic-skill",
-      "star": 2323,
+      "star": 2364,
       "last_commit": "2026-11-09",
       "category_tags": [
         "AI&Agent"
@@ -26151,7 +26151,7 @@
       "license": "MIT",
       "language": "Python",
       "open_issues": 10,
-      "forks": 406,
+      "forks": 408,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -26221,7 +26221,7 @@
       "title": "image-to-sculpt",
       "summary": "Turn one image of anything into a 3D sculpt measured against that image: registe…",
       "github_url": "https://github.com/gokayfem/image-to-sculpt",
-      "star": 711,
+      "star": 720,
       "last_commit": "2026-12-06",
       "category_tags": [
         "AI&Agent"
@@ -26247,7 +26247,7 @@
       "title": "SnowCatQQ",
       "summary": "SnowCat 雪猫：NapCat + SnowLuma 融合第三方 QQ 客户端，社区接力维护，V8 通道全功能适配 QQ 9.9.37，全工具全源码公开",
       "github_url": "https://github.com/DandanLLab/SnowCatQQ",
-      "star": 349,
+      "star": 351,
       "last_commit": "2026-11-14",
       "category_tags": [
         "逆向开发"
@@ -26310,7 +26310,7 @@
       "title": "pcportastrobot",
       "summary": "",
       "github_url": "https://github.com/imnotsharingmyname/pcportastrobot",
-      "star": 1564,
+      "star": 1572,
       "last_commit": "2026-12-25",
       "category_tags": [
         "效率工具"
@@ -26321,7 +26321,7 @@
       "is_hidden": false,
       "license": "",
       "language": "C#",
-      "open_issues": 246,
+      "open_issues": 260,
       "forks": 87,
       "topics": [],
       "homepage": "",
@@ -26336,7 +26336,7 @@
       "title": "super-odyssey-pc-recomp",
       "summary": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring y…",
       "github_url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
-      "star": 1027,
+      "star": 1035,
       "last_commit": "2026-12-23",
       "category_tags": [
         "游戏"
@@ -26347,8 +26347,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "C",
-      "open_issues": 67,
-      "forks": 62,
+      "open_issues": 70,
+      "forks": 63,
       "topics": [
         "recomp"
       ],
@@ -26401,8 +26401,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 5,
-      "forks": 147,
+      "open_issues": 6,
+      "forks": 148,
       "topics": [
         "chemical-engineering",
         "claude-skills",
@@ -26423,7 +26423,7 @@
       "title": "easycolab",
       "summary": "",
       "github_url": "https://github.com/wy51ai/easycolab",
-      "star": 637,
+      "star": 638,
       "last_commit": "2026-11-16",
       "category_tags": [
         "效率工具"
@@ -26435,7 +26435,7 @@
       "license": "Apache-2.0",
       "language": "Python",
       "open_issues": 10,
-      "forks": 118,
+      "forks": 119,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-07",
@@ -26449,7 +26449,7 @@
       "title": "EmuFive",
       "summary": "A PS5 emulator for the PS4. Runs on a jailbroken PS4 with Linux, installed throu…",
       "github_url": "https://github.com/blue0x1/EmuFive",
-      "star": 446,
+      "star": 449,
       "last_commit": "2026-12-26",
       "category_tags": [
         "逆向开发"
@@ -26461,7 +26461,7 @@
       "is_hidden": false,
       "license": "GPL-2.0",
       "language": "Python",
-      "open_issues": 8,
+      "open_issues": 9,
       "forks": 34,
       "topics": [
         "emufive",
@@ -26563,7 +26563,7 @@
       "title": "awesome-fable-5.2",
       "summary": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually…",
       "github_url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-      "star": 2739,
+      "star": 2747,
       "last_commit": "2026-12-12",
       "category_tags": [
         "影音播放器"
@@ -26575,7 +26575,7 @@
       "license": "CC0-1.0",
       "language": "",
       "open_issues": 13,
-      "forks": 175,
+      "forks": 176,
       "topics": [
         "ai-games",
         "ai-generated",
@@ -26610,8 +26610,8 @@
       "title": "kraken-mount",
       "summary": "Minimalist PS5 game mounter supporting PKG, folder dumps, lz4, and zstd",
       "github_url": "https://github.com/quer3q/kraken-mount",
-      "star": 849,
-      "last_commit": "2026-12-25",
+      "star": 854,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "游戏"
       ],
@@ -26621,8 +26621,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Rust",
-      "open_issues": 5,
-      "forks": 63,
+      "open_issues": 4,
+      "forks": 64,
       "topics": [
         "homebrew",
         "ps5"
@@ -26639,7 +26639,7 @@
       "title": "MACaQ",
       "summary": "SOTA model-agnostic quantization for GGUF, local inference and beyond. Quantize…",
       "github_url": "https://github.com/huawei-csl/MACaQ",
-      "star": 461,
+      "star": 460,
       "last_commit": "2026-12-12",
       "category_tags": [
         "AI&Agent"
@@ -26680,7 +26680,7 @@
       "title": "PrintLab",
       "summary": "Mac + Codex + 拓竹的个人 3D 打印工作台与工作流。允许非商业修改与再发布，保留署名。",
       "github_url": "https://github.com/AFangTeam/PrintLab",
-      "star": 763,
+      "star": 769,
       "last_commit": "2026-12-26",
       "category_tags": [
         "效率工具"
@@ -26691,7 +26691,7 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Python",
-      "open_issues": 2,
+      "open_issues": 3,
       "forks": 130,
       "topics": [
         "3d-printing",
@@ -26759,8 +26759,8 @@
       "title": "GiroCrab",
       "summary": "Native macOS & iOS open-source banking app (FinTS/HBCI, PSD2, SEPA, MoneyMoney i…",
       "github_url": "https://github.com/GiroCrab/GiroCrab",
-      "star": 442,
-      "last_commit": "2026-12-26",
+      "star": 447,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -26770,7 +26770,7 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Rust",
-      "open_issues": 292,
+      "open_issues": 340,
       "forks": 99,
       "topics": [
         "apple-silicon",
@@ -26826,8 +26826,8 @@
       "title": "Gester",
       "summary": "",
       "github_url": "https://github.com/sasobhabha/Gester",
-      "star": 263,
-      "last_commit": "2026-12-26",
+      "star": 268,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -26837,8 +26837,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 7,
-      "forks": 24,
+      "open_issues": 8,
+      "forks": 25,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-08",
@@ -26853,7 +26853,7 @@
       "summary": "A Wayland shell with Material Design 3 Expressive, written in Rust",
       "github_url": "https://github.com/bea4dev/shoji-bar-4",
       "star": 232,
-      "last_commit": "2026-12-25",
+      "last_commit": "2026-12-27",
       "category_tags": [
         "设计"
       ],
@@ -26878,7 +26878,7 @@
       "title": "Haru",
       "summary": "Haru: a low-latency, multilingual, full-duplex spoken dialogue model",
       "github_url": "https://github.com/higurashi-ai/Haru",
-      "star": 1501,
+      "star": 1503,
       "last_commit": "2026-12-08",
       "category_tags": [
         "效率工具"
@@ -26956,7 +26956,7 @@
       "title": "bookleme",
       "summary": "读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验",
       "github_url": "https://github.com/bookleme/bookleme",
-      "star": 1003,
+      "star": 1004,
       "last_commit": "2026-11-28",
       "category_tags": [
         "AI&Agent"
@@ -27110,7 +27110,7 @@
       "title": "sakurai-skill",
       "summary": "桜井政博のゲーム作るには 全本編257本の字幕から作ったゲーム制作の Agent Skill（非公式・日本語）",
       "github_url": "https://github.com/kociden/sakurai-skill",
-      "star": 898,
+      "star": 902,
       "last_commit": "2026-12-23",
       "category_tags": [
         "AI&Agent"
@@ -27141,7 +27141,7 @@
       "title": "xj-scanner",
       "summary": "Read a 1991-95 Jeep's engine computer from a laptop with a $3 Arduino Nano, and…",
       "github_url": "https://github.com/MZULALI/xj-scanner",
-      "star": 666,
+      "star": 672,
       "last_commit": "2026-11-10",
       "category_tags": [
         "硬件固件"
@@ -27167,7 +27167,7 @@
       "title": "emissor-nfse-nacional",
       "summary": "Emissor de NFS-e direto na API do Sistema Nacional NFS-e, sem custo por nota, ro…",
       "github_url": "https://github.com/gabrielbuzziv/emissor-nfse-nacional",
-      "star": 417,
+      "star": 418,
       "last_commit": "2026-11-17",
       "category_tags": [
         "效率工具"
@@ -27199,7 +27199,7 @@
       "title": "WindowsiOS",
       "summary": "Native Windows 11 ARM64 on iOS (iPhone Duo) with direct ARM64 JIT, 4KB ASID MMU,…",
       "github_url": "https://github.com/ammaarreshi/WindowsiOS",
-      "star": 576,
+      "star": 575,
       "last_commit": "2026-11-12",
       "category_tags": [
         "效率工具"
@@ -27212,7 +27212,7 @@
       "license": "GPL-2.0",
       "language": "C",
       "open_issues": 11,
-      "forks": 108,
+      "forks": 109,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-08",
@@ -27284,8 +27284,8 @@
       "title": "satellites",
       "summary": "Watched.earth - see every public satellite image of earth",
       "github_url": "https://github.com/dev-Armaan/satellites",
-      "star": 443,
-      "last_commit": "2026-12-26",
+      "star": 447,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "设计"
       ],
@@ -27320,7 +27320,7 @@
       "title": "grokbot-clone",
       "summary": "Open-source always-on AI teammates on the Grok API, Orgo cloud computers and Com…",
       "github_url": "https://github.com/nickvasilescu/grokbot-clone",
-      "star": 324,
+      "star": 325,
       "last_commit": "2026-11-19",
       "category_tags": [
         "效率工具"
@@ -27364,8 +27364,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 7,
-      "forks": 32,
+      "open_issues": 8,
+      "forks": 33,
       "topics": [],
       "homepage": "https://steel.skild.ai",
       "repo_created": "2026-11-09",
@@ -27379,7 +27379,7 @@
       "title": "FastAIToken",
       "summary": "面向程序员coding群体和企业的AI中转站，最低0.6折",
       "github_url": "https://github.com/cutetailbud/FastAIToken",
-      "star": 458,
+      "star": 542,
       "last_commit": "2026-12-09",
       "category_tags": [
         "AI&Agent"
@@ -27418,7 +27418,7 @@
       "title": "headless",
       "summary": "Agent skill that sets up a headless Mac, Linux or Windows machine over SSH, step…",
       "github_url": "https://github.com/kunchenguid/headless",
-      "star": 226,
+      "star": 225,
       "last_commit": "2026-11-22",
       "category_tags": [
         "AI&Agent"
@@ -27472,8 +27472,8 @@
       "title": "linger",
       "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to b…",
       "github_url": "https://github.com/simplexai-labs/linger",
-      "star": 7222,
-      "last_commit": "2026-12-26",
+      "star": 7295,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "AI&Agent"
       ],
@@ -27483,8 +27483,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "TypeScript",
-      "open_issues": 246,
-      "forks": 639,
+      "open_issues": 248,
+      "forks": 638,
       "topics": [
         "agent-teams",
         "ai-agent",
@@ -27513,7 +27513,7 @@
       "title": "mario64mr",
       "summary": "Mixed reality Super Mario 64 for Meta Quest 3, 3S and 2 (bring your own ROM)",
       "github_url": "https://github.com/lucas-martinic/mario64mr",
-      "star": 312,
+      "star": 313,
       "last_commit": "2026-12-10",
       "category_tags": [
         "效率工具"
@@ -27539,7 +27539,7 @@
       "title": "ga100vfi",
       "summary": "GA100 voltage glitch resources",
       "github_url": "https://github.com/kate-land/ga100vfi",
-      "star": 357,
+      "star": 358,
       "last_commit": "2026-11-20",
       "category_tags": [
         "效率工具"
@@ -27599,7 +27599,7 @@
       "title": "CarUp",
       "summary": "",
       "github_url": "https://github.com/nobcdz/CarUp",
-      "star": 725,
+      "star": 732,
       "last_commit": "2026-11-15",
       "category_tags": [
         "效率工具"
@@ -27626,7 +27626,7 @@
       "summary": "",
       "github_url": "https://github.com/nishuzumi/show-me-you-want-skill",
       "star": 276,
-      "last_commit": "2026-12-17",
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -27651,8 +27651,8 @@
       "title": "OnmyojiAutoScript",
       "summary": "Onmyoji Auto Script - 阴阳师自动化脚本",
       "github_url": "https://github.com/nearaura/OnmyojiAutoScript",
-      "star": 787,
-      "last_commit": "2026-12-25",
+      "star": 795,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -27662,8 +27662,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Python",
-      "open_issues": 28,
-      "forks": 98,
+      "open_issues": 26,
+      "forks": 99,
       "topics": [
         "oas",
         "onmyoji",
@@ -27708,7 +27708,7 @@
       "title": "pine",
       "summary": "a reactive harness for agents",
       "github_url": "https://github.com/pmndrs/pine",
-      "star": 886,
+      "star": 889,
       "last_commit": "2026-12-27",
       "category_tags": [
         "AI&Agent"
@@ -27719,7 +27719,7 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 35,
+      "open_issues": 36,
       "forks": 60,
       "topics": [],
       "homepage": "https://pine.pmnd.re",
@@ -28288,7 +28288,7 @@
       "title": "Silica",
       "summary": "",
       "github_url": "https://github.com/dqhieu/Silica",
-      "star": 412,
+      "star": 413,
       "last_commit": "2026-12-25",
       "category_tags": [
         "效率工具"
@@ -28408,7 +28408,7 @@
       "title": "PUIInstaller",
       "summary": "",
       "github_url": "https://github.com/sakurakingfifth-debug/PUIInstaller",
-      "star": 427,
+      "star": 431,
       "last_commit": "2026-12-24",
       "category_tags": [
         "效率工具"
@@ -28534,8 +28534,8 @@
       "title": "SegaRally2Native",
       "summary": "Sega Rally 2 - PC Port",
       "github_url": "https://github.com/snicolast/SegaRally2Native",
-      "star": 239,
-      "last_commit": "2026-12-25",
+      "star": 241,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -28630,7 +28630,7 @@
       "title": "ThreadsPulse",
       "summary": "An iOS tweak for Threads",
       "github_url": "https://github.com/mumuisdog/ThreadsPulse",
-      "star": 267,
+      "star": 269,
       "last_commit": "2026-12-26",
       "category_tags": [
         "效率工具"
@@ -28642,7 +28642,7 @@
       "license": "",
       "language": "Objective-C",
       "open_issues": 0,
-      "forks": 96,
+      "forks": 95,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-10",
@@ -28656,7 +28656,7 @@
       "title": "dbk-recomp",
       "summary": "",
       "github_url": "https://github.com/teasergames/dbk-recomp",
-      "star": 170,
+      "star": 171,
       "last_commit": "2026-11-15",
       "category_tags": [
         "效率工具"
@@ -28682,7 +28682,7 @@
       "title": "Awesome-AI-for-Astronomy",
       "summary": "A curated list of papers for AI in Astronomy & Astrophysics.",
       "github_url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
-      "star": 437,
+      "star": 438,
       "last_commit": "2026-12-25",
       "category_tags": [
         "效率工具"
@@ -28749,7 +28749,7 @@
       "title": "Brain4Agent",
       "summary": "Committed to building the world’s most cutting-edge, CJK-first memory module for…",
       "github_url": "https://github.com/SparkofSpike/Brain4Agent",
-      "star": 651,
+      "star": 652,
       "last_commit": "2026-12-23",
       "category_tags": [
         "AI&Agent"
@@ -28761,7 +28761,7 @@
       "license": "Apache-2.0",
       "language": "Python",
       "open_issues": 1,
-      "forks": 112,
+      "forks": 113,
       "topics": [
         "agent-memory",
         "agent-skills",
@@ -28792,7 +28792,7 @@
       "title": "escapement",
       "summary": "A 36s cinematic short film made by Claude Code (Opus 5.5) driving Blender 5.2 he…",
       "github_url": "https://github.com/Leonxlnx/escapement",
-      "star": 300,
+      "star": 301,
       "last_commit": "2026-11-08",
       "category_tags": [
         "效率工具"
@@ -28910,7 +28910,7 @@
       "title": "Regitela",
       "summary": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox esca…",
       "github_url": "https://github.com/ichitaso/Regitela",
-      "star": 315,
+      "star": 318,
       "last_commit": "2026-12-19",
       "category_tags": [
         "效率工具"
@@ -28955,7 +28955,7 @@
       "license": "GPL-3.0",
       "language": "Swift",
       "open_issues": 17,
-      "forks": 147,
+      "forks": 148,
       "topics": [
         "macos",
         "reverse-engineering",
@@ -29012,8 +29012,8 @@
       "title": "ArcMD",
       "summary": "A fresh take on Markdown: a fast, native rich-text editor built in Go with MyGo.…",
       "github_url": "https://github.com/Ciao1019/ArcMD",
-      "star": 2185,
-      "last_commit": "2026-12-26",
+      "star": 2200,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "效率工具"
       ],
@@ -29023,7 +29023,7 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Go",
-      "open_issues": 52,
+      "open_issues": 47,
       "forks": 158,
       "topics": [
         "arc-inspired",
@@ -29683,7 +29683,7 @@
       "license": "Apache-2.0",
       "language": "",
       "open_issues": 0,
-      "forks": 3,
+      "forks": 4,
       "topics": [
         "adminlte",
         "agent-skills",
@@ -30376,7 +30376,7 @@
       "license": "Apache-2.0",
       "language": "",
       "open_issues": 0,
-      "forks": 143,
+      "forks": 141,
       "topics": [
         "adminlte",
         "agent-skills",
@@ -30596,7 +30596,7 @@
       "license": "Apache-2.0",
       "language": "",
       "open_issues": 0,
-      "forks": 143,
+      "forks": 141,
       "topics": [
         "adminlte",
         "agent-skills",
@@ -30637,7 +30637,7 @@
       "license": "Apache-2.0",
       "language": "",
       "open_issues": 0,
-      "forks": 143,
+      "forks": 141,
       "topics": [
         "adminlte",
         "agent-skills",
@@ -31100,7 +31100,7 @@
       "license": "Apache-2.0",
       "language": "",
       "open_issues": 0,
-      "forks": 113,
+      "forks": 112,
       "topics": [
         "ai",
         "ai-agents",
@@ -31255,8 +31255,8 @@
       "title": "TelemetryCleaner",
       "summary": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
       "github_url": "https://github.com/Eynnzerr/TelemetryCleaner",
-      "star": 11280,
-      "last_commit": "2026-12-16",
+      "star": 11518,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "系统工具"
       ],
@@ -31266,8 +31266,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Kotlin",
-      "open_issues": 16,
-      "forks": 675,
+      "open_issues": 10,
+      "forks": 682,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-11",
@@ -31281,7 +31281,7 @@
       "title": "abyssal-garden",
       "summary": "A dreamy underwater world you can swim through in your browser: swaying kelp for…",
       "github_url": "https://github.com/Noniv/abyssal-garden",
-      "star": 3420,
+      "star": 3427,
       "last_commit": "2026-11-14",
       "category_tags": [
         "设计"
@@ -31293,7 +31293,7 @@
       "license": "MIT",
       "language": "JavaScript",
       "open_issues": 20,
-      "forks": 491,
+      "forks": 494,
       "topics": [],
       "homepage": "https://noniv.github.io/abyssal-garden/",
       "repo_created": "2026-11-12",
@@ -31307,8 +31307,8 @@
       "title": "freebie-radar",
       "summary": "白嫖资源聚合雷达：57 个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
       "github_url": "https://github.com/ZiChuanLan/freebie-radar",
-      "star": 6222,
-      "last_commit": "2026-12-25",
+      "star": 6459,
+      "last_commit": "2026-12-26",
       "category_tags": [
         "效率工具"
       ],
@@ -31318,8 +31318,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 1,
-      "forks": 725,
+      "open_issues": 0,
+      "forks": 738,
       "topics": [],
       "homepage": "https://radar.zichuanlan.top",
       "repo_created": "2026-11-12",
@@ -31380,8 +31380,8 @@
       "title": "ThreeRT",
       "summary": "Hardware ray-traced three.js: a real-time path tracer behind a three.js-style AP…",
       "github_url": "https://github.com/meshy-dev/ThreeRT",
-      "star": 992,
-      "last_commit": "2026-12-24",
+      "star": 1037,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "游戏"
       ],
@@ -31391,8 +31391,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 14,
-      "forks": 78,
+      "open_issues": 22,
+      "forks": 81,
       "topics": [
         "electron-alternative",
         "game-engine",
@@ -33417,7 +33417,7 @@
       "title": "Gemini-Config-Checker-",
       "summary": "Chain region scanner: find proxy configs that get you into Google AI Studio and…",
       "github_url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
-      "star": 251,
+      "star": 252,
       "last_commit": "2026-11-15",
       "category_tags": [
         "AI&Agent"
@@ -34281,7 +34281,7 @@
       "title": "PeakCut",
       "summary": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key…",
       "github_url": "https://github.com/haziqahmedqasmi/PeakCut",
-      "star": 2390,
+      "star": 2410,
       "last_commit": "2026-12-22",
       "category_tags": [
         "影音播放器"
@@ -34292,8 +34292,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 25,
-      "forks": 708,
+      "open_issues": 30,
+      "forks": 713,
       "topics": [
         "ai",
         "ai-video",
@@ -35270,8 +35270,8 @@
       "title": "tiny-voca",
       "summary": "A 4.5M-parameter two-voice English text-to-speech model, trained from scratch",
       "github_url": "https://github.com/n4ze3m/tiny-voca",
-      "star": 1068,
-      "last_commit": "2026-12-20",
+      "star": 1071,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -35282,7 +35282,7 @@
       "license": "Apache-2.0",
       "language": "Python",
       "open_issues": 2,
-      "forks": 126,
+      "forks": 127,
       "topics": [
         "onnx",
         "text-to-speech",
@@ -35336,8 +35336,8 @@
       "title": "yab",
       "summary": "Yab, yet another browser: a fast native macOS browser with an iPhone and Android…",
       "github_url": "https://github.com/yetanotherbrowser/yab",
-      "star": 1023,
-      "last_commit": "2026-12-23",
+      "star": 1031,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -35349,8 +35349,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Swift",
-      "open_issues": 1100,
-      "forks": 150,
+      "open_issues": 1075,
+      "forks": 158,
       "topics": [],
       "homepage": "https://yetanotherbrowser.com",
       "repo_created": "2026-11-14",
@@ -35364,7 +35364,7 @@
       "title": "pear",
       "summary": "Training Reasoning Models in Simulation to Natively Use Real Robots",
       "github_url": "https://github.com/mit-han-lab/pear",
-      "star": 1492,
+      "star": 1504,
       "last_commit": "2026-12-24",
       "category_tags": [
         "效率工具"
@@ -35390,7 +35390,7 @@
       "title": "crate-ios",
       "summary": "crate: run Linux VMs on iPhone and iPad",
       "github_url": "https://github.com/oneamendez/crate-ios",
-      "star": 590,
+      "star": 592,
       "last_commit": "2026-12-02",
       "category_tags": [
         "效率工具"
@@ -35402,8 +35402,8 @@
       "is_hidden": false,
       "license": "MPL-2.0",
       "language": "Swift",
-      "open_issues": 17,
-      "forks": 37,
+      "open_issues": 27,
+      "forks": 40,
       "topics": [],
       "homepage": "https://oneamendez.github.io/crate/",
       "repo_created": "2026-11-13",
@@ -35417,8 +35417,8 @@
       "title": "lastbook",
       "summary": "Offline knowledge library for survival and rebuilding",
       "github_url": "https://github.com/Immortal-Protocols/lastbook",
-      "star": 3386,
-      "last_commit": "2026-12-07",
+      "star": 3399,
+      "last_commit": "2026-12-26",
       "category_tags": [
         "效率工具"
       ],
@@ -35428,8 +35428,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 271,
-      "forks": 431,
+      "open_issues": 278,
+      "forks": 432,
       "topics": [],
       "homepage": "lastbook.org",
       "repo_created": "2026-11-12",
@@ -35443,8 +35443,8 @@
       "title": "ClaudeMom",
       "summary": "不用 Claude 账号！把 API Key 变成登录模式，Claude 桌面版全功能解锁（汉化 / 语音 / 电脑控制）",
       "github_url": "https://github.com/BigPizzaV3/ClaudeMom",
-      "star": 758,
-      "last_commit": "2026-12-24",
+      "star": 767,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -35455,7 +35455,7 @@
       "license": "AGPL-3.0",
       "language": "JavaScript",
       "open_issues": 0,
-      "forks": 156,
+      "forks": 157,
       "topics": [
         "claude",
         "claude-code",
@@ -35474,7 +35474,7 @@
       "title": "mdldm-maitian",
       "summary": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
       "github_url": "https://github.com/CzzzzzzJ/mdldm-maitian",
-      "star": 3328,
+      "star": 3408,
       "last_commit": "2026-12-24",
       "category_tags": [
         "系统工具"
@@ -35485,8 +35485,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "C",
-      "open_issues": 6,
-      "forks": 760,
+      "open_issues": 8,
+      "forks": 773,
       "topics": [
         "automation",
         "chrome-extension",
@@ -35507,7 +35507,7 @@
       "title": "allo",
       "summary": "Allo is your friendly neighborhood typeface, free and open source",
       "github_url": "https://github.com/joshpuckett/allo",
-      "star": 2186,
+      "star": 2208,
       "last_commit": "2026-12-12",
       "category_tags": [
         "效率工具"
@@ -35559,7 +35559,7 @@
       "title": "ProjectReLink",
       "summary": "Project ReLink - Zelda OOT Remake Recomp. An unofficial native PC recompilation…",
       "github_url": "https://github.com/pixl27/ProjectReLink",
-      "star": 605,
+      "star": 607,
       "last_commit": "2026-12-07",
       "category_tags": [
         "效率工具"
@@ -35570,8 +35570,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Rust",
-      "open_issues": 176,
-      "forks": 46,
+      "open_issues": 177,
+      "forks": 45,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-13",
@@ -35585,7 +35585,7 @@
       "title": "Nexus",
       "summary": "Web AI for local work",
       "github_url": "https://github.com/ysunyang4/Nexus",
-      "star": 564,
+      "star": 565,
       "last_commit": "2026-12-19",
       "category_tags": [
         "效率工具"
@@ -35621,8 +35621,8 @@
       "title": "roomy",
       "summary": "Your C: drive is full. Let's fix that. See what's eating your space in plain Eng…",
       "github_url": "https://github.com/krezio/roomy",
-      "star": 2278,
-      "last_commit": "2026-12-16",
+      "star": 2446,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "NAS存储"
       ],
@@ -35633,7 +35633,7 @@
       "license": "MIT",
       "language": "C#",
       "open_issues": 0,
-      "forks": 104,
+      "forks": 107,
       "topics": [
         "cleaner",
         "disk-cleanup",
@@ -35656,8 +35656,8 @@
       "title": "scarlet",
       "summary": "Scarlet is an AI video editor for macOS and Windows.",
       "github_url": "https://github.com/Forward-Future/scarlet",
-      "star": 2194,
-      "last_commit": "2026-12-25",
+      "star": 2218,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "影音播放器"
       ],
@@ -35668,8 +35668,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 8,
-      "forks": 253,
+      "open_issues": 11,
+      "forks": 257,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-13",
@@ -35683,7 +35683,7 @@
       "title": "kaihen",
       "summary": "Homebrew enabler and minimal CFW for Switch 2",
       "github_url": "https://github.com/ouncebrew/kaihen",
-      "star": 565,
+      "star": 573,
       "last_commit": "2026-12-19",
       "category_tags": [
         "效率工具"
@@ -35694,8 +35694,8 @@
       "is_hidden": false,
       "license": "GPL-2.0",
       "language": "C++",
-      "open_issues": 25,
-      "forks": 83,
+      "open_issues": 29,
+      "forks": 85,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-13",
@@ -35709,7 +35709,7 @@
       "title": "fableflight",
       "summary": "vibe coded open world flight sim",
       "github_url": "https://github.com/Rolandjg/fableflight",
-      "star": 509,
+      "star": 511,
       "last_commit": "2026-12-21",
       "category_tags": [
         "效率工具"
@@ -35721,7 +35721,7 @@
       "license": "MIT",
       "language": "Rust",
       "open_issues": 14,
-      "forks": 112,
+      "forks": 111,
       "topics": [
         "python",
         "rust",
@@ -35765,8 +35765,8 @@
       "title": "peanuts-native",
       "summary": "",
       "github_url": "https://github.com/igawa6/peanuts-native",
-      "star": 4078,
-      "last_commit": "2026-12-24",
+      "star": 4276,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -35776,8 +35776,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "C",
-      "open_issues": 1178,
-      "forks": 515,
+      "open_issues": 1293,
+      "forks": 548,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-12",
@@ -35791,8 +35791,8 @@
       "title": "snug",
       "summary": "为 UU远程 打造的 Mac 移动端工作区：独立竖屏、窗口自适应铺满、字号随屏放大、触控遵循 iOS 交互习惯，让 Mac 在手机上拥有原生级的操作体验。A n…",
       "github_url": "https://github.com/zephyr4123/snug",
-      "star": 2106,
-      "last_commit": "2026-12-24",
+      "star": 2128,
+      "last_commit": "2026-12-25",
       "category_tags": [
         "效率工具"
       ],
@@ -35803,7 +35803,7 @@
       "license": "MIT",
       "language": "Swift",
       "open_issues": 6,
-      "forks": 151,
+      "forks": 154,
       "topics": [
         "android",
         "asklink",
@@ -35838,7 +35838,7 @@
       "title": "fieldkit-awesome-osint-list",
       "summary": "A curated list of 22 OSINT tools for Windows — one for every kind of clue: nickn…",
       "github_url": "https://github.com/memoryswordsmanlaud/fieldkit-awesome-osint-list",
-      "star": 228,
+      "star": 227,
       "last_commit": "2026-11-13",
       "category_tags": [
         "效率工具"
@@ -35931,8 +35931,8 @@
       "title": "agweb",
       "summary": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in on…",
       "github_url": "https://github.com/paul-nameless/agweb",
-      "star": 321,
-      "last_commit": "2026-12-24",
+      "star": 323,
+      "last_commit": "2026-12-25",
       "category_tags": [
         "AI&Agent"
       ],
@@ -35942,7 +35942,7 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Swift",
-      "open_issues": 1,
+      "open_issues": 8,
       "forks": 12,
       "topics": [],
       "homepage": "",
@@ -35957,7 +35957,7 @@
       "title": "tradingview-indicator-for-ai-agents",
       "summary": "Tradingview IndicatorBuilt for AI agents",
       "github_url": "https://github.com/roan-maverick/tradingview-indicator-for-ai-agents",
-      "star": 496,
+      "star": 502,
       "last_commit": "2026-11-13",
       "category_tags": [
         "AI&Agent"
@@ -35969,7 +35969,7 @@
       "license": "MIT",
       "language": "",
       "open_issues": 0,
-      "forks": 86,
+      "forks": 87,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-13",
@@ -35983,7 +35983,7 @@
       "title": "ExecOrchestra",
       "summary": "Heterogeneous Resource Routing and Orchestration",
       "github_url": "https://github.com/AgenticOrgLab/ExecOrchestra",
-      "star": 2403,
+      "star": 3203,
       "last_commit": "2026-12-10",
       "category_tags": [
         "效率工具"
@@ -36035,8 +36035,8 @@
       "title": "Wireless-Device-Battery-Monitor",
       "summary": "Show the battery level of wireless mice, headsets, keyboards and controllers on…",
       "github_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-      "star": 8410,
-      "last_commit": "2026-12-24",
+      "star": 8784,
+      "last_commit": "2026-12-26",
       "category_tags": [
         "系统工具"
       ],
@@ -36046,8 +36046,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "C++",
-      "open_issues": 1112,
-      "forks": 681,
+      "open_issues": 1230,
+      "forks": 700,
       "topics": [
         "krispy-tools"
       ],
@@ -36089,8 +36089,8 @@
       "title": "rust-anything",
       "summary": "Rewrite your whole app in Rust, one piece at a time, checked against the origina…",
       "github_url": "https://github.com/erkamyaman/rust-anything",
-      "star": 18286,
-      "last_commit": "2026-12-24",
+      "star": 18560,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "AI&Agent"
       ],
@@ -36100,8 +36100,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Rust",
-      "open_issues": 23,
-      "forks": 1537,
+      "open_issues": 30,
+      "forks": 1559,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -36136,7 +36136,7 @@
       "title": "inference-optimisation-skill",
       "summary": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decod…",
       "github_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "star": 3859,
+      "star": 3879,
       "last_commit": "2026-12-04",
       "category_tags": [
         "AI&Agent"
@@ -36147,8 +36147,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 45,
-      "forks": 355,
+      "open_issues": 46,
+      "forks": 361,
       "topics": [
         "agent-skill",
         "benchmarking",
@@ -36169,7 +36169,7 @@
       "title": "spaceship",
       "summary": "Steer your ideas in realtime",
       "github_url": "https://github.com/chuanqisun/spaceship",
-      "star": 1338,
+      "star": 1355,
       "last_commit": "2026-12-13",
       "category_tags": [
         "效率工具"
@@ -36181,7 +36181,7 @@
       "license": "MIT",
       "language": "HTML",
       "open_issues": 0,
-      "forks": 156,
+      "forks": 157,
       "topics": [],
       "homepage": "https://chuanqisun.github.io/spaceship/",
       "repo_created": "2026-11-16",
@@ -36195,7 +36195,7 @@
       "title": "pybot",
       "summary": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no tra…",
       "github_url": "https://github.com/huggingface/pybot",
-      "star": 1358,
+      "star": 1372,
       "last_commit": "2026-11-16",
       "category_tags": [
         "AI&Agent"
@@ -36221,7 +36221,7 @@
       "title": "boring-marketing-skills",
       "summary": "32 free marketing skills for your AI agent: research, positioning, copy, pages,…",
       "github_url": "https://github.com/boringmarketer/boring-marketing-skills",
-      "star": 1153,
+      "star": 1176,
       "last_commit": "2026-11-17",
       "category_tags": [
         "AI&Agent"
@@ -36233,7 +36233,7 @@
       "license": "MIT",
       "language": "Python",
       "open_issues": 4,
-      "forks": 358,
+      "forks": 362,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -36256,8 +36256,8 @@
       "title": "ung220z-tool",
       "summary": "ung220z-tool 是一个针对 UNG220Z（九联/Unionman 中国移动光猫）的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移…",
       "github_url": "https://github.com/Hut-hzf/ung220z-tool",
-      "star": 8986,
-      "last_commit": "2026-12-20",
+      "star": 9220,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -36267,8 +36267,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 73,
-      "forks": 1870,
+      "open_issues": 78,
+      "forks": 1914,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-15",
@@ -36282,7 +36282,7 @@
       "title": "shapeshift-labs-ink-studio",
       "summary": "Sculpting, animation and simulation toolkit for pixel-art Gaussian splats",
       "github_url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
-      "star": 1740,
+      "star": 1744,
       "last_commit": "2026-12-22",
       "category_tags": [
         "效率工具"
@@ -36293,8 +36293,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "JavaScript",
-      "open_issues": 3,
-      "forks": 135,
+      "open_issues": 4,
+      "forks": 136,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-16",
@@ -36393,7 +36393,7 @@
       "title": "mate-wayland-desktop",
       "summary": "MATE Wayland Desktop: the MATE desktop on Wayland with labwc, on an Ubuntu 26.04…",
       "github_url": "https://github.com/scottsturrock/mate-wayland-desktop",
-      "star": 1265,
+      "star": 1263,
       "last_commit": "2026-12-14",
       "category_tags": [
         "系统工具"
@@ -36419,7 +36419,7 @@
       "title": "stick-scene",
       "summary": "Skill to draw stick figure animated visuals",
       "github_url": "https://github.com/nilbuild/stick-scene",
-      "star": 771,
+      "star": 777,
       "last_commit": "2026-11-16",
       "category_tags": [
         "设计"
@@ -36431,7 +36431,7 @@
       "license": "MIT",
       "language": "JavaScript",
       "open_issues": 0,
-      "forks": 82,
+      "forks": 85,
       "topics": [],
       "homepage": "https://kamran.fyi/stick-scene",
       "repo_created": "2026-11-15",
@@ -36445,8 +36445,8 @@
       "title": "sakuga-vfx",
       "summary": "Twelve ordinary UI controls that react like anime. One file each, no dependencie…",
       "github_url": "https://github.com/finktheartist/sakuga-vfx",
-      "star": 1720,
-      "last_commit": "2026-12-24",
+      "star": 1745,
+      "last_commit": "2026-12-25",
       "category_tags": [
         "效率工具"
       ],
@@ -36456,8 +36456,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "JavaScript",
-      "open_issues": 5,
-      "forks": 168,
+      "open_issues": 2,
+      "forks": 169,
       "topics": [],
       "homepage": "https://sakuga-vfx.vercel.app",
       "repo_created": "2026-11-15",
@@ -36471,7 +36471,7 @@
       "title": "superbot",
       "summary": "Open-source, self-hosted Grok Bot alternative",
       "github_url": "https://github.com/davidondrej/superbot",
-      "star": 695,
+      "star": 722,
       "last_commit": "2026-11-15",
       "category_tags": [
         "效率工具"
@@ -36483,7 +36483,7 @@
       "license": "MIT",
       "language": "Rust",
       "open_issues": 4,
-      "forks": 157,
+      "forks": 160,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-15",
@@ -36497,7 +36497,7 @@
       "title": "ForceDuoApp",
       "summary": "Force iPhone Duo's application use latest SDK to adaptive and supports iPhone Du…",
       "github_url": "https://github.com/34306/ForceDuoApp",
-      "star": 618,
+      "star": 624,
       "last_commit": "2026-12-15",
       "category_tags": [
         "效率工具"
@@ -36508,8 +36508,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Objective-C",
-      "open_issues": 18,
-      "forks": 59,
+      "open_issues": 19,
+      "forks": 60,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-15",
@@ -36523,8 +36523,8 @@
       "title": "unkernel",
       "summary": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a…",
       "github_url": "https://github.com/pithings/unkernel",
-      "star": 7753,
-      "last_commit": "2026-12-25",
+      "star": 7823,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "系统工具"
       ],
@@ -36535,8 +36535,8 @@
       "is_hidden": false,
       "license": "GPL-2.0",
       "language": "TypeScript",
-      "open_issues": 124,
-      "forks": 631,
+      "open_issues": 117,
+      "forks": 637,
       "topics": [],
       "homepage": "https://unkernel.dev",
       "repo_created": "2026-11-12",
@@ -36550,7 +36550,7 @@
       "title": "ViralForge",
       "summary": "Agent-native viral video studio: one-click replicate viral short videos, deconst…",
       "github_url": "https://github.com/fendouai/ViralForge",
-      "star": 607,
+      "star": 611,
       "last_commit": "2026-12-21",
       "category_tags": [
         "AI&Agent"
@@ -36561,8 +36561,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "open_issues": 1,
-      "forks": 26,
+      "open_issues": 2,
+      "forks": 27,
       "topics": [
         "ai-agent",
         "ai-agents",
@@ -36620,8 +36620,8 @@
       "title": "RegisterHub",
       "summary": "万能注册机模板 | Universal Auto-Registration Template",
       "github_url": "https://github.com/waw666waw666/RegisterHub",
-      "star": 864,
-      "last_commit": "2026-12-22",
+      "star": 988,
+      "last_commit": "2026-12-25",
       "category_tags": [
         "效率工具"
       ],
@@ -36632,7 +36632,7 @@
       "license": "Apache-2.0",
       "language": "Python",
       "open_issues": 0,
-      "forks": 539,
+      "forks": 597,
       "topics": [
         "ai-agent",
         "anti-bot",
@@ -36656,7 +36656,7 @@
       "title": "xianyu-auto-listing",
       "summary": "闲鱼自动化上架工具：输一句「城市 明星」自动出图、算标题/分类/规格并发布到闲鱼店铺（Xianyu / Goofish auto listing for pro…",
       "github_url": "https://github.com/achun1107/xianyu-auto-listing",
-      "star": 512,
+      "star": 513,
       "last_commit": "2026-12-02",
       "category_tags": [
         "效率工具"
@@ -36694,8 +36694,8 @@
       "title": "RustText",
       "summary": "RustText — Portable Text Editor & Large Log Viewer for Windows. Multi-cursor edi…",
       "github_url": "https://github.com/Illson/RustText",
-      "star": 426,
-      "last_commit": "2026-12-24",
+      "star": 425,
+      "last_commit": "2026-12-26",
       "category_tags": [
         "效率工具"
       ],
@@ -36705,7 +36705,7 @@
       "is_hidden": false,
       "license": "",
       "language": "C#",
-      "open_issues": 12,
+      "open_issues": 18,
       "forks": 3,
       "topics": [
         "csharp",
@@ -36735,7 +36735,7 @@
       "title": "antialgorithm",
       "summary": "Claude Code skill that steers the model away from its first, most average pick i…",
       "github_url": "https://github.com/mankidev/antialgorithm",
-      "star": 2263,
+      "star": 2506,
       "last_commit": "2026-12-23",
       "category_tags": [
         "效率工具"
@@ -36747,7 +36747,7 @@
       "license": "MIT",
       "language": "Python",
       "open_issues": 0,
-      "forks": 154,
+      "forks": 168,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -36774,7 +36774,7 @@
       "title": "Jiumi",
       "summary": "揪咪 Jiumi：开源安卓应用行为监测与管理，查看权限访问和网络活动。Android app activity & privacy monitor. No ro…",
       "github_url": "https://github.com/ybblab/Jiumi",
-      "star": 3474,
+      "star": 3568,
       "last_commit": "2026-12-21",
       "category_tags": [
         "系统工具"
@@ -36785,8 +36785,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Kotlin",
-      "open_issues": 6,
-      "forks": 151,
+      "open_issues": 7,
+      "forks": 155,
       "topics": [
         "android",
         "android-app",
@@ -36811,7 +36811,7 @@
       "title": "boxadb",
       "summary": "一个轻量化网页版的盒子助手 适用于macOS、 Windows 、Linux 三种平台",
       "github_url": "https://github.com/wukongdaily/boxadb",
-      "star": 474,
+      "star": 475,
       "last_commit": "2026-12-17",
       "category_tags": [
         "效率工具"
@@ -36842,7 +36842,7 @@
       "title": "mmforge-platform",
       "summary": "A skill that turns a brief, screenshot, or copied element into a mod menu you ca…",
       "github_url": "https://github.com/EunChae1110/mmforge-platform",
-      "star": 324,
+      "star": 348,
       "last_commit": "2026-11-15",
       "category_tags": [
         "游戏"
@@ -36868,7 +36868,7 @@
       "title": "cloud-exit-node-deploy",
       "summary": "加载技能",
       "github_url": "https://github.com/free-dam-man/cloud-exit-node-deploy",
-      "star": 310,
+      "star": 309,
       "last_commit": "2026-11-17",
       "category_tags": [
         "效率工具"
@@ -36894,7 +36894,7 @@
       "title": "xiaoai-doubao",
       "summary": "把小爱音箱 Pro 改成孩子的英语玩伴：喊豆包豆包，用英语聊天，记得孩子",
       "github_url": "https://github.com/rolazd/xiaoai-doubao",
-      "star": 475,
+      "star": 479,
       "last_commit": "2026-12-17",
       "category_tags": [
         "效率工具"
@@ -36905,8 +36905,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "C++",
-      "open_issues": 12,
-      "forks": 77,
+      "open_issues": 13,
+      "forks": 79,
       "topics": [
         "doubao",
         "english-learning",
@@ -36952,7 +36952,7 @@
       "title": "rea-toon",
       "summary": "AI 拆解学习短剧：为什么火、剧本怎么写、每一镜怎么拍 | Break down any short drama with AI: why it works,…",
       "github_url": "https://github.com/JuneYaooo/rea-toon",
-      "star": 413,
+      "star": 422,
       "last_commit": "2026-12-02",
       "category_tags": [
         "AI&Agent"
@@ -36964,7 +36964,7 @@
       "license": "NOASSERTION",
       "language": "Python",
       "open_issues": 1,
-      "forks": 70,
+      "forks": 71,
       "topics": [
         "ai-agent",
         "chinese-drama",
@@ -36989,7 +36989,7 @@
       "title": "colab-playground",
       "summary": "A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards,…",
       "github_url": "https://github.com/scarletkc/colab-playground",
-      "star": 744,
+      "star": 751,
       "last_commit": "2026-12-24",
       "category_tags": [
         "系统工具"
@@ -37110,7 +37110,7 @@
       "title": "git-twig",
       "summary": "lightweight git-worktrees for agents",
       "github_url": "https://github.com/leostera/git-twig",
-      "star": 459,
+      "star": 473,
       "last_commit": "2026-12-10",
       "category_tags": [
         "AI&Agent"
@@ -37140,7 +37140,7 @@
       "title": "craft",
       "summary": "Design skills for AI agents: /craft-setup writes your design brief, /craft desig…",
       "github_url": "https://github.com/diego3g/craft",
-      "star": 595,
+      "star": 599,
       "last_commit": "2026-11-23",
       "category_tags": [
         "AI&Agent"
@@ -37370,7 +37370,7 @@
       "title": "risk-aware-trading-agents",
       "summary": "AI trading agents for US stocks with news backtesting that can't see the future:…",
       "github_url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
-      "star": 574,
+      "star": 576,
       "last_commit": "2026-12-18",
       "category_tags": [
         "AI&Agent"
@@ -37541,7 +37541,7 @@
       "title": "crimson-loong",
       "summary": "赤龍 Crimson Loong: a 90 s dragon film in one HTML file. Pure three.js, every mesh…",
       "github_url": "https://github.com/ChetasLua/crimson-loong",
-      "star": 298,
+      "star": 300,
       "last_commit": "2026-11-13",
       "category_tags": [
         "效率工具"
@@ -37552,7 +37552,7 @@
       "is_hidden": false,
       "license": "",
       "language": "HTML",
-      "open_issues": 1,
+      "open_issues": 2,
       "forks": 56,
       "topics": [],
       "homepage": "https://chetaslua.github.io/crimson-loong/",
@@ -37696,7 +37696,7 @@
       "title": "nihongo",
       "summary": "AIが書く日本語を、人が書く文に近づけるエージェントスキル。Claude、ChatGPT、Claude Code、Codexなどで使えます。",
       "github_url": "https://github.com/AnIT012/nihongo",
-      "star": 369,
+      "star": 377,
       "last_commit": "2026-12-24",
       "category_tags": [
         "效率工具"
@@ -37722,7 +37722,7 @@
       "title": "borland-reborn",
       "summary": "Borland's DOS compilers, recovered as source that rebuilds the original binaries…",
       "github_url": "https://github.com/abedegno/borland-reborn",
-      "star": 509,
+      "star": 521,
       "last_commit": "2026-12-11",
       "category_tags": [
         "逆向开发"
@@ -37762,8 +37762,8 @@
       "title": "workbuddy2api-hub",
       "summary": "WorkBuddy2API-Hub - OpenAI-compatible local gateway",
       "github_url": "https://github.com/niyouqianma/workbuddy2api-hub",
-      "star": 968,
-      "last_commit": "2026-12-24",
+      "star": 1062,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "AI&Agent"
       ],
@@ -37773,8 +37773,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 1,
-      "forks": 310,
+      "open_issues": 7,
+      "forks": 320,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-14",
@@ -37988,8 +37988,8 @@
       "title": "WinRust",
       "summary": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task mana…",
       "github_url": "https://github.com/Lemxy/WinRust",
-      "star": 13276,
-      "last_commit": "2026-12-24",
+      "star": 17936,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "系统工具"
       ],
@@ -38000,8 +38000,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Rust",
-      "open_issues": 252,
-      "forks": 781,
+      "open_issues": 221,
+      "forks": 1085,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-17",
@@ -38015,7 +38015,7 @@
       "title": "homeport",
       "summary": "把你的万人机场改造成住宅IP",
       "github_url": "https://github.com/0xkaka/homeport",
-      "star": 1171,
+      "star": 1210,
       "last_commit": "2026-12-22",
       "category_tags": [
         "效率工具"
@@ -38027,7 +38027,7 @@
       "license": "",
       "language": "HTML",
       "open_issues": 0,
-      "forks": 165,
+      "forks": 169,
       "topics": [
         "clash",
         "claude",
@@ -38053,7 +38053,7 @@
       "title": "datacat",
       "summary": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores…",
       "github_url": "https://github.com/replit/datacat",
-      "star": 760,
+      "star": 759,
       "last_commit": "2026-12-17",
       "category_tags": [
         "效率工具"
@@ -38092,7 +38092,7 @@
       "title": "neonclipping",
       "summary": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipp…",
       "github_url": "https://github.com/iamajmeena/neonclipping",
-      "star": 3785,
+      "star": 3850,
       "last_commit": "2026-12-06",
       "category_tags": [
         "AI&Agent"
@@ -38103,8 +38103,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "Python",
-      "open_issues": 100,
-      "forks": 279,
+      "open_issues": 101,
+      "forks": 281,
       "topics": [
         "ai-video-clipper",
         "clipping",
@@ -38135,7 +38135,7 @@
       "title": "FastUnlock",
       "summary": "FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability",
       "github_url": "https://github.com/MSNightmare/FastUnlock",
-      "star": 921,
+      "star": 923,
       "last_commit": "2026-11-21",
       "category_tags": [
         "效率工具"
@@ -38147,7 +38147,7 @@
       "license": "MIT",
       "language": "",
       "open_issues": 11,
-      "forks": 165,
+      "forks": 166,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-19",
@@ -38187,8 +38187,8 @@
       "title": "smoovplay",
       "summary": "Your console. Your GPU. Smoother gameplay. Open-source real-time frame generatio…",
       "github_url": "https://github.com/smoovplay/smoovplay",
-      "star": 420,
-      "last_commit": "2026-12-24",
+      "star": 424,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -38199,7 +38199,7 @@
       "license": "MIT",
       "language": "Python",
       "open_issues": 16,
-      "forks": 33,
+      "forks": 34,
       "topics": [
         "chiaki-ng",
         "console-gaming",
@@ -38226,8 +38226,8 @@
       "title": "prusa-connect",
       "summary": "Prusa Connect: a local server for your printers",
       "github_url": "https://github.com/prusa3d/prusa-connect",
-      "star": 410,
-      "last_commit": "2026-12-22",
+      "star": 412,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -38237,8 +38237,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Go",
-      "open_issues": 128,
-      "forks": 64,
+      "open_issues": 134,
+      "forks": 65,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-17",
@@ -38285,7 +38285,7 @@
       "title": "CVE-2026-123007",
       "summary": "Proof-of-concept (PoC) scripts for CVE-2026-123007, an integer underflow in NGIN…",
       "github_url": "https://github.com/sfewer-r7/CVE-2026-123007",
-      "star": 331,
+      "star": 335,
       "last_commit": "2026-11-18",
       "category_tags": [
         "效率工具"
@@ -38311,7 +38311,7 @@
       "title": "Camlo",
       "summary": "Camlo · 开幕 — Bring your iPhone Lock Screen to life: 1-tap slide-to-unlock morphs…",
       "github_url": "https://github.com/Kianuni/Camlo",
-      "star": 500,
+      "star": 507,
       "last_commit": "2026-12-19",
       "category_tags": [
         "逆向开发"
@@ -38323,7 +38323,7 @@
       "license": "GPL-3.0",
       "language": "Swift",
       "open_issues": 7,
-      "forks": 22,
+      "forks": 23,
       "topics": [
         "coreanimation",
         "ios",
@@ -38345,7 +38345,7 @@
       "title": "hghub-plugins",
       "summary": "HGhub HPP 1.0 单文件插件与订阅源",
       "github_url": "https://github.com/CoderL98/hghub-plugins",
-      "star": 1349,
+      "star": 1372,
       "last_commit": "2026-11-16",
       "category_tags": [
         "效率工具"
@@ -38357,7 +38357,7 @@
       "license": "",
       "language": "JavaScript",
       "open_issues": 7,
-      "forks": 155,
+      "forks": 158,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-16",
@@ -38371,8 +38371,8 @@
       "title": "motlab",
       "summary": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a revie…",
       "github_url": "https://github.com/staryone/motlab",
-      "star": 824,
-      "last_commit": "2026-12-23",
+      "star": 834,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "AI&Agent"
       ],
@@ -38383,7 +38383,7 @@
       "license": "Apache-2.0",
       "language": "JavaScript",
       "open_issues": 1,
-      "forks": 88,
+      "forks": 89,
       "topics": [
         "agent-skills",
         "canvas",
@@ -38431,7 +38431,7 @@
       "title": "parallax",
       "summary": "Open-source AI image, video and audio studio, with an agent chat you can run on…",
       "github_url": "https://github.com/nickvasilescu/parallax",
-      "star": 269,
+      "star": 270,
       "last_commit": "2026-11-19",
       "category_tags": [
         "AI&Agent"
@@ -38443,7 +38443,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "open_issues": 2,
-      "forks": 185,
+      "forks": 186,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-11-13",
@@ -38457,8 +38457,8 @@
       "title": "Muelle",
       "summary": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magni…",
       "github_url": "https://github.com/crafter-station/Muelle",
-      "star": 1640,
-      "last_commit": "2026-12-25",
+      "star": 1862,
+      "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
       ],
@@ -38470,8 +38470,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Rust",
-      "open_issues": 8,
-      "forks": 156,
+      "open_issues": 18,
+      "forks": 171,
       "topics": [
         "app-desktop",
         "astro",
@@ -38519,7 +38519,7 @@
       "title": "USI-brain",
       "summary": "Description page of  the USI-brain project.",
       "github_url": "https://github.com/wotwoker/USI-brain",
-      "star": 559,
+      "star": 582,
       "last_commit": "2026-12-05",
       "category_tags": [
         "效率工具"
@@ -117522,14 +117522,3029 @@
       "repo_created": "2026-12-22",
       "is_archived": false,
       "created_at": "2026-12-27 09:08:52"
+    },
+    {
+      "id": "canaone-ca/canada-one",
+      "gh_id": 1509944576,
+      "crawl_date": "2026-12-28",
+      "title": "canada-one",
+      "summary": "Explore nine mini apps for life in Canada, with English and Russian guides to tr…",
+      "github_url": "https://github.com/canaone-ca/canada-one",
+      "star": 1060,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "CC-BY-4.0",
+      "language": "JavaScript",
+      "open_issues": 0,
+      "forks": 3,
+      "topics": [
+        "accessibility",
+        "canada",
+        "city-guide",
+        "classifieds",
+        "english-language",
+        "local-news",
+        "newcomers",
+        "offline-first",
+        "progressive-web-app",
+        "public-transit",
+        "russian-language",
+        "toronto",
+        "weather"
+      ],
+      "homepage": "https://canaone.ca/demo/",
+      "repo_created": "2026-12-24",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "liteloadercc/liteloadercc",
+      "gh_id": 1508117110,
+      "crawl_date": "2026-12-28",
+      "title": "LiteloaderCC",
+      "summary": "Fuck Claude! (╬▔皿▔)╯",
+      "github_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "star": 1005,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "JavaScript",
+      "open_issues": 1,
+      "forks": 137,
+      "topics": [],
+      "homepage": "https://liteloadercc.github.io/LiteloaderCC/",
+      "repo_created": "2026-12-23",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "geliatikah/solara",
+      "gh_id": 1509069760,
+      "crawl_date": "2026-12-28",
+      "title": "solara",
+      "summary": "Powerful, free utility designed for enhancing your experience across popular tit…",
+      "github_url": "https://github.com/geliatikah/solara",
+      "star": 733,
+      "last_commit": "2026-12-23",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "CSS",
+      "open_issues": 10,
+      "forks": 2,
+      "topics": [
+        "solara-executor-26",
+        "solara-executor-lua"
+      ],
+      "homepage": "",
+      "repo_created": "2026-12-23",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "ashhart/hkv",
+      "gh_id": 1511976974,
+      "crawl_date": "2026-12-28",
+      "title": "HKV",
+      "summary": "HorizonKV",
+      "github_url": "https://github.com/ashhart/HKV",
+      "star": 689,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 4,
+      "forks": 69,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-12-26",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "het-bhavsar/loop0",
+      "gh_id": 1510625986,
+      "crawl_date": "2026-12-28",
+      "title": "loop0",
+      "summary": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature…",
+      "github_url": "https://github.com/Het-Bhavsar/loop0",
+      "star": 649,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "逆向开发"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "CERN-OHL-S-2.0",
+      "language": "Dart",
+      "open_issues": 4,
+      "forks": 114,
+      "topics": [
+        "easyeda",
+        "ecg",
+        "health-data",
+        "heart-rate-variability",
+        "open-source-hardware",
+        "ppg",
+        "wearable",
+        "zephyr"
+      ],
+      "homepage": "",
+      "repo_created": "2026-12-24",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "devzeroo/packettriage",
+      "gh_id": 1508986927,
+      "crawl_date": "2026-12-28",
+      "title": "PacketTriage",
+      "summary": "See what is wrong with your network, from a PCAP. More than 300 signatures for t…",
+      "github_url": "https://github.com/devzeroo/PacketTriage",
+      "star": 624,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "JavaScript",
+      "open_issues": 0,
+      "forks": 5,
+      "topics": [
+        "dfir",
+        "dfir-platform",
+        "dfir-tools",
+        "network-analysis",
+        "networking",
+        "timeline-analysis"
+      ],
+      "homepage": "https://packettriage.com",
+      "repo_created": "2026-12-23",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "andrewtdiz/anime-pilot",
+      "gh_id": 1512082345,
+      "crawl_date": "2026-12-28",
+      "title": "anime-pilot",
+      "summary": "An anime character built from code in Clay Engine",
+      "github_url": "https://github.com/andrewtdiz/anime-pilot",
+      "star": 618,
+      "last_commit": "2026-12-26",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 76,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-12-26",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "samyin999/busy-clawd",
+      "gh_id": 1511618334,
+      "crawl_date": "2026-12-28",
+      "title": "busy-clawd",
+      "summary": "A small Clawd on the Claude desktop app's message box who acts out what Claude i…",
+      "github_url": "https://github.com/samyin999/busy-clawd",
+      "star": 553,
+      "last_commit": "2026-12-28",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 1,
+      "forks": 44,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-12-25",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "agentlylabs/openfactory",
+      "gh_id": 1510296720,
+      "crawl_date": "2026-12-28",
+      "title": "OpenFactory",
+      "summary": "The open standard for AI factories, running on the AI plans you already pay for.…",
+      "github_url": "https://github.com/AgentlyLabs/OpenFactory",
+      "star": 543,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "JavaScript",
+      "open_issues": 0,
+      "forks": 46,
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ],
+      "homepage": "https://openfactory.agently.dev",
+      "repo_created": "2026-12-24",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:00"
+    },
+    {
+      "id": "eymenhuda/elnino-autoloader",
+      "gh_id": 1510518814,
+      "crawl_date": "2026-12-28",
+      "title": "elnino-autoloader",
+      "summary": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
+      "github_url": "https://github.com/eymenhuda/elnino-autoloader",
+      "star": 505,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "JavaScript",
+      "open_issues": 0,
+      "forks": 34,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-12-24",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "ping-2o/lara-f2",
+      "gh_id": 1512077678,
+      "crawl_date": "2026-12-28",
+      "title": "lara-f2",
+      "summary": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "github_url": "https://github.com/Ping-2o/lara-f2",
+      "star": 493,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "逆向开发"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "Objective-C",
+      "open_issues": 116,
+      "forks": 77,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-12-26",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "realmatthewhsu/folkbench-mcp",
+      "gh_id": 1506941140,
+      "crawl_date": "2026-12-28",
+      "title": "folkbench-mcp",
+      "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站…",
+      "github_url": "https://github.com/realMatthewhsu/folkbench-mcp",
+      "star": 490,
+      "last_commit": "2026-12-25",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "open_issues": 0,
+      "forks": 44,
+      "topics": [
+        "agent-skills",
+        "ai-api",
+        "api-pricing",
+        "api-relay",
+        "claude-api",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "leaderboard",
+        "llm-api",
+        "llm-pricing",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "model-context-protocol",
+        "openai-api",
+        "price-comparison",
+        "vscode",
+        "zhongzhuan"
+      ],
+      "homepage": "https://folkbench.com",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "angelydapeely56/mystify",
+      "gh_id": 1510283247,
+      "crawl_date": "2026-12-28",
+      "title": "Mystify",
+      "summary": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Cus…",
+      "github_url": "https://github.com/Angelydapeely56/Mystify",
+      "star": 458,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Rust",
+      "open_issues": 5,
+      "forks": 38,
+      "topics": [
+        "lyrics",
+        "music-player",
+        "rust",
+        "spotify",
+        "themes",
+        "windows"
+      ],
+      "homepage": "",
+      "repo_created": "2026-12-24",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "loopabe/fabfilter-pro-mb",
+      "gh_id": 1507840604,
+      "crawl_date": "2026-12-28",
+      "title": "fabfilter-pro-mb",
+      "summary": "FabFilter Pro MB; multiband dynamics plugin for the Windows desktop; up to six b…",
+      "github_url": "https://github.com/Loopabe/fabfilter-pro-mb",
+      "star": 443,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "fabfilter-mb",
+        "fabfilter-mb-advanced-tutorial",
+        "fabfilter-mb-beginners",
+        "fabfilter-mb-initial-setup",
+        "fabfilter-mb-workflow-tips",
+        "fabfilter-pro-bundle",
+        "fabfilter-pro-mb-full",
+        "fabfilter-timeless",
+        "fabfilter-total-bundle-2026",
+        "guide-setup-fabfilter",
+        "how-to-install-fabfilter-mb-windows",
+        "mb-32-bit",
+        "mb-course",
+        "mb-guide",
+        "mb-installation",
+        "mb-midi-controller",
+        "mb-new-version",
+        "mb-plugins-windows",
+        "pro-mb",
+        "pro-q3"
+      ],
+      "homepage": "https://loopabe.github.io/fabfilter-pro-mb/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "lansaputra/soundtoys-little-microshift",
+      "gh_id": 1507862958,
+      "crawl_date": "2026-12-28",
+      "title": "soundtoys-little-microshift",
+      "summary": "Soundtoys Little Microshift delivers the company's pitch-shifting effect for Win…",
+      "github_url": "https://github.com/lansaputra/soundtoys-little-microshift",
+      "star": 441,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio-effects",
+        "audio-plugin",
+        "desktop",
+        "little-alterboy",
+        "soundtoys",
+        "soundtoys-devil-loc-deluxe-tutorial",
+        "soundtoys-for-mac",
+        "soundtoys-little-alterboy-tutorial",
+        "soundtoys-little-microshift",
+        "soundtoys-little-microshift-desktop",
+        "soundtoys-little-microshift-review",
+        "soundtoys-little-microshift-tutorial",
+        "soundtoys-pc",
+        "soundtoys-plugin-install-setup-windows",
+        "soundtoys-primaltap-tutorial",
+        "soundtoys-tremolator-tutorial",
+        "soundtoys-windows",
+        "system",
+        "vst",
+        "windows-app"
+      ],
+      "homepage": "https://lansaputra.github.io/soundtoys-little-microshift/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "krishnaghosh502/refact-ai",
+      "gh_id": 1507860918,
+      "crawl_date": "2026-12-28",
+      "title": "refact-ai",
+      "summary": "Refract AI is an AI coding assistant that reviews and refactors code across your…",
+      "github_url": "https://github.com/krishnaghosh502/refact-ai",
+      "star": 441,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "agents",
+        "animation",
+        "developer-tools",
+        "maven",
+        "on-prem",
+        "plugin",
+        "rag",
+        "refact-ai",
+        "refact-ai-desktop",
+        "refact-ai-pc",
+        "refact-ai-pro",
+        "refact-ai-review",
+        "refact-ai-tutorial",
+        "refact-ai-windows",
+        "refact-ai-windows-11",
+        "refactoring",
+        "self-hosted",
+        "static-analysis",
+        "swe-bench",
+        "unreal-engine-5"
+      ],
+      "homepage": "https://krishnaghosh502.github.io/refact-ai/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "pixelclientsouth28/waves-eddie-kramer-drums",
+      "gh_id": 1507862529,
+      "crawl_date": "2026-12-28",
+      "title": "waves-eddie-kramer-drums",
+      "summary": "For mix engineers and producers, Waves Eddie Kramer Drums is the Windows plugin…",
+      "github_url": "https://github.com/pixelclientsouth28/waves-eddie-kramer-drums",
+      "star": 441,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio",
+        "beginner-waves-eddie-kramer-drums",
+        "cryptography",
+        "decentralized-applications",
+        "eddie-kramer",
+        "kramer-drums",
+        "music",
+        "smart-contracts",
+        "sound-waves",
+        "waves",
+        "waves-eddie",
+        "waves-eddie-kramer-drums-basics",
+        "waves-eddie-kramer-drums-course",
+        "waves-eddie-kramer-drums-guide",
+        "waves-eddie-kramer-drums-tips",
+        "waves-eddie-kramer-drums-tutorial",
+        "waveshare",
+        "web-audio",
+        "wuthering-waves",
+        "wuwa"
+      ],
+      "homepage": "https://pixelclientsouth28.github.io/waves-eddie-kramer-drums/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "katherine-sanchez/soundtoys-alterboy",
+      "gh_id": 1507872256,
+      "crawl_date": "2026-12-28",
+      "title": "soundtoys-alterboy",
+      "summary": "Soundtoys Alterboy; pitch and formant shifting plugin for the Windows desktop; c…",
+      "github_url": "https://github.com/Katherine-sanchez/soundtoys-alterboy",
+      "star": 441,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio-effects",
+        "audio-plugin",
+        "desktop",
+        "my-little-pony",
+        "soundtoys",
+        "soundtoys-alterboy",
+        "soundtoys-alterboy-desktop",
+        "soundtoys-alterboy-review",
+        "soundtoys-alterboy-tutorial",
+        "soundtoys-devil-loc-deluxe-tutorial",
+        "soundtoys-for-mac",
+        "soundtoys-little-alterboy-tutorial",
+        "soundtoys-pc",
+        "soundtoys-plugin-install-setup-windows",
+        "soundtoys-primaltap-tutorial",
+        "soundtoys-tremolator-tutorial",
+        "soundtoys-windows",
+        "system",
+        "vst",
+        "windows-app"
+      ],
+      "homepage": "https://katherine-sanchez.github.io/soundtoys-alterboy/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "nabilrojas6/soundtoys-filterfreak",
+      "gh_id": 1507808182,
+      "crawl_date": "2026-12-28",
+      "title": "soundtoys-filterfreak",
+      "summary": "Soundtoys FilterFreak; resonant filter plugin for the Windows desktop; analog-st…",
+      "github_url": "https://github.com/NabilRojas6/soundtoys-filterfreak",
+      "star": 441,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio-effects",
+        "audio-plugin",
+        "decapitator",
+        "desktop",
+        "soundtoys",
+        "soundtoys-decapitator-tutorial",
+        "soundtoys-devil-loc-deluxe-tutorial",
+        "soundtoys-filterfreak",
+        "soundtoys-filterfreak-desktop",
+        "soundtoys-filterfreak-review",
+        "soundtoys-filterfreak-tutorial",
+        "soundtoys-for-mac",
+        "soundtoys-little-alterboy-tutorial",
+        "soundtoys-pc",
+        "soundtoys-plugin-install-setup-windows",
+        "soundtoys-primaltap-tutorial",
+        "soundtoys-windows",
+        "system",
+        "vst",
+        "windows-app"
+      ],
+      "homepage": "https://nabilrojas6.github.io/soundtoys-filterfreak/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "gracegomes252/arturia-stage-73-v",
+      "gh_id": 1507834551,
+      "crawl_date": "2026-12-28",
+      "title": "arturia-stage-73-v",
+      "summary": "Arturia Stage 73 V is a virtual electric piano plugin modeled on the Rhodes Suit…",
+      "github_url": "https://github.com/gracegomes252/arturia-stage-73-v",
+      "star": 441,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "arturia",
+        "arturia-dx7-v-windows-11",
+        "arturia-keylab",
+        "arturia-minifuse",
+        "arturia-minilab",
+        "arturia-pigments",
+        "arturia-prophet-v-tutorial",
+        "arturia-stage-v-for-pc",
+        "beginner-v-73",
+        "how-to-setup-stage-v",
+        "install-arturia-stage-73-v",
+        "setup-arturia-v-collection",
+        "stage-73",
+        "stage-v-advanced-tutorial",
+        "stage-v-beginner-guide",
+        "stage-v-tips-and-tricks",
+        "stage-v-v2026",
+        "v-73-home-studio-setup",
+        "v-73-pros-and-cons",
+        "v-mac"
+      ],
+      "homepage": "https://gracegomes252.github.io/arturia-stage-73-v/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "jemurphy67/softube-tube-tech-pe-1c",
+      "gh_id": 1507871238,
+      "crawl_date": "2026-12-28",
+      "title": "softube-tube-tech-pe-1c",
+      "summary": "Shapes and colors program materials with tube saturation and passive EQ curves i…",
+      "github_url": "https://github.com/jemurphy67/softube-tube-tech-pe-1c",
+      "star": 441,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "amp-room",
+        "audio",
+        "audio-plugin",
+        "desktop",
+        "desktop-app",
+        "guitar",
+        "mixing",
+        "setup-softube-complete",
+        "softube-2026",
+        "softube-fet-compressor-mkii-studio",
+        "softube-tsar-1-reverb-sound-design",
+        "softube-tube-tech-pe",
+        "softube-tube-tech-smps-2b",
+        "softube-vintage-amp-room-tutorial",
+        "softube-weiss-eq1",
+        "softube-weiss-maximizer-tutorial",
+        "vst",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "homepage": "https://jemurphy67.github.io/softube-tube-tech-pe-1c/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "kuznetsovmegan/air-music-tech-vacuum-pro",
+      "gh_id": 1507830451,
+      "crawl_date": "2026-12-28",
+      "title": "air-music-tech-vacuum-pro",
+      "summary": "Air Music Tech Vacuum Pro is a vacuum tube synthesizer plugin for Windows DAWs.…",
+      "github_url": "https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "air-music-pro-2026",
+        "air-music-tech-vacuum",
+        "air-music-tech-vacuum-desktop",
+        "air-music-tech-vacuum-pc",
+        "air-music-tech-vacuum-review",
+        "air-music-tech-vacuum-tutorial",
+        "air-music-tech-vacuum-windows",
+        "air-music-tech-vacuum-windows-11",
+        "autonomous-quadcoptor",
+        "control-systems",
+        "data-integration",
+        "drones",
+        "elt",
+        "etl",
+        "mlops",
+        "pixhawk",
+        "tech-vacuum-pro-2026",
+        "wireless",
+        "workflow",
+        "workflow-orchestration"
+      ],
+      "homepage": "https://kuznetsovmegan.github.io/air-music-tech-vacuum-pro/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "dev-wind49/izotope-neutron-5",
+      "gh_id": 1507845643,
+      "crawl_date": "2026-12-28",
+      "title": "izotope-neutron-5",
+      "summary": "Mixes and masters multitrack audio with AI-assisted EQ, compression and unmaskin…",
+      "github_url": "https://github.com/dev-wind49/izotope-neutron-5",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alternative-to-neutron-5",
+        "beginner-neutron-5",
+        "guide-setup-izotope-neutron-5",
+        "how-to-install-neutron-5-windows",
+        "izotope",
+        "izotope-desktop",
+        "izotope-neutron-5",
+        "izotope-neutron-5-release",
+        "izotope-neutron-5-workflow-tips",
+        "izotope-ozone-advanced",
+        "izotope-stutter-edit-tutorial",
+        "izotope-trash-2-tutorial",
+        "izotope-windows",
+        "neutron-5-advanced-tutorial",
+        "neutron-5-for-pc",
+        "neutron-5-new-version",
+        "neutron-5-pros-and-cons",
+        "neutron-5-system-requirements",
+        "neutron-linux",
+        "neutron-midi-controller"
+      ],
+      "homepage": "https://dev-wind49.github.io/izotope-neutron-5/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "phamjie/klanghelm-dc1a",
+      "gh_id": 1507870704,
+      "crawl_date": "2026-12-28",
+      "title": "klanghelm-dc1a",
+      "summary": "Models compression and gentle levelling for mixing tasks with the Windows and Ma…",
+      "github_url": "https://github.com/Phamjie/klanghelm-dc1a",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alternative-to-klanghelm-dc1a",
+        "dc1a-2024",
+        "dc1a-beginner-guide",
+        "dc1a-complete",
+        "dc1a-desktop",
+        "dc1a-initial-setup",
+        "dc1a-linux",
+        "dc1a-pro",
+        "dc1a-release",
+        "dc1a-update",
+        "dc1a-workflow-tips",
+        "guide-setup-klanghelm-dc1a",
+        "install-klanghelm-dc1a",
+        "klanghelm-dc1a-course",
+        "klanghelm-dc1a-for-beginners",
+        "klanghelm-dc1a-system-requirements",
+        "klanghelm-dc1a-tutorials",
+        "klanghelm-installation-guide",
+        "klanghelm-linux",
+        "klanghelm-release"
+      ],
+      "homepage": "https://phamjie.github.io/klanghelm-dc1a/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "jtarasov78/baml-boundary",
+      "gh_id": 1507834700,
+      "crawl_date": "2026-12-28",
+      "title": "baml-boundary",
+      "summary": "Baml Boundary; digital rights and policy boundary tool for the Windows desktop;…",
+      "github_url": "https://github.com/Jtarasov78/baml-boundary",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "12-factor",
+        "12-factor-agents",
+        "alternative-to-baml-boundary",
+        "baml",
+        "baml-boundary",
+        "baml-boundary-advanced-tutorial",
+        "baml-boundary-basics",
+        "baml-boundary-installation-guide",
+        "baml-boundary-system-requirements",
+        "baml-boundary-tutorial",
+        "beginner-baml-boundary",
+        "dspy",
+        "graph-db",
+        "guardrails",
+        "kuzu",
+        "programming-language",
+        "rag",
+        "sorbet",
+        "structured-data",
+        "wpf"
+      ],
+      "homepage": "https://jtarasov78.github.io/baml-boundary/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "edwardevans59/audio-ease-speakerphone-2",
+      "gh_id": 1507834421,
+      "crawl_date": "2026-12-28",
+      "title": "audio-ease-speakerphone-2",
+      "summary": "Audio Ease Speakerphone 2; speaker and microphone emulation plugin for the Windo…",
+      "github_url": "https://github.com/edwardevans59/audio-ease-speakerphone-2",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio",
+        "audio-ease-speakerphone-2",
+        "audio-ease-speakerphone-2-basics",
+        "audio-ease-speakerphone-2-beginner-guide",
+        "audio-ease-speakerphone-2-course",
+        "audio-ease-speakerphone-2-desktop",
+        "audio-ease-speakerphone-2-for-beginners",
+        "audio-ease-speakerphone-2-review",
+        "audio-ease-speakerphone-2-tips",
+        "audio-ease-speakerphone-2-tutorial",
+        "audio-player",
+        "audio-processing",
+        "ease-speakerphone",
+        "epub",
+        "ffmpeg",
+        "midi",
+        "music",
+        "pytorch",
+        "speakerphone-2",
+        "speech"
+      ],
+      "homepage": "https://edwardevans59.github.io/audio-ease-speakerphone-2/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "chauhanfatih/cursor-project-rules",
+      "gh_id": 1507838439,
+      "crawl_date": "2026-12-28",
+      "title": "cursor-project-rules",
+      "summary": "Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping,…",
+      "github_url": "https://github.com/Chauhanfatih/cursor-project-rules",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "agent",
+        "beginner-cursor-project-rules",
+        "copilot",
+        "cursor",
+        "cursor-chinese-tutorial",
+        "cursor-pro",
+        "cursor-project-rules",
+        "cursor-project-rules-basics",
+        "cursor-project-rules-desktop",
+        "cursor-project-rules-pc",
+        "cursor-project-rules-review",
+        "cursor-project-rules-tutorial",
+        "cursor-project-rules-windows",
+        "cursor-rules",
+        "cursor-rules-alternative",
+        "cursor-rules-backend-api-platform",
+        "cursor-skills",
+        "cursor-tutorial",
+        "productivity",
+        "windsurf"
+      ],
+      "homepage": "https://chauhanfatih.github.io/cursor-project-rules/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "orlovbeatriz211/arize-phoenix",
+      "gh_id": 1507830519,
+      "crawl_date": "2026-12-28",
+      "title": "arize-phoenix",
+      "summary": "Arize Phoenix; open-source LLM observability and evaluation platform; trace coll…",
+      "github_url": "https://github.com/orlovbeatriz211/arize-phoenix",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "agent",
+        "alternative-to-arize-phoenix",
+        "arize",
+        "arize-phoenix",
+        "arize-phoenix-advanced-tutorial",
+        "arize-phoenix-basics",
+        "arize-phoenix-desktop",
+        "arize-phoenix-installation-guide",
+        "arize-phoenix-pc",
+        "arize-phoenix-review",
+        "arize-phoenix-system-requirements",
+        "arize-phoenix-tutorial",
+        "beginner-arize-phoenix",
+        "cache",
+        "codex",
+        "cursor",
+        "elixir",
+        "fastapi",
+        "gemini",
+        "phoenix"
+      ],
+      "homepage": "https://orlovbeatriz211.github.io/arize-phoenix/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:02"
+    },
+    {
+      "id": "latabozkurt08/soundtoys-primaltap",
+      "gh_id": 1507868557,
+      "crawl_date": "2026-12-28",
+      "title": "soundtoys-primaltap",
+      "summary": "Soundtoys Primaltap; modeled lo-fi delay plugin for Windows desktop; dual tap de…",
+      "github_url": "https://github.com/latabozkurt08/soundtoys-primaltap",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio-effects",
+        "audio-plugin",
+        "decapitator",
+        "desktop",
+        "soundtoys",
+        "soundtoys-devil-loc-deluxe-tutorial",
+        "soundtoys-for-mac",
+        "soundtoys-little-alterboy-tutorial",
+        "soundtoys-plugin-install-setup-windows",
+        "soundtoys-primaltap",
+        "soundtoys-primaltap-desktop",
+        "soundtoys-primaltap-pc",
+        "soundtoys-primaltap-review",
+        "soundtoys-primaltap-tutorial",
+        "soundtoys-primaltap-windows",
+        "soundtoys-tremolator-tutorial",
+        "soundtoys-windows",
+        "system",
+        "vst",
+        "windows-app"
+      ],
+      "homepage": "https://latabozkurt08.github.io/soundtoys-primaltap/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "deployrepolink1/arturia-rev-spring-636",
+      "gh_id": 1507833738,
+      "crawl_date": "2026-12-28",
+      "title": "arturia-rev-spring-636",
+      "summary": "Emulates vintage spring reverb and valve tone with adjustable decay, drive and w…",
+      "github_url": "https://github.com/deployrepolink1/arturia-rev-spring-636",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "analog",
+        "arturia",
+        "arturia-5",
+        "arturia-dx7-v-tutorial",
+        "arturia-dx7-v-windows-11",
+        "arturia-filter-mini-tutorial",
+        "arturia-keylab",
+        "arturia-pigments-6-tutorial",
+        "arturia-pigments-windows-installation",
+        "arturia-prophet-v-tutorial",
+        "audio-plugin",
+        "bitwig",
+        "linux",
+        "midi",
+        "osc",
+        "rev-spring",
+        "setup-arturia-v-collection",
+        "spring-636",
+        "synthesizer",
+        "vst"
+      ],
+      "homepage": "https://deployrepolink1.github.io/arturia-rev-spring-636/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "bearplus03/fabfilter-one-3",
+      "gh_id": 1507840573,
+      "crawl_date": "2026-12-28",
+      "title": "fabfilter-one-3",
+      "summary": "Sculpts and filters synth tones with resonant lowpass shaping and envelope modul…",
+      "github_url": "https://github.com/bearplus03/fabfilter-one-3",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio-plugin",
+        "eq",
+        "equalizer",
+        "fabfilter-linux",
+        "fabfilter-one-3-tutorial-for-beginners",
+        "fabfilter-one-3-workflow-tips",
+        "fabfilter-pro-bundle",
+        "fabfilter-q3-38-software",
+        "fabfilter-timeless",
+        "fabfilter-timeless-free",
+        "fabfilter-total-bundle-2026",
+        "guide-setup-fabfilter",
+        "how-to-install-fabfilter",
+        "macos",
+        "mastering",
+        "mixing",
+        "one-3-basics",
+        "pro-q3",
+        "vst",
+        "vst-plugin"
+      ],
+      "homepage": "https://bearplus03.github.io/fabfilter-one-3/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "cliopentree/softube-vca-compressor",
+      "gh_id": 1507863919,
+      "crawl_date": "2026-12-28",
+      "title": "softube-vca-compressor",
+      "summary": "Softube VCA Compressor is a compressor plugin for mixing and mastering on Window…",
+      "github_url": "https://github.com/cliopentree/softube-vca-compressor",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "amp",
+        "audio",
+        "audio-plugin",
+        "desktop",
+        "desktop-app",
+        "mixing",
+        "setup-softube-complete",
+        "softube",
+        "softube-bundle-install-setup-windows-2026",
+        "softube-collection-2026",
+        "softube-plugins",
+        "softube-plugins-install-setup-windows-2026",
+        "softube-tsar-1-reverb-sound-design",
+        "softube-vca-compressor",
+        "softube-vca-compressor-tutorial",
+        "vst",
+        "vst3",
+        "weiss-schwarz",
+        "windows-10",
+        "windows-app"
+      ],
+      "homepage": "https://cliopentree.github.io/softube-vca-compressor/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "kilickrishna/ik-multimedia-modo-bass-2",
+      "gh_id": 1507843791,
+      "crawl_date": "2026-12-28",
+      "title": "ik-multimedia-modo-bass-2",
+      "summary": "IK Multimedia Modo Bass 2 delivers physical-modeling electric bass for Windows u…",
+      "github_url": "https://github.com/kilickrishna/ik-multimedia-modo-bass-2",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alternative-to-bass-2",
+        "bass-2-32-bit",
+        "bass-2-setup-guide",
+        "bass-2-v2026",
+        "bass-2-workflow-tips",
+        "beginner-bass-2",
+        "how-to-install-modo-bass",
+        "ik-multimedia-installation-guide",
+        "ik-multimedia-modo-bass-basics",
+        "ik-multimedia-release",
+        "ik-multimedia-tutorial-for-beginners",
+        "modo-bass-advanced-tutorial",
+        "modo-bass-beginner-guide",
+        "modo-bass-home-studio-setup",
+        "modo-bass-new-version",
+        "modo-bass-system-requirements",
+        "modo-bass-tips-and-tricks",
+        "modo-bass-v2026",
+        "multimedia",
+        "multimedia-converters"
+      ],
+      "homepage": "https://kilickrishna.github.io/ik-multimedia-modo-bass-2/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "islato/arturia-flanger-bl-20",
+      "gh_id": 1507832245,
+      "crawl_date": "2026-12-28",
+      "title": "arturia-flanger-bl-20",
+      "summary": "Arturia Flanger Bl 20; dual-mode flanger effect plugin for Windows desktop; thru…",
+      "github_url": "https://github.com/islato/arturia-flanger-bl-20",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "analog",
+        "arturia",
+        "arturia-5",
+        "arturia-dx7-v-tutorial",
+        "arturia-dx7-v-windows-11",
+        "arturia-filter-mini-tutorial",
+        "arturia-keylab",
+        "arturia-pigments-6-tutorial",
+        "arturia-pigments-windows-installation",
+        "arturia-prophet-v-tutorial",
+        "audio-plugin",
+        "bitwig",
+        "bl-20",
+        "controller",
+        "flanger-bl",
+        "midi",
+        "osc",
+        "setup-arturia-v-collection",
+        "synthesizer",
+        "vst"
+      ],
+      "homepage": "https://islato.github.io/arturia-flanger-bl-20/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "kevincarter5229/claude-code-hooks",
+      "gh_id": 1507837104,
+      "crawl_date": "2026-12-28",
+      "title": "claude-code-hooks",
+      "summary": "Intercepts Claude Code lifecycle events to run shell commands on edits, tool cal…",
+      "github_url": "https://github.com/kevincarter5229/claude-code-hooks",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "agentic-workflow",
+        "claude-code-guide",
+        "claude-code-hooks",
+        "claude-code-hooks-desktop",
+        "claude-code-hooks-for-pc",
+        "claude-code-hooks-pc",
+        "claude-code-hooks-review",
+        "claude-code-hooks-tutorial",
+        "claude-code-hooks-win-11",
+        "claude-code-hooks-windows",
+        "claude-code-hooks-windows-11",
+        "claude-code-plugin",
+        "claude-code-plugins-marketplace",
+        "claude-code-tutorial",
+        "claude-desktop",
+        "claudecode-config",
+        "code-hooks",
+        "code-review",
+        "developer-tools",
+        "tutorial"
+      ],
+      "homepage": "https://kevincarter5229.github.io/claude-code-hooks/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs",
+      "gh_id": 1507876151,
+      "crawl_date": "2026-12-28",
+      "title": "plugin-alliance-brainworx-bx-console-neve-vxs",
+      "summary": "Processes and sums audio through virtual console channel strips and analog-model…",
+      "github_url": "https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Android"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alliance-brainworx",
+        "alliance-brainworx-bx-console",
+        "alliance-brainworx-bx-console-review",
+        "alliance-brainworx-bx-console-tutorial",
+        "android",
+        "audio-plugins",
+        "brainworx-bx",
+        "deepseek-harness",
+        "dsh-plugin",
+        "eslint",
+        "install-guide",
+        "paper",
+        "plugin",
+        "plugin-alliance-bundle",
+        "plugin-alliance-guide",
+        "plugin-alliance-guide-app",
+        "plugin-alliance-guide-desktop-tool",
+        "plugin-alliance-guide-windows-tool",
+        "plugin-desktop",
+        "spigot-plugin"
+      ],
+      "homepage": "https://putraev6283.github.io/plugin-alliance-brainworx-bx-console-neve-vxs/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "farai64/waves-primary-source-expander",
+      "gh_id": 1507860955,
+      "crawl_date": "2026-12-28",
+      "title": "waves-primary-source-expander",
+      "summary": "Expands mono, stereo, mono-to-stereo and adaptive primary sources across the Win…",
+      "github_url": "https://github.com/farai64/waves-primary-source-expander",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "awesome-list",
+        "beginner-waves-primary-source-expander",
+        "cryptography",
+        "linux-perf",
+        "music",
+        "polynomial-systems",
+        "primary-source",
+        "setup-waves-primary-source-expander",
+        "source-expander",
+        "waves",
+        "waves-primary",
+        "waves-primary-source-expander",
+        "waves-primary-source-expander-basics",
+        "waves-primary-source-expander-install",
+        "waves-primary-source-expander-review",
+        "waves-primary-source-expander-tutorial",
+        "waveshare",
+        "web-audio",
+        "wuthering-waves",
+        "wuthering-waves-hack"
+      ],
+      "homepage": "https://farai64.github.io/waves-primary-source-expander/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "commitsoft435/pieces-os",
+      "gh_id": 1507880728,
+      "crawl_date": "2026-12-28",
+      "title": "pieces-os",
+      "summary": "Pieces OS, used by developers to hold local work context, runs as a Windows comp…",
+      "github_url": "https://github.com/commitsoft435/pieces-os",
+      "star": 440,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "animation",
+        "book",
+        "ios",
+        "opengl",
+        "operating-system",
+        "os",
+        "ostep",
+        "pieces",
+        "pieces-os",
+        "pieces-os-advanced-tutorial",
+        "pieces-os-basics",
+        "pieces-os-for-beginners",
+        "pieces-os-new-version",
+        "pieces-os-setup-guide",
+        "pieces-os-tutorial",
+        "pieces-os-workflow-tips",
+        "research",
+        "snapshots",
+        "uikit",
+        "yalantis"
+      ],
+      "homepage": "https://commitsoft435.github.io/pieces-os/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "gusmend571/waves-morphoder",
+      "gh_id": 1507880586,
+      "crawl_date": "2026-12-28",
+      "title": "waves-morphoder",
+      "summary": "Waves Morphoder is a vocoder and morphing audio plugin for Windows DAWs. Support…",
+      "github_url": "https://github.com/gusmend571/waves-morphoder",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alternative-to-waves-morphoder",
+        "audio",
+        "beginner-waves-morphoder",
+        "cryptography",
+        "decentralized-applications",
+        "epaper",
+        "music",
+        "smart-contracts",
+        "sound-waves",
+        "waves",
+        "waves-morphoder-advanced-tutorial",
+        "waves-morphoder-basics",
+        "waves-morphoder-installation-guide",
+        "waves-morphoder-system-requirements",
+        "waveshare",
+        "wavespeed",
+        "web-audio",
+        "wuthering-waves",
+        "wuthering-waves-hack",
+        "wuwa"
+      ],
+      "homepage": "https://gusmend571.github.io/waves-morphoder/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "realteam924/tokyo-dawn-labs-tdr-kotelnikov",
+      "gh_id": 1507882288,
+      "crawl_date": "2026-12-28",
+      "title": "tokyo-dawn-labs-tdr-kotelnikov",
+      "summary": "For mastering engineers, Tokyo Dawn Labs TDR Kotelnikov is the Windows dynamics…",
+      "github_url": "https://github.com/Realteam924/tokyo-dawn-labs-tdr-kotelnikov",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alternative-to-tdr-kotelnikov",
+        "alternative-to-tokyo-dawn",
+        "guide-setup-tokyo-dawn",
+        "install-tokyo-dawn",
+        "tdr-kotelnikov-advanced-tutorial",
+        "tdr-kotelnikov-basics",
+        "tdr-kotelnikov-for-pc",
+        "tdr-kotelnikov-home-studio-setup",
+        "tdr-kotelnikov-installation-guide",
+        "tdr-kotelnikov-new-version",
+        "tdr-kotelnikov-ultimate",
+        "tdr-kotelnikov-workflow-tips",
+        "tokyo",
+        "tokyo-dawn-for-pc",
+        "tokyo-dawn-labs-tdr",
+        "tokyo-dawn-system-requirements",
+        "tokyo-dawn-tutorial-for-beginners",
+        "tokyo-dawn-win-11",
+        "tokyo-dawn-workflow-tips",
+        "tokyo-night"
+      ],
+      "homepage": "https://realteam924.github.io/tokyo-dawn-labs-tdr-kotelnikov/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "egormishra2004/waves-ssl-g-master-buss-compressor",
+      "gh_id": 1507880380,
+      "crawl_date": "2026-12-28",
+      "title": "waves-ssl-g-master-buss-compressor",
+      "summary": "Waves SSL G Master Buss Compressor is a bus compressor plugin that glues mixes t…",
+      "github_url": "https://github.com/egormishra2004/waves-ssl-g-master-buss-compressor",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "16k",
+        "audio",
+        "certificate",
+        "cryptography",
+        "ffmpeg",
+        "g-master",
+        "gsy",
+        "music",
+        "sm3",
+        "ssl-g",
+        "tls",
+        "videocache",
+        "waves",
+        "waves-plugins",
+        "waves-ssl-bundle-installer",
+        "waves-ssl-bundle-portable",
+        "waves-ssl-g-master",
+        "waves-ssl-g-master-tutorial",
+        "waveshare",
+        "wuthering-waves"
+      ],
+      "homepage": "https://egormishra2004.github.io/waves-ssl-g-master-buss-compressor/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "gnunes39/softube-tube-tech-cl-1b",
+      "gh_id": 1507860874,
+      "crawl_date": "2026-12-28",
+      "title": "softube-tube-tech-cl-1b",
+      "summary": "Softube Tube-Tech CL 1B is an emulation of the classic optical tube compressor t…",
+      "github_url": "https://github.com/Gnunes39/softube-tube-tech-cl-1b",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio",
+        "audio-plugin",
+        "bundle",
+        "desktop-app",
+        "guitar",
+        "mixing",
+        "setup-softube-complete",
+        "softube-2026",
+        "softube-fet-compressor-mkii-studio",
+        "softube-plugins-install-setup-windows-2026",
+        "softube-summit-audio-tla-100a",
+        "softube-tsar-1-reverb-tutorial",
+        "softube-tube-tech-cl",
+        "softube-tube-tech-smps-2b",
+        "softube-vintage-amp-room-tutorial",
+        "softube-weiss-maximizer",
+        "vst",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "homepage": "https://gnunes39.github.io/softube-tube-tech-cl-1b/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "lu-kartik/eventide-h3000-band-delays",
+      "gh_id": 1507838915,
+      "crawl_date": "2026-12-28",
+      "title": "eventide-h3000-band-delays",
+      "summary": "For mixing and mastering engineers, Eventide H3000 Band Delays splits a signal i…",
+      "github_url": "https://github.com/lu-kartik/eventide-h3000-band-delays",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio-effects",
+        "audio-plugin",
+        "band-delays",
+        "beginner-eventide-h3000-band-delays",
+        "event-sourcing",
+        "eventide",
+        "eventide-h9-demo",
+        "eventide-h9-portable",
+        "eventide-h9-review",
+        "eventide-h9-tutorial",
+        "eventide-h9-windows",
+        "eventide-instant-phaser-mk-ii-mastering",
+        "eventide-reverb-install-setup-windows-2026",
+        "h3000-band",
+        "midi",
+        "midi-controller",
+        "reverb",
+        "tutorial",
+        "vst",
+        "windows-11"
+      ],
+      "homepage": "https://lu-kartik.github.io/eventide-h3000-band-delays/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "oksanaworks23/izotope-rx-11-standard",
+      "gh_id": 1507881137,
+      "crawl_date": "2026-12-28",
+      "title": "izotope-rx-11-standard",
+      "summary": "iZotope RX 11 Standard is audio repair software for music and post production th…",
+      "github_url": "https://github.com/oksanaworks23/izotope-rx-11-standard",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "audio-production",
+        "dialogue-cleanup",
+        "hackintosh",
+        "how-to-install-rx",
+        "instrument-plugins",
+        "izotope",
+        "izotope-desktop",
+        "izotope-ozone-advanced",
+        "izotope-rx",
+        "izotope-rx-11",
+        "izotope-rx-11-review",
+        "izotope-rx-11-tutorial",
+        "izotope-rx-audio",
+        "izotope-rx-audio-editor-pro",
+        "izotope-windows",
+        "mastering-tools",
+        "midi-tools",
+        "mixing-console",
+        "post-audio-2026",
+        "windows-10"
+      ],
+      "homepage": "https://oksanaworks23.github.io/izotope-rx-11-standard/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "jyotisidorov/haystack-ai",
+      "gh_id": 1507842707,
+      "crawl_date": "2026-12-28",
+      "title": "haystack-ai",
+      "summary": "Haystack AI is a desktop search tool that indexes your local documents and email…",
+      "github_url": "https://github.com/jyotisidorov/haystack-ai",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "agent-framework",
+        "api",
+        "findmy",
+        "genai",
+        "haystack",
+        "haystack-ai",
+        "haystack-ai-desktop",
+        "haystack-ai-pc",
+        "haystack-ai-plugin",
+        "haystack-ai-pro",
+        "haystack-ai-review",
+        "haystack-ai-tutorial",
+        "haystack-ai-windows",
+        "haystack-ai-windows-11",
+        "information-retrieval",
+        "langchain",
+        "llms",
+        "nlp",
+        "rag",
+        "semantic-search"
+      ],
+      "homepage": "https://jyotisidorov.github.io/haystack-ai/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "haroldmikhailov63/kv331-synthmaster-2",
+      "gh_id": 1507872869,
+      "crawl_date": "2026-12-28",
+      "title": "kv331-synthmaster-2",
+      "summary": "Synthesizes wavetable, virtual analog and FM sounds with dual oscillators and la…",
+      "github_url": "https://github.com/Haroldmikhailov63/kv331-synthmaster-2",
+      "star": 439,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Rust",
+      "open_issues": 0,
+      "forks": 0,
+      "topics": [
+        "alternative-to-kv331-synthmaster-2",
+        "guide-setup-kv331-synthmaster-2",
+        "how-to-install-synthmaster-2-windows",
+        "kv331-config",
+        "kv331-installer",
+        "kv331-mac",
+        "kv331-midi-controller",
+        "kv331-synthmaster-2",
+        "kv331-synthmaster-2-for-beginners",
+        "kv331-synthmaster-2-tutorials",
+        "kv331-synthmaster-2-workflow-tips",
+        "kv331-synthmaster-3-windows",
+        "synthmaster-2-beginner-guide",
+        "synthmaster-2-for-pc",
+        "synthmaster-2-home-studio-setup",
+        "synthmaster-2-installer",
+        "synthmaster-2-portable",
+        "synthmaster-2-release",
+        "synthmaster-2-system-requirements",
+        "synthmaster-2-ultimate"
+      ],
+      "homepage": "https://haroldmikhailov63.github.io/kv331-synthmaster-2/",
+      "repo_created": "2026-12-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:05"
+    },
+    {
+      "id": "vladelaina/bongocat",
+      "gh_id": 1343167809,
+      "crawl_date": "2026-12-28",
+      "title": "BongoCat",
+      "summary": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!…",
+      "github_url": "https://github.com/vladelaina/BongoCat",
+      "star": 4374,
+      "last_commit": "2026-11-21",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "C",
+      "open_issues": 66,
+      "forks": 129,
+      "topics": [
+        "bongo-cat",
+        "bongocat",
+        "c",
+        "opengl",
+        "pet-project",
+        "sdl3"
+      ],
+      "homepage": "https://bongocat.pet",
+      "repo_created": "2026-08-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:20",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "opentabletdriver/opentabletdriver",
+      "gh_id": 211763756,
+      "crawl_date": "2026-12-28",
+      "title": "OpenTabletDriver",
+      "summary": "Open source, cross-platform, user-mode tablet driver",
+      "github_url": "https://github.com/OpenTabletDriver/OpenTabletDriver",
+      "star": 4367,
+      "last_commit": "2026-12-23",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "LGPL-3.0",
+      "language": "C#",
+      "open_issues": 543,
+      "forks": 605,
+      "topics": [
+        "cross-platform",
+        "csharp",
+        "dotnet-core",
+        "driver",
+        "userspace-driver"
+      ],
+      "homepage": "https://opentabletdriver.net/",
+      "repo_created": "2019-09-30",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:20",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "tokisangames/terrain3d",
+      "gh_id": 591945410,
+      "crawl_date": "2026-12-28",
+      "title": "Terrain3D",
+      "summary": "A high performance, editable terrain system for Godot 4.",
+      "github_url": "https://github.com/TokisanGames/Terrain3D",
+      "star": 5634,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "游戏"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "C++",
+      "open_issues": 96,
+      "forks": 528,
+      "topics": [
+        "game-development",
+        "gamedev",
+        "gamedev-tool",
+        "gamedevelopment",
+        "godot",
+        "godot-addons",
+        "godot-engine",
+        "godot-plugin",
+        "godot4",
+        "heightmap",
+        "heightmap-terrain",
+        "terrain",
+        "terrain-editing",
+        "terrain-visualization"
+      ],
+      "homepage": "",
+      "repo_created": "2023-01-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:21",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "razeencheng/iosbackup",
+      "gh_id": 1352937826,
+      "crawl_date": "2026-12-28",
+      "title": "iosbackup",
+      "summary": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, sch…",
+      "github_url": "https://github.com/razeencheng/iosbackup",
+      "star": 816,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "NAS存储"
+      ],
+      "platform_tags": [
+        "macOS",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "open_issues": 7,
+      "forks": 84,
+      "topics": [
+        "backup",
+        "ios",
+        "nas",
+        "security",
+        "synology",
+        "wifi"
+      ],
+      "homepage": "https://iosbackup.isw.app",
+      "repo_created": "2026-08-31",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:21",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "ciao1019/kestray",
+      "gh_id": 1501659438,
+      "crawl_date": "2026-12-28",
+      "title": "kestray",
+      "summary": "Local desktop full-text search software",
+      "github_url": "https://github.com/Ciao1019/kestray",
+      "star": 184,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "open_issues": 1,
+      "forks": 4,
+      "topics": [],
+      "homepage": "https://kestray.wl.do/",
+      "repo_created": "2026-12-18",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:21",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "291-group/lan-orangutan",
+      "gh_id": 1124708744,
+      "crawl_date": "2026-12-28",
+      "title": "LAN-Orangutan",
+      "summary": "LAN-Orangutan is a self-hosted network discovery tool. Find every device on your…",
+      "github_url": "https://github.com/291-Group/LAN-Orangutan",
+      "star": 1245,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "系统工具"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Go",
+      "open_issues": 2,
+      "forks": 69,
+      "topics": [
+        "cli",
+        "device-discovery",
+        "golang",
+        "homelab",
+        "internet-of-things",
+        "lan",
+        "network-discovery",
+        "network-monitoring",
+        "network-monitoring-tool",
+        "network-scanner",
+        "networking",
+        "nmap",
+        "security",
+        "self-hosted",
+        "selfhosted",
+        "tailscale",
+        "tailscale-network",
+        "web-dashboard"
+      ],
+      "homepage": "https://LANOrangutan.com",
+      "repo_created": "2025-12-29",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:22",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "abhinavxd/libredesk",
+      "gh_id": 799527113,
+      "crawl_date": "2026-12-28",
+      "title": "libredesk",
+      "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight…",
+      "github_url": "https://github.com/abhinavxd/libredesk",
+      "star": 5778,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "open_issues": 130,
+      "forks": 549,
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
+      ],
+      "homepage": "https://libredesk.io",
+      "repo_created": "2024-05-12",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:22",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "rain-kl/openflare",
+      "gh_id": 1176984194,
+      "crawl_date": "2026-12-28",
+      "title": "OpenFlare",
+      "summary": "Lightweight, Secure, High-Performance. Build Your Own Self-Hosted CDN.",
+      "github_url": "https://github.com/Rain-kl/OpenFlare",
+      "star": 329,
+      "last_commit": "2026-12-28",
+      "category_tags": [
+        "逆向开发"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "open_issues": 5,
+      "forks": 81,
+      "topics": [
+        "cdn",
+        "edge-computing",
+        "network",
+        "reverse-proxy",
+        "security",
+        "tunnel",
+        "turnstile",
+        "waf"
+      ],
+      "homepage": "https://openflare.cc",
+      "repo_created": "2026-03-09",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:23",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "nyblnet/bento",
+      "gh_id": 1304207622,
+      "crawl_date": "2026-12-28",
+      "title": "bento",
+      "summary": "Bento, the office suite that fits in a file",
+      "github_url": "https://github.com/nyblnet/bento",
+      "star": 5821,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 85,
+      "forks": 405,
+      "topics": [
+        "mit-license",
+        "office",
+        "office-365",
+        "office-suite",
+        "office-tools",
+        "office365",
+        "open-source",
+        "powerpoint",
+        "self-hosted",
+        "single-page-app",
+        "slides",
+        "slideshare",
+        "slideshow",
+        "slideshow-gallery",
+        "slideshow-maker",
+        "slideshows"
+      ],
+      "homepage": "https://bento.page",
+      "repo_created": "2026-07-17",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:23",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "greensock/gsap",
+      "gh_id": 5905330,
+      "crawl_date": "2026-12-28",
+      "title": "GSAP",
+      "summary": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for a…",
+      "github_url": "https://github.com/greensock/GSAP",
+      "star": 33180,
+      "last_commit": "2026-11-04",
+      "category_tags": [
+        "设计"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "",
+      "language": "JavaScript",
+      "open_issues": 12,
+      "forks": 2708,
+      "topics": [
+        "animation",
+        "canvas",
+        "gsap",
+        "javascript",
+        "javascript-library",
+        "react",
+        "scroll",
+        "scrolltrigger",
+        "spring",
+        "svg",
+        "web-animations"
+      ],
+      "homepage": "https://gsap.com",
+      "repo_created": "2012-09-21",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:23",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "132465798a/zx-study",
+      "gh_id": 1427599120,
+      "crawl_date": "2026-12-28",
+      "title": "zx-study",
+      "summary": "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语…",
+      "github_url": "https://github.com/132465798a/zx-study",
+      "star": 721,
+      "last_commit": "2026-10-23",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Web",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 2,
+      "forks": 152,
+      "topics": [
+        "desktop-app",
+        "education",
+        "electron",
+        "primary-school",
+        "sqlite",
+        "typescript",
+        "vue3"
+      ],
+      "homepage": "",
+      "repo_created": "2026-10-20",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:24",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "realidkroo/mochy-music",
+      "gh_id": 1270126592,
+      "crawl_date": "2026-12-28",
+      "title": "Mochy-Music",
+      "summary": "A modern, cool, sleek music player. made with <3",
+      "github_url": "https://github.com/realidkroo/Mochy-Music",
+      "star": 11569,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "Kotlin",
+      "open_issues": 299,
+      "forks": 400,
+      "topics": [
+        "music",
+        "music-player",
+        "player",
+        "player-video",
+        "players"
+      ],
+      "homepage": "https://mochy.fun/",
+      "repo_created": "2026-06-15",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:24",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "babybuddy/babybuddy",
+      "gh_id": 107898477,
+      "crawl_date": "2026-12-28",
+      "title": "babybuddy",
+      "summary": "A :baby: buddy to help caregivers track sleep, feedings, diaper changes, tummy t…",
+      "github_url": "https://github.com/babybuddy/babybuddy",
+      "star": 2988,
+      "last_commit": "2026-12-22",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "BSD-2-Clause",
+      "language": "Python",
+      "open_issues": 161,
+      "forks": 444,
+      "topics": [
+        "baby",
+        "dashboard",
+        "django",
+        "parenting",
+        "parents",
+        "python",
+        "self-hosted",
+        "tracker"
+      ],
+      "homepage": "http://docs.baby-buddy.net/",
+      "repo_created": "2017-10-22",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:24",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "maziggy/bambuddy",
+      "gh_id": 1105867170,
+      "crawl_date": "2026-12-28",
+      "title": "bambuddy",
+      "summary": "Your Bambu Lab. No Cloud. Your Rules.  Self-hosted command center for Bambu Lab…",
+      "github_url": "https://github.com/maziggy/bambuddy",
+      "star": 3644,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "open_issues": 312,
+      "forks": 609,
+      "topics": [
+        "3d-printer",
+        "3d-printing",
+        "3dprinting",
+        "3mf-files",
+        "bambu",
+        "bambu-lab",
+        "bambu-studio",
+        "bambulab",
+        "filament",
+        "filamentadmin",
+        "gcode",
+        "self-hosted",
+        "selfhosted"
+      ],
+      "homepage": "http://bambuddy.cool/",
+      "repo_created": "2025-11-28",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:25",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "yanggoumao2/paperscroll",
+      "gh_id": 1473495906,
+      "crawl_date": "2026-12-28",
+      "title": "paperscroll",
+      "summary": "Scroll new papers like short videos: arXiv, bioRxiv and top venues in a private,…",
+      "github_url": "https://github.com/yanggoumao2/paperscroll",
+      "star": 145,
+      "last_commit": "2026-12-14",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "macOS",
+        "Android",
+        "Linux"
+      ],
+      "is_hidden": false,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "open_issues": 1,
+      "forks": 5,
+      "topics": [
+        "android",
+        "arxiv",
+        "capacitor",
+        "fastapi",
+        "paper-reading",
+        "recommender-system",
+        "research-tools",
+        "self-hosted"
+      ],
+      "homepage": "",
+      "repo_created": "2026-11-26",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:25",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "dayuanjiang/pecofence",
+      "gh_id": 1368167244,
+      "crawl_date": "2026-12-28",
+      "title": "PecoFence",
+      "summary": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fen…",
+      "github_url": "https://github.com/DayuanJiang/PecoFence",
+      "star": 2175,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "Windows"
+      ],
+      "is_hidden": false,
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "open_issues": 17,
+      "forks": 140,
+      "topics": [
+        "desktop",
+        "desktop-organizer",
+        "direct2d",
+        "fences",
+        "productivity",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "homepage": "https://pecofence.jiang.jp",
+      "repo_created": "2026-09-13",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:25",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "wrong-nebula/sculta",
+      "gh_id": 1481116531,
+      "crawl_date": "2026-12-28",
+      "title": "sculta",
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative…",
+      "github_url": "https://github.com/wrong-nebula/sculta",
+      "star": 40399,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "open_issues": 271,
+      "forks": 3111,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "homepage": "",
+      "repo_created": "2026-12-02",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:26",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "leonxlnx/cinetic",
+      "gh_id": 1393935935,
+      "crawl_date": "2026-12-28",
+      "title": "cinetic",
+      "summary": "Cinematic launch films and motion design from code, directed by your coding agen…",
+      "github_url": "https://github.com/Leonxlnx/cinetic",
+      "star": 14405,
+      "last_commit": "2026-12-26",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "TypeScript",
+      "open_issues": 73,
+      "forks": 906,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "homepage": "",
+      "repo_created": "2026-09-28",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:26",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "blader/humanizer",
+      "gh_id": 1136666433,
+      "crawl_date": "2026-12-28",
+      "title": "humanizer",
+      "summary": "Agent skill that removes signs of AI-generated writing from text",
+      "github_url": "https://github.com/blader/humanizer",
+      "star": 85002,
+      "last_commit": "2026-12-24",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "MIT",
+      "language": "Python",
+      "open_issues": 18,
+      "forks": 6788,
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "humanize-ai-text",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "writing-tools"
+      ],
+      "homepage": "https://skills.sh/blader/humanizer",
+      "repo_created": "2026-01-18",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:27",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "img2threejs/img2threejs",
+      "gh_id": 1301140808,
+      "crawl_date": "2026-12-28",
+      "title": "img2threejs",
+      "summary": "Rebuild the object in a reference image as a code-only, procedural, quality-gate…",
+      "github_url": "https://github.com/img2threejs/img2threejs",
+      "star": 23953,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "open_issues": 131,
+      "forks": 2045,
+      "topics": [
+        "3d",
+        "ai-agents",
+        "claude-code",
+        "computer-graphics",
+        "generative",
+        "image-to-3d",
+        "procedural-generation",
+        "threejs",
+        "typescript",
+        "webgl"
+      ],
+      "homepage": "https://img2threejs.io",
+      "repo_created": "2026-07-15",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:27",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "heydamir/unslop",
+      "gh_id": 1438623288,
+      "crawl_date": "2026-12-28",
+      "title": "unslop",
+      "summary": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "github_url": "https://github.com/heydamir/unslop",
+      "star": 34404,
+      "last_commit": "2026-12-26",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "CC-BY-4.0",
+      "language": "JavaScript",
+      "open_issues": 7,
+      "forks": 2327,
+      "topics": [],
+      "homepage": "",
+      "repo_created": "2026-10-29",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:27",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "sw33tlie/macshot",
+      "gh_id": 1179087934,
+      "crawl_date": "2026-12-28",
+      "title": "macshot",
+      "summary": "Feature-packed native macOS screenshot & recording tool: annotate, auto-redact P…",
+      "github_url": "https://github.com/sw33tLie/macshot",
+      "star": 4674,
+      "last_commit": "2026-12-20",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "macOS",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "Swift",
+      "open_issues": 198,
+      "forks": 341,
+      "topics": [],
+      "homepage": "https://macshot.io",
+      "repo_created": "2026-03-11",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:28",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "palmier-io/palmier-pro",
+      "gh_id": 1203468533,
+      "crawl_date": "2026-12-28",
+      "title": "palmier-pro",
+      "summary": "macOS video editor built for AI",
+      "github_url": "https://github.com/palmier-io/palmier-pro",
+      "star": 14897,
+      "last_commit": "2026-12-22",
+      "category_tags": [
+        "影音播放器"
+      ],
+      "platform_tags": [
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "Swift",
+      "open_issues": 108,
+      "forks": 1173,
+      "topics": [
+        "ai-video",
+        "claude",
+        "macos",
+        "mcp",
+        "seedance2",
+        "swift",
+        "video-editor"
+      ],
+      "homepage": "https://palmier.io",
+      "repo_created": "2026-04-07",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:28",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "lingyired/status-trio",
+      "gh_id": 1367294837,
+      "crawl_date": "2026-12-28",
+      "title": "status-trio",
+      "summary": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into o…",
+      "github_url": "https://github.com/lingyired/status-trio",
+      "star": 2585,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "设计"
+      ],
+      "platform_tags": [
+        "macOS"
+      ],
+      "is_hidden": false,
+      "license": "Apache-2.0",
+      "language": "Swift",
+      "open_issues": 40,
+      "forks": 141,
+      "topics": [
+        "appkit",
+        "battery",
+        "dock",
+        "duobar",
+        "iphone-duo",
+        "macos",
+        "macos-app",
+        "menu-bar",
+        "menubar",
+        "menubar-app",
+        "status-bar",
+        "statusbar",
+        "swift",
+        "swiftui",
+        "three-in-one",
+        "utility",
+        "volume",
+        "wifi"
+      ],
+      "homepage": "https://statustrio.lingai.net/",
+      "repo_created": "2026-09-12",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:28",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "google/gnm",
+      "gh_id": 1189671154,
+      "crawl_date": "2026-12-28",
+      "title": "GNM",
+      "summary": "An open ecosystem of parametric human models and perception stacks, starting wit…",
+      "github_url": "https://github.com/google/GNM",
+      "star": 10602,
+      "last_commit": "2026-12-21",
+      "category_tags": [
+        "效率工具"
+      ],
+      "platform_tags": [
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "open_issues": 79,
+      "forks": 980,
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "homepage": "https://google.github.io/GNM/",
+      "repo_created": "2026-03-23",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:29",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "nvidia/noca",
+      "gh_id": 1308157901,
+      "crawl_date": "2026-12-28",
+      "title": "NOCA",
+      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, bro…",
+      "github_url": "https://github.com/NVIDIA/NOCA",
+      "star": 13664,
+      "last_commit": "2026-12-23",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "macOS",
+        "Web"
+      ],
+      "is_hidden": false,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "open_issues": 126,
+      "forks": 1214,
+      "topics": [],
+      "homepage": "https://docs.nvidia.com/noca/docs/overview",
+      "repo_created": "2026-07-21",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:29",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "ethanyoq/pagekin",
+      "gh_id": 1275436512,
+      "crawl_date": "2026-12-28",
+      "title": "Pagekin",
+      "summary": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software…",
+      "github_url": "https://github.com/EthanYoQ/Pagekin",
+      "star": 3600,
+      "last_commit": "2026-12-28",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Windows",
+        "macOS",
+        "Web",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "GPL-3.0",
+      "language": "TypeScript",
+      "open_issues": 3,
+      "forks": 438,
+      "topics": [
+        "ai-novel",
+        "ai-writing",
+        "ai-writing-assistant",
+        "chinese",
+        "creative-writing",
+        "deepseek",
+        "desktop-app",
+        "electron",
+        "fiction-writing",
+        "local-first",
+        "long-form-fiction",
+        "novel-writing",
+        "novel-writing-software",
+        "ollama",
+        "openai",
+        "pagekin",
+        "webnovel",
+        "worldbuilding",
+        "writing-software",
+        "writing-tools"
+      ],
+      "homepage": "https://www.orz.md/ai-novel-writer/",
+      "repo_created": "2026-06-20",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:29",
+      "from_hellogithub": 129
+    },
+    {
+      "id": "ccch1mneyyy/dsh-go",
+      "gh_id": 1432967563,
+      "crawl_date": "2026-12-28",
+      "title": "dsh-Go",
+      "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电…",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "star": 81834,
+      "last_commit": "2026-12-27",
+      "category_tags": [
+        "AI&Agent"
+      ],
+      "platform_tags": [
+        "Android",
+        "跨平台"
+      ],
+      "is_hidden": false,
+      "license": "AGPL-3.0",
+      "language": "Dart",
+      "open_issues": 2189,
+      "forks": 3405,
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "homepage": "go.chimneys.ai",
+      "repo_created": "2026-10-25",
+      "is_archived": false,
+      "created_at": "2026-12-28 09:09:30",
+      "from_hellogithub": 129
     }
   ],
   "meta": {
-    "updated_at": "2026-12-27 09:09:04",
-    "total": 3091,
-    "visible": 1775,
+    "updated_at": "2026-12-28 09:09:30",
+    "total": 3165,
+    "visible": 1849,
     "hidden": 1316,
     "gone": 1291,
-    "today_added": 83
+    "today_added": 74
   }
 }
