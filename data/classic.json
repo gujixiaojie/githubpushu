@@ -53,7 +53,7 @@
       "title": "build-your-own-x",
       "summary": "Master programming by recreating your favorite technologies from scratch.",
       "github_url": "https://github.com/codecrafters-io/build-your-own-x",
-      "star": 572099,
+      "star": 572365,
       "last_commit": "2026-12-29",
       "category_tags": [
         "效率工具"
@@ -64,8 +64,8 @@
       "is_hidden": false,
       "license": "",
       "language": "Markdown",
-      "open_issues": 682,
-      "forks": 53301,
+      "open_issues": 686,
+      "forks": 53324,
       "topics": [
         "awesome-list",
         "free",
@@ -88,7 +88,7 @@
       "title": "public-apis",
       "summary": "A collective list of free APIs",
       "github_url": "https://github.com/public-apis/public-apis",
-      "star": 507164,
+      "star": 507405,
       "last_commit": "2026-12-27",
       "category_tags": [
         "效率工具"
@@ -99,8 +99,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 4118,
-      "forks": 58022,
+      "open_issues": 4191,
+      "forks": 58080,
       "topics": [
         "api",
         "apis",
@@ -130,7 +130,7 @@
       "title": "rea",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries…",
       "github_url": "https://github.com/morluto/rea",
-      "star": 515663,
+      "star": 517226,
       "last_commit": "2026-12-30",
       "category_tags": [
         "逆向开发"
@@ -143,8 +143,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 1103,
-      "forks": 122029,
+      "open_issues": 1097,
+      "forks": 122263,
       "topics": [
         "agent-skills",
         "ai",
@@ -181,8 +181,8 @@
       "title": "openclaw",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "github_url": "https://github.com/openclaw/openclaw",
-      "star": 397054,
-      "last_commit": "2026-12-30",
+      "star": 397145,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "效率工具"
       ],
@@ -192,8 +192,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 10143,
-      "forks": 83304,
+      "open_issues": 10140,
+      "forks": 83334,
       "topics": [
         "ai",
         "assistant",
@@ -217,7 +217,7 @@
       "title": "awesome-selfhosted",
       "summary": "A list of Free Software network services and web applications which can be hoste…",
       "github_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "star": 351312,
+      "star": 351648,
       "last_commit": "2026-12-28",
       "category_tags": [
         "效率工具"
@@ -229,7 +229,7 @@
       "license": "NOASSERTION",
       "language": "",
       "open_issues": 0,
-      "forks": 16306,
+      "forks": 16321,
       "topics": [
         "awesome",
         "awesome-list",
@@ -254,8 +254,8 @@
       "title": "awesome-python",
       "summary": "The definitive list that answers \"I want to do X in Python, which tool should I…",
       "github_url": "https://github.com/vinta/awesome-python",
-      "star": 343441,
-      "last_commit": "2026-12-29",
+      "star": 343679,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -265,8 +265,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Python",
-      "open_issues": 28,
-      "forks": 29285,
+      "open_issues": 27,
+      "forks": 29286,
       "topics": [
         "awesome",
         "awesome-list",
@@ -289,8 +289,8 @@
       "title": "awesome-go",
       "summary": "A curated list of awesome Go frameworks, libraries and software",
       "github_url": "https://github.com/avelino/awesome-go",
-      "star": 202744,
-      "last_commit": "2026-12-29",
+      "star": 202974,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -300,7 +300,7 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Go",
-      "open_issues": 102,
+      "open_issues": 92,
       "forks": 13922,
       "topics": [
         "awesome",
@@ -360,8 +360,8 @@
       "title": "claw-code",
       "summary": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — dev…",
       "github_url": "https://github.com/ultraworkers/claw-code",
-      "star": 194018,
-      "last_commit": "2026-12-30",
+      "star": 194024,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -371,8 +371,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Rust",
-      "open_issues": 1,
-      "forks": 106310,
+      "open_issues": 2,
+      "forks": 106285,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-03-31",
@@ -388,8 +388,8 @@
       "title": "ollama",
       "summary": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o…",
       "github_url": "https://github.com/ollama/ollama",
-      "star": 191873,
-      "last_commit": "2026-12-30",
+      "star": 191981,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -399,8 +399,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Go",
-      "open_issues": 5463,
-      "forks": 20004,
+      "open_issues": 5291,
+      "forks": 20032,
       "topics": [
         "deepseek",
         "gemma",
@@ -431,7 +431,7 @@
       "title": "project-based-learning",
       "summary": "Curated list of project-based tutorials",
       "github_url": "https://github.com/practical-tutorials/project-based-learning",
-      "star": 292611,
+      "star": 292703,
       "last_commit": "2026-12-28",
       "category_tags": [
         "效率工具"
@@ -442,8 +442,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 234,
-      "forks": 36996,
+      "open_issues": 237,
+      "forks": 36997,
       "topics": [
         "beginner-project",
         "cpp",
@@ -468,7 +468,7 @@
       "title": "yt-dlp",
       "summary": "A feature-rich command-line audio/video downloader",
       "github_url": "https://github.com/yt-dlp/yt-dlp",
-      "star": 219420,
+      "star": 219668,
       "last_commit": "2026-12-26",
       "category_tags": [
         "影音播放器"
@@ -479,8 +479,8 @@
       "is_hidden": false,
       "license": "Unlicense",
       "language": "Python",
-      "open_issues": 2761,
-      "forks": 19474,
+      "open_issues": 2764,
+      "forks": 19490,
       "topics": [
         "cli",
         "downloader",
@@ -504,8 +504,8 @@
       "title": "cc-switch",
       "summary": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,D…",
       "github_url": "https://github.com/farion1231/cc-switch",
-      "star": 165026,
-      "last_commit": "2026-12-29",
+      "star": 165306,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -516,8 +516,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Rust",
-      "open_issues": 816,
-      "forks": 10678,
+      "open_issues": 812,
+      "forks": 10694,
       "topics": [
         "ai-tools",
         "claude-code",
@@ -553,8 +553,8 @@
       "title": "free-for-dev",
       "summary": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo…",
       "github_url": "https://github.com/ripienaar/free-for-dev",
-      "star": 146702,
-      "last_commit": "2026-12-28",
+      "star": 146735,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -564,7 +564,7 @@
       "is_hidden": false,
       "license": "",
       "language": "HTML",
-      "open_issues": 22,
+      "open_issues": 17,
       "forks": 16016,
       "topics": [
         "awesome-list",
@@ -584,8 +584,8 @@
       "title": "clash-verge-rev",
       "summary": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux…",
       "github_url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "star": 168364,
-      "last_commit": "2026-12-28",
+      "star": 169136,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -598,8 +598,8 @@
       "is_hidden": false,
       "license": "GPL-3.0",
       "language": "Rust",
-      "open_issues": 639,
-      "forks": 12006,
+      "open_issues": 650,
+      "forks": 12051,
       "topics": [
         "clash",
         "clash-meta",
@@ -624,8 +624,8 @@
       "title": "awesome-mac",
       "summary": " This project is dedicated to collecting high-quality macOS software and organi…",
       "github_url": "https://github.com/jaywcjlove/awesome-mac",
-      "star": 122051,
-      "last_commit": "2026-12-29",
+      "star": 122123,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -636,8 +636,8 @@
       "is_hidden": false,
       "license": "CC0-1.0",
       "language": "Swift",
-      "open_issues": 3877,
-      "forks": 12075,
+      "open_issues": 3936,
+      "forks": 12135,
       "topics": [
         "app",
         "apple",
@@ -674,7 +674,7 @@
       "title": "developer-roadmap",
       "summary": "Interactive roadmaps, guides and other educational content to help developers gr…",
       "github_url": "https://github.com/nilbuild/developer-roadmap",
-      "star": 374787,
+      "star": 374828,
       "last_commit": "2026-12-28",
       "category_tags": [
         "效率工具"
@@ -686,8 +686,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "TypeScript",
-      "open_issues": 33,
-      "forks": 45560,
+      "open_issues": 34,
+      "forks": 45557,
       "topics": [
         "angular-roadmap",
         "backend-roadmap",
@@ -762,8 +762,8 @@
       "title": "hermes-agent",
       "summary": "The agent that grows with you",
       "github_url": "https://github.com/NousResearch/hermes-agent",
-      "star": 277522,
-      "last_commit": "2026-12-30",
+      "star": 278233,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -773,8 +773,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Python",
-      "open_issues": 58240,
-      "forks": 63829,
+      "open_issues": 57994,
+      "forks": 63954,
       "topics": [
         "ai",
         "ai-agent",
@@ -893,7 +893,7 @@
       "title": "skills",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
       "github_url": "https://github.com/mattpocock/skills",
-      "star": 359448,
+      "star": 362404,
       "last_commit": "2026-12-28",
       "category_tags": [
         "AI&Agent"
@@ -904,8 +904,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Shell",
-      "open_issues": 227,
-      "forks": 30424,
+      "open_issues": 234,
+      "forks": 30644,
       "topics": [],
       "homepage": "https://aihero.dev/skills",
       "repo_created": "2026-02-03",
@@ -921,7 +921,7 @@
       "title": "ui-ux-pro-max-skill",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX ac…",
       "github_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "star": 175797,
+      "star": 176660,
       "last_commit": "2026-12-29",
       "category_tags": [
         "设计"
@@ -932,8 +932,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 249,
-      "forks": 18185,
+      "open_issues": 268,
+      "forks": 18252,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -969,8 +969,8 @@
       "title": "graphify",
       "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab…",
       "github_url": "https://github.com/Graphify-Labs/graphify",
-      "star": 166515,
-      "last_commit": "2026-12-29",
+      "star": 167184,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -980,8 +980,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 2118,
-      "forks": 16095,
+      "open_issues": 2116,
+      "forks": 16144,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -1084,8 +1084,8 @@
       "title": "superpowers",
       "summary": "An agentic skills framework & software development methodology that works.",
       "github_url": "https://github.com/obra/superpowers",
-      "star": 344566,
-      "last_commit": "2026-12-25",
+      "star": 346138,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -1095,8 +1095,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Shell",
-      "open_issues": 255,
-      "forks": 30542,
+      "open_issues": 256,
+      "forks": 30664,
       "topics": [
         "ai",
         "brainstorming",
@@ -1121,8 +1121,8 @@
       "title": "ECC",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, se…",
       "github_url": "https://github.com/affaan-m/ECC",
-      "star": 331749,
-      "last_commit": "2026-12-29",
+      "star": 332269,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1132,8 +1132,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "JavaScript",
-      "open_issues": 326,
-      "forks": 48264,
+      "open_issues": 320,
+      "forks": 48331,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -1158,7 +1158,7 @@
       "title": "agency-agents",
       "summary": "A complete AI agency at your fingertips - From frontend wizards to Reddit commun…",
       "github_url": "https://github.com/msitarzewski/agency-agents",
-      "star": 178965,
+      "star": 179163,
       "last_commit": "2026-12-29",
       "category_tags": [
         "AI&Agent"
@@ -1170,7 +1170,7 @@
       "license": "MIT",
       "language": "Shell",
       "open_issues": 302,
-      "forks": 29247,
+      "forks": 29268,
       "topics": [],
       "homepage": "",
       "repo_created": "2025-10-13",
@@ -1221,8 +1221,8 @@
       "title": "RuView",
       "summary": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital…",
       "github_url": "https://github.com/ruvnet/RuView",
-      "star": 110816,
-      "last_commit": "2026-12-30",
+      "star": 110898,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "逆向开发"
       ],
@@ -1232,8 +1232,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Rust",
-      "open_issues": 486,
-      "forks": 14263,
+      "open_issues": 490,
+      "forks": 14267,
       "topics": [
         "claude",
         "claude-code",
@@ -1300,8 +1300,8 @@
       "title": "orca",
       "summary": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your o…",
       "github_url": "https://github.com/stablyai/orca",
-      "star": 223044,
-      "last_commit": "2026-12-30",
+      "star": 225949,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1311,8 +1311,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 15597,
-      "forks": 14569,
+      "open_issues": 15425,
+      "forks": 14758,
       "topics": [
         "ade",
         "agent-ide",
@@ -1421,8 +1421,8 @@
       "title": "transformers",
       "summary": "🤗 Transformers: the model-definition framework for state-of-the-art machine lear…",
       "github_url": "https://github.com/huggingface/transformers",
-      "star": 170501,
-      "last_commit": "2026-12-29",
+      "star": 170535,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1432,8 +1432,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 1263,
-      "forks": 35656,
+      "open_issues": 1251,
+      "forks": 35669,
       "topics": [
         "audio",
         "deep-learning",
@@ -1469,8 +1469,8 @@
       "title": "firecrawl",
       "summary": "Supercharge your AI agents with data from the web and beyond. Building the libra…",
       "github_url": "https://github.com/firecrawl/firecrawl",
-      "star": 225526,
-      "last_commit": "2026-12-29",
+      "star": 226401,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1481,8 +1481,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "TypeScript",
-      "open_issues": 1258,
-      "forks": 11772,
+      "open_issues": 1263,
+      "forks": 11803,
       "topics": [
         "ai",
         "ai-agents",
@@ -1618,8 +1618,8 @@
       "title": "n8n",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visu…",
       "github_url": "https://github.com/n8n-io/n8n",
-      "star": 215977,
-      "last_commit": "2026-12-30",
+      "star": 216080,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "系统工具"
       ],
@@ -1629,8 +1629,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "TypeScript",
-      "open_issues": 1219,
-      "forks": 62040,
+      "open_issues": 1201,
+      "forks": 62056,
       "topics": [
         "ai",
         "apis",
@@ -1704,7 +1704,7 @@
       "title": "deepseek-harness",
       "summary": "DeepSeek Harness: Everything is a Plugin.",
       "github_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "star": 302372,
+      "star": 303003,
       "last_commit": "2026-12-29",
       "category_tags": [
         "AI&Agent"
@@ -1716,7 +1716,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "open_issues": 0,
-      "forks": 38121,
+      "forks": 38193,
       "topics": [
         "ai-agents",
         "cordis",
@@ -1770,8 +1770,8 @@
       "title": "linux",
       "summary": "Linux kernel source tree",
       "github_url": "https://github.com/torvalds/linux",
-      "star": 258365,
-      "last_commit": "2026-12-28",
+      "star": 258466,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -1782,7 +1782,7 @@
       "license": "NOASSERTION",
       "language": "C",
       "open_issues": 3,
-      "forks": 66952,
+      "forks": 66989,
       "topics": [],
       "homepage": "",
       "repo_created": "2011-09-04",
@@ -1798,7 +1798,7 @@
       "title": "dify",
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o…",
       "github_url": "https://github.com/langgenius/dify",
-      "star": 163952,
+      "star": 164002,
       "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
@@ -1809,8 +1809,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 1851,
-      "forks": 26055,
+      "open_issues": 1830,
+      "forks": 26070,
       "topics": [
         "agent",
         "agentic-ai",
@@ -1845,8 +1845,8 @@
       "title": "awesome-llm-apps",
       "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "github_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "star": 149818,
-      "last_commit": "2026-12-28",
+      "star": 150096,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1856,8 +1856,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 1,
-      "forks": 22143,
+      "open_issues": 15,
+      "forks": 22198,
       "topics": [
         "agents",
         "llms",
@@ -1878,7 +1878,7 @@
       "title": "pi",
       "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "github_url": "https://github.com/earendil-works/pi",
-      "star": 130516,
+      "star": 130735,
       "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
@@ -1889,8 +1889,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 329,
-      "forks": 17016,
+      "open_issues": 332,
+      "forks": 17050,
       "topics": [],
       "homepage": "",
       "repo_created": "2025-08-09",
@@ -1906,8 +1906,8 @@
       "title": "AutoGPT",
       "summary": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our…",
       "github_url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "star": 188819,
-      "last_commit": "2026-12-30",
+      "star": 188832,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1917,8 +1917,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Python",
-      "open_issues": 793,
-      "forks": 45751,
+      "open_issues": 805,
+      "forks": 45749,
       "topics": [
         "agentic-ai",
         "agentic-workflow",
@@ -1955,8 +1955,8 @@
       "title": "prompts.chat",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co…",
       "github_url": "https://github.com/f/prompts.chat",
-      "star": 181795,
-      "last_commit": "2026-12-29",
+      "star": 181858,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -1966,8 +1966,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "MDX",
-      "open_issues": 127,
-      "forks": 22975,
+      "open_issues": 130,
+      "forks": 22977,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -2002,8 +2002,8 @@
       "title": "opencode",
       "summary": "The open source coding agent.",
       "github_url": "https://github.com/anomalyco/opencode",
-      "star": 236346,
-      "last_commit": "2026-12-26",
+      "star": 238021,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2013,8 +2013,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Rust",
-      "open_issues": 4015,
-      "forks": 32692,
+      "open_issues": 3806,
+      "forks": 33032,
       "topics": [],
       "homepage": "https://opencode.ai",
       "repo_created": "2025-04-30",
@@ -2030,8 +2030,8 @@
       "title": "open-webui",
       "summary": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "github_url": "https://github.com/open-webui/open-webui",
-      "star": 162472,
-      "last_commit": "2026-12-29",
+      "star": 162539,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2041,8 +2041,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Svelte",
-      "open_issues": 319,
-      "forks": 23526,
+      "open_issues": 320,
+      "forks": 23539,
       "topics": [
         "ai",
         "llm",
@@ -2074,8 +2074,8 @@
       "title": "langflow",
       "summary": "Langflow is a powerful tool for building and deploying AI-powered agents and wor…",
       "github_url": "https://github.com/langflow-ai/langflow",
-      "star": 157585,
-      "last_commit": "2026-12-30",
+      "star": 157605,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2085,8 +2085,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 1577,
-      "forks": 10588,
+      "open_issues": 1597,
+      "forks": 10593,
       "topics": [
         "agents",
         "chatgpt",
@@ -2109,8 +2109,8 @@
       "title": "claude-code",
       "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands y…",
       "github_url": "https://github.com/anthropics/claude-code",
-      "star": 160922,
-      "last_commit": "2026-12-29",
+      "star": 161026,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "系统工具"
       ],
@@ -2120,8 +2120,8 @@
       "is_hidden": false,
       "license": "",
       "language": "TypeScript",
-      "open_issues": 12850,
-      "forks": 24911,
+      "open_issues": 12882,
+      "forks": 24925,
       "topics": [],
       "homepage": "https://code.claude.com/docs/en/overview",
       "repo_created": "2025-02-22",
@@ -2137,7 +2137,7 @@
       "title": "langchain",
       "summary": "The agent engineering platform.",
       "github_url": "https://github.com/langchain-ai/langchain",
-      "star": 151333,
+      "star": 151373,
       "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
@@ -2148,8 +2148,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 894,
-      "forks": 25415,
+      "open_issues": 900,
+      "forks": 25421,
       "topics": [
         "agents",
         "ai",
@@ -2186,8 +2186,8 @@
       "title": "MoneyPrinterTurbo",
       "summary": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyw…",
       "github_url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "star": 151326,
-      "last_commit": "2026-12-29",
+      "star": 151519,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2197,8 +2197,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 136,
-      "forks": 24482,
+      "open_issues": 130,
+      "forks": 24521,
       "topics": [
         "ai-video-generator",
         "content-creation",
@@ -2229,8 +2229,8 @@
       "title": "generative-ai-for-beginners",
       "summary": "21 Lessons, Get Started Building with Generative AI",
       "github_url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "star": 125987,
-      "last_commit": "2026-12-24",
+      "star": 126293,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -2240,8 +2240,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Jupyter Notebook",
-      "open_issues": 13,
-      "forks": 68099,
+      "open_issues": 22,
+      "forks": 68301,
       "topics": [
         "ai",
         "azure",
@@ -2272,7 +2272,7 @@
       "title": "Scrapling",
       "summary": "🕷️ The BEST Web Scraping framework that handles everything from a single request…",
       "github_url": "https://github.com/D4Vinci/Scrapling",
-      "star": 111008,
+      "star": 111139,
       "last_commit": "2026-12-26",
       "category_tags": [
         "效率工具"
@@ -2283,8 +2283,8 @@
       "is_hidden": false,
       "license": "BSD-3-Clause",
       "language": "Python",
-      "open_issues": 22,
-      "forks": 11720,
+      "open_issues": 23,
+      "forks": 11736,
       "topics": [
         "ai",
         "ai-scraping",
@@ -2321,7 +2321,7 @@
       "title": "TradingAgents",
       "summary": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
       "github_url": "https://github.com/TauricResearch/TradingAgents",
-      "star": 127861,
+      "star": 128007,
       "last_commit": "2026-12-29",
       "category_tags": [
         "AI&Agent"
@@ -2332,8 +2332,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "open_issues": 209,
-      "forks": 24323,
+      "open_issues": 211,
+      "forks": 24337,
       "topics": [
         "agent",
         "finance",
@@ -2356,7 +2356,7 @@
       "title": "browser-use",
       "summary": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealt…",
       "github_url": "https://github.com/browser-use/browser-use",
-      "star": 124658,
+      "star": 124719,
       "last_commit": "2026-12-28",
       "category_tags": [
         "AI&Agent"
@@ -2367,8 +2367,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 548,
-      "forks": 14027,
+      "open_issues": 546,
+      "forks": 14042,
       "topics": [
         "ai-agents",
         "ai-tools",
@@ -2485,8 +2485,8 @@
       "title": "awesome-public-datasets",
       "summary": "A topic-centric list of HQ open datasets.",
       "github_url": "https://github.com/awesomedata/awesome-public-datasets",
-      "star": 81230,
-      "last_commit": "2026-12-27",
+      "star": 81289,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -2496,8 +2496,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "",
-      "open_issues": 145,
-      "forks": 12035,
+      "open_issues": 146,
+      "forks": 12040,
       "topics": [
         "aaron-swartz",
         "awesome-public-datasets",
@@ -2672,7 +2672,7 @@
       "title": "open-design",
       "summary": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Cr…",
       "github_url": "https://github.com/nexu-io/open-design",
-      "star": 114026,
+      "star": 114153,
       "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
@@ -2683,8 +2683,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "open_issues": 1527,
-      "forks": 12726,
+      "open_issues": 1532,
+      "forks": 12738,
       "topics": [
         "agent-skills",
         "ai-design",
@@ -2993,8 +2993,8 @@
       "title": "llama.cpp",
       "summary": "LLM inference in C/C++",
       "github_url": "https://github.com/ggml-org/llama.cpp",
-      "star": 141214,
-      "last_commit": "2026-12-29",
+      "star": 141345,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -3004,8 +3004,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "C++",
-      "open_issues": 3548,
-      "forks": 28109,
+      "open_issues": 3581,
+      "forks": 28173,
       "topics": [
         "ggml"
       ],
@@ -3023,8 +3023,8 @@
       "title": "LLMs-from-scratch",
       "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "github_url": "https://github.com/rasbt/LLMs-from-scratch",
-      "star": 110677,
-      "last_commit": "2026-12-28",
+      "star": 110799,
+      "last_commit": "2026-12-29",
       "category_tags": [
         "AI&Agent"
       ],
@@ -3034,8 +3034,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Jupyter Notebook",
-      "open_issues": 24,
-      "forks": 17126,
+      "open_issues": 26,
+      "forks": 17145,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -3071,7 +3071,7 @@
       "title": "awesome-mcp-servers",
       "summary": "A collection of MCP servers.",
       "github_url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "star": 99731,
+      "star": 99765,
       "last_commit": "2026-12-29",
       "category_tags": [
         "效率工具"
@@ -3082,8 +3082,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "",
-      "open_issues": 9393,
-      "forks": 24326,
+      "open_issues": 9536,
+      "forks": 24447,
       "topics": [
         "ai",
         "mcp"
@@ -3102,8 +3102,8 @@
       "title": "Web-Dev-For-Beginners",
       "summary": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
       "github_url": "https://github.com/microsoft/Web-Dev-For-Beginners",
-      "star": 97376,
-      "last_commit": "2026-12-23",
+      "star": 97374,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -3113,8 +3113,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "JavaScript",
-      "open_issues": 46,
-      "forks": 16289,
+      "open_issues": 50,
+      "forks": 16290,
       "topics": [
         "css",
         "curriculum",
@@ -3185,8 +3185,8 @@
       "title": "worldmonitor",
       "summary": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitic…",
       "github_url": "https://github.com/koala73/worldmonitor",
-      "star": 96460,
-      "last_commit": "2026-12-29",
+      "star": 96580,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -3196,8 +3196,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "TypeScript",
-      "open_issues": 457,
-      "forks": 14778,
+      "open_issues": 428,
+      "forks": 14793,
       "topics": [
         "agent",
         "ai",
@@ -3276,8 +3276,8 @@
       "title": "ruflo",
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate…",
       "github_url": "https://github.com/ruvnet/ruflo",
-      "star": 85349,
-      "last_commit": "2026-12-26",
+      "star": 85750,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -3287,8 +3287,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 702,
-      "forks": 10024,
+      "open_issues": 696,
+      "forks": 10082,
       "topics": [
         "agent-memory",
         "agent-orchestration",
@@ -3950,7 +3950,7 @@
       "title": "impeccable",
       "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, revie…",
       "github_url": "https://github.com/pbakaus/impeccable",
-      "star": 133031,
+      "star": 134023,
       "last_commit": "2026-12-29",
       "category_tags": [
         "AI&Agent"
@@ -3961,8 +3961,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Rust",
-      "open_issues": 78,
-      "forks": 8150,
+      "open_issues": 81,
+      "forks": 8205,
       "topics": [
         "agent-skills",
         "ai",
@@ -4032,8 +4032,8 @@
       "title": "ragflow",
       "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi…",
       "github_url": "https://github.com/infiniflow/ragflow",
-      "star": 96274,
-      "last_commit": "2026-12-28",
+      "star": 97222,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -4043,8 +4043,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Go",
-      "open_issues": 1270,
-      "forks": 11806,
+      "open_issues": 681,
+      "forks": 11916,
       "topics": [
         "agent-harness",
         "agent-native-database",
@@ -4077,7 +4077,7 @@
       "title": "crawl4ai",
       "summary": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A…",
       "github_url": "https://github.com/unclecode/crawl4ai",
-      "star": 89573,
+      "star": 89609,
       "last_commit": "2026-12-25",
       "category_tags": [
         "AI&Agent"
@@ -4089,8 +4089,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 505,
-      "forks": 9443,
+      "open_issues": 519,
+      "forks": 9455,
       "topics": [
         "ai",
         "ai-agents",
@@ -4123,8 +4123,8 @@
       "title": "OmniRoute",
       "summary": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free),…",
       "github_url": "https://github.com/cheaper-inference/OmniRoute",
-      "star": 97729,
-      "last_commit": "2026-12-30",
+      "star": 98093,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -4134,8 +4134,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 382,
-      "forks": 15693,
+      "open_issues": 494,
+      "forks": 15766,
       "topics": [
         "a2a",
         "ai-agents",
@@ -4172,8 +4172,8 @@
       "title": "career-ops",
       "summary": "Open-source AI job search agent and job finder: scan job boards, score each job…",
       "github_url": "https://github.com/career-ops-hq/career-ops",
-      "star": 91594,
-      "last_commit": "2026-12-30",
+      "star": 91796,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -4183,8 +4183,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "JavaScript",
-      "open_issues": 890,
-      "forks": 16494,
+      "open_issues": 906,
+      "forks": 16534,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -4221,8 +4221,8 @@
       "title": "awesome-machine-learning",
       "summary": "A curated list of awesome Machine Learning frameworks, libraries and software.",
       "github_url": "https://github.com/josephmisiti/awesome-machine-learning",
-      "star": 75044,
-      "last_commit": "2026-12-27",
+      "star": 75047,
+      "last_commit": "2026-12-29",
       "category_tags": [
         "效率工具"
       ],
@@ -4232,8 +4232,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Python",
-      "open_issues": 21,
-      "forks": 15728,
+      "open_issues": 22,
+      "forks": 15730,
       "topics": [],
       "homepage": "",
       "repo_created": "2014-07-15",
@@ -5165,8 +5165,8 @@
       "title": "OpenMontage",
       "summary": "World's first open-source, agentic video production system. 12 production pipeli…",
       "github_url": "https://github.com/OpenMontageInc/OpenMontage",
-      "star": 91456,
-      "last_commit": "2026-12-24",
+      "star": 92092,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "AI&Agent"
       ],
@@ -5176,8 +5176,8 @@
       "is_hidden": false,
       "license": "AGPL-3.0",
       "language": "Python",
-      "open_issues": 455,
-      "forks": 12533,
+      "open_issues": 475,
+      "forks": 12614,
       "topics": [
         "agent",
         "agentic-ai",
@@ -5213,8 +5213,8 @@
       "title": "LlamaFactory",
       "summary": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
       "github_url": "https://github.com/hiyouga/LlamaFactory",
-      "star": 76709,
-      "last_commit": "2026-12-25",
+      "star": 76756,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -5224,8 +5224,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 1372,
-      "forks": 9483,
+      "open_issues": 1421,
+      "forks": 9516,
       "topics": [
         "agent",
         "ai",
@@ -5700,8 +5700,8 @@
       "title": "unsloth",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8…",
       "github_url": "https://github.com/unslothai/unsloth",
-      "star": 85473,
-      "last_commit": "2026-12-28",
+      "star": 86015,
+      "last_commit": "2026-12-31",
       "category_tags": [
         "AI&Agent"
       ],
@@ -5711,8 +5711,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 1122,
-      "forks": 8031,
+      "open_issues": 1161,
+      "forks": 8079,
       "topics": [
         "agent",
         "ai",
@@ -5791,8 +5791,8 @@
       "title": "headroom",
       "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20…",
       "github_url": "https://github.com/headroomlabs-ai/headroom",
-      "star": 82594,
-      "last_commit": "2026-12-25",
+      "star": 82826,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -5802,8 +5802,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 436,
-      "forks": 6566,
+      "open_issues": 364,
+      "forks": 6597,
       "topics": [
         "agent",
         "ai",
@@ -6158,8 +6158,8 @@
       "title": "ai-engineering-from-scratch",
       "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "github_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "star": 84520,
-      "last_commit": "2026-12-28",
+      "star": 84724,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -6169,8 +6169,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 95,
-      "forks": 15288,
+      "open_issues": 101,
+      "forks": 15330,
       "topics": [
         "agent-swarm",
         "agents",
@@ -6207,8 +6207,8 @@
       "title": "strix",
       "summary": "Open-source AI penetration testing tool to find and fix your app’s vulnerabiliti…",
       "github_url": "https://github.com/usestrix/strix",
-      "star": 82191,
-      "last_commit": "2026-12-24",
+      "star": 83503,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -6218,8 +6218,8 @@
       "is_hidden": false,
       "license": "Apache-2.0",
       "language": "Python",
-      "open_issues": 786,
-      "forks": 9653,
+      "open_issues": 824,
+      "forks": 9924,
       "topics": [
         "agents",
         "ai-hacking",
@@ -7209,8 +7209,8 @@
       "title": "elasticsearch",
       "summary": "Free and Open Source, Distributed, RESTful Search Engine",
       "github_url": "https://github.com/elastic/elasticsearch",
-      "star": 79599,
-      "last_commit": "2026-12-25",
+      "star": 79690,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "效率工具"
       ],
@@ -7220,8 +7220,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Java",
-      "open_issues": 6948,
-      "forks": 26101,
+      "open_issues": 6992,
+      "forks": 26106,
       "topics": [
         "elasticsearch",
         "java",
@@ -7241,8 +7241,8 @@
       "title": "redis",
       "summary": "For developers, who are building real-time data-driven applications, Redis is th…",
       "github_url": "https://github.com/redis/redis",
-      "star": 78064,
-      "last_commit": "2026-12-25",
+      "star": 78205,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "系统工具"
       ],
@@ -7252,8 +7252,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "C",
-      "open_issues": 3233,
-      "forks": 24993,
+      "open_issues": 3259,
+      "forks": 25008,
       "topics": [
         "cache",
         "caching",
@@ -7317,8 +7317,8 @@
       "title": "daily_stock_analysis",
       "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stoc…",
       "github_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "star": 78751,
-      "last_commit": "2026-12-26",
+      "star": 79111,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "硬件固件"
       ],
@@ -7328,8 +7328,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 57,
-      "forks": 60402,
+      "open_issues": 61,
+      "forks": 60524,
       "topics": [
         "a-stock",
         "ai-agent",
@@ -8086,8 +8086,8 @@
       "title": "claude-code-best-practice",
       "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
       "github_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "star": 75906,
-      "last_commit": "2026-12-25",
+      "star": 77125,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -8097,8 +8097,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "HTML",
-      "open_issues": 83,
-      "forks": 7335,
+      "open_issues": 91,
+      "forks": 7406,
       "topics": [
         "agentic-ai",
         "agentic-coding",
@@ -8163,8 +8163,8 @@
       "title": "free-claude-code",
       "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne…",
       "github_url": "https://github.com/Alishahryar1/free-claude-code",
-      "star": 82034,
-      "last_commit": "2026-12-24",
+      "star": 82976,
+      "last_commit": "2026-12-29",
       "category_tags": [
         "系统工具"
       ],
@@ -8174,8 +8174,8 @@
       "is_hidden": false,
       "license": "NOASSERTION",
       "language": "Python",
-      "open_issues": 570,
-      "forks": 12624,
+      "open_issues": 589,
+      "forks": 12826,
       "topics": [],
       "homepage": "",
       "repo_created": "2026-01-28",
@@ -11852,7 +11852,7 @@
       "title": "awesome-for-beginners",
       "summary": "A list of awesome beginners-friendly projects.",
       "github_url": "https://github.com/MunGell/awesome-for-beginners",
-      "star": 93000,
+      "star": 93037,
       "last_commit": "2026-12-26",
       "category_tags": [
         "效率工具"
@@ -11863,8 +11863,8 @@
       "is_hidden": false,
       "license": "",
       "language": "",
-      "open_issues": 239,
-      "forks": 8123,
+      "open_issues": 241,
+      "forks": 8127,
       "topics": [
         "awesome",
         "awesome-list",
@@ -12077,8 +12077,8 @@
       "title": "HelloGitHub",
       "summary": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source proj…",
       "github_url": "https://github.com/521xueweihan/HelloGitHub",
-      "star": 192783,
-      "last_commit": "2026-11-27",
+      "star": 199679,
+      "last_commit": "2026-12-28",
       "category_tags": [
         "效率工具"
       ],
@@ -12088,8 +12088,8 @@
       "is_hidden": false,
       "license": "",
       "language": "Python",
-      "open_issues": 1648,
-      "forks": 13460,
+      "open_issues": 2491,
+      "forks": 13645,
       "topics": [
         "awesome",
         "github",
@@ -12100,7 +12100,8 @@
       "repo_created": "2016-05-04",
       "created_at": "2026-11-27 03:46:06",
       "classic": true,
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-27",
+      "is_archived": false
     },
     {
       "id": "tashfeenahmed/freellmapi",
@@ -12256,7 +12257,7 @@
       "title": "JavaGuide",
       "summary": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
       "github_url": "https://github.com/Snailclimb/JavaGuide",
-      "star": 160042,
+      "star": 160088,
       "last_commit": "2026-12-29",
       "category_tags": [
         "AI&Agent"
@@ -12268,7 +12269,7 @@
       "license": "Apache-2.0",
       "language": "JavaScript",
       "open_issues": 8,
-      "forks": 46025,
+      "forks": 46019,
       "topics": [
         "agent",
         "ai",
@@ -12738,8 +12739,8 @@
       "title": "hindsight",
       "summary": "Hindsight: Agent Memory That Learns",
       "github_url": "https://github.com/hindsightai/hindsight",
-      "star": 76619,
-      "last_commit": "2026-12-24",
+      "star": 77273,
+      "last_commit": "2026-12-30",
       "category_tags": [
         "AI&Agent"
       ],
@@ -12749,8 +12750,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "Python",
-      "open_issues": 297,
-      "forks": 9313,
+      "open_issues": 336,
+      "forks": 9333,
       "topics": [
         "agentic-ai",
         "agents",
@@ -13452,7 +13453,7 @@
       "title": "Understand-Anything",
       "summary": "Graphs that teach > graphs that impress. Turn any code into an interactive knowl…",
       "github_url": "https://github.com/KnowifyLab/Understand-Anything",
-      "star": 97944,
+      "star": 98432,
       "last_commit": "2026-12-27",
       "category_tags": [
         "AI&Agent"
@@ -13463,8 +13464,8 @@
       "is_hidden": false,
       "license": "MIT",
       "language": "TypeScript",
-      "open_issues": 344,
-      "forks": 8297,
+      "open_issues": 356,
+      "forks": 8345,
       "topics": [
         "antigravity-skills",
         "business-knowledge",
@@ -14042,7 +14043,7 @@
     }
   ],
   "meta": {
-    "updated_at": "2026-12-30 09:09:07",
+    "updated_at": "2026-12-31 09:07:35",
     "total": 359,
     "daily_added": 0,
     "queries_ok": 25,
